@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Add the dates now that the public decision register records them: both of its exceptions for entry without a tailnet have ended, so public entry as part of Lazurio has ended and the standard way into an Environment is only through the tailnet. Lazurio's reference Organization has been back in its tailnet since 2026-11-14 and the public entry of Personal Environments was removed on 2026-11-12. Architecture and the Tailscale guide (cs and en) say so, and the source `lazurio-decision-register-entry-without-tailnet` is re-pinned to LazurioPlatform main at 4c253f9 (reviewed 2026-11-29). No decision changes.
 - State entry without a tailnet only as far as the public decision register
   supports it. Architecture and the Tailscale guide now say that decision 0243
   retired it, that the register still lists two exceptions until they end
