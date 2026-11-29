@@ -374,13 +374,13 @@
     },
     {
       "id": "lazurio-decision-register-entry-without-tailnet",
-      "title": "Lazurio decision register on main at ff5576b (27 November 2026): where entry without a tailnet still runs. Decision 0243 retires it and no Organization or Personal Environment switches to it; decision 0213's status keeps it only where the reference Organization runs the mode until its return to its tailnet, and decision 0204 lists that return as decided, not yet deployed; decision 0246's 'What runs today' keeps the public entry of Personal Environments until its removal is deployed. The register records neither exception as ended on this date; the update recording the reference Organization's return is in review in LazurioPlatform#1271",
+      "title": "Lazurio decision register on main at 4c253f9 (29 November 2026): where entry without a tailnet still runs. Decision 0243 retires it; decision 0213's status says the mode runs nowhere, because the reference Organization, the last to run it, has been back in its tailnet since 2026-11-14 (decision 0204, 'What runs today'); decision 0246's 'What runs today' says the public entry of Personal Environments was removed on 2026-11-12",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/ff5576bd78abe0cf88f78d0e5760eb9cc1270517/docs/decision-register.md",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/4c253f94eecd690e313cafa453209fb7fccf8efb/docs/decision-register.md",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-27",
-      "reviewDueAt": "2026-12-27"
+      "reviewedAt": "2026-11-29",
+      "reviewDueAt": "2026-12-29"
     },
     {
       "id": "lazurio-platform-decision-f41",
