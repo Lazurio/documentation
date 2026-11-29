@@ -54,7 +54,8 @@ Vstup bez tailnetu zrušilo rozhodnutí 0243 a žádná Organizace na něj nepř
 [Veřejný rejstřík rozhodnutí](https://github.com/Lazurio/LazurioPlatform/blob/4c253f94eecd690e313cafa453209fb7fccf8efb/docs/decision-register.md) u něj
 vedl dvě výjimky a obě skončily: referenční Organizace Lazuria je od
 14. listopadu 2026 zpátky ve svém tailnetu (rozhodnutí 0204) a veřejný vstup
-Osobních Prostředí byl odstraněn 12. listopadu 2026. Kdy zařízení v tailnetu mít nemusíte, popisuje
+Osobních Prostředí byl odstraněn 12. listopadu 2026. Standardní cesta do
+Prostředí tak vede jen přes tailnet. Kdy zařízení v tailnetu mít nemusíte, popisuje
 [Schválení zařízení](/cs/guide/device-approval/#kdy-zařízení-v-tailnetu-nepotřebujete).
 Lazurio App bude mít tailnet vestavěný; do jejího vydání použijte aplikaci
 Tailscale.

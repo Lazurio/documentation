@@ -53,7 +53,8 @@ Decision 0243 retired entry without a tailnet, and no Organization can switch to
 it. The [public decision register](https://github.com/Lazurio/LazurioPlatform/blob/4c253f94eecd690e313cafa453209fb7fccf8efb/docs/decision-register.md)
 listed two exceptions, and both have ended: Lazurio's reference Organization has
 been back in its tailnet since 14 November 2026 (decision 0204), and the public
-entry of Personal Environments was removed on 12 November 2026. When a device does not
+entry of Personal Environments was removed on 12 November 2026. The standard
+way into an Environment is therefore only through the tailnet. When a device does not
 need to be in the tailnet is described in
 [Device approval](/en/guide/device-approval/#when-you-need-no-device-in-the-tailnet).
 Lazurio App will have the tailnet built in; until it is released, use the
