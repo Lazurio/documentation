@@ -1,10 +1,10 @@
 ---
-title: Použité zdroje
-description: Veřejné podklady, na kterých stojí technická a bezpečnostní tvrzení dokumentace.
+title: "Použité zdroje"
+description: "Odkazy na zdroje Lazuria a Microsoftu a pravidla jejich ověřování."
 stableId: lazurio-doc-reference
 locale: cs
-summary: Přesná revize zdrojů Lazuria a aktuální stránky Microsoft Learn použité pro architektonická, bezpečnostní a srovnávací tvrzení.
-updatedAt: "2026-10-04"
+summary: "Odkazy na zdroje Lazuria a Microsoftu a pravidla jejich ověřování."
+updatedAt: "2026-11-17"
 reviewedAt: "2026-10-04"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
@@ -43,17 +43,16 @@ ověření najdete v mapě zdrojů. Jazyková úprava stránky sama toto datum n
 
 ## Dokumentace Microsoftu
 
-- [Architektura Microsoft Copilotu](https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-365-copilot-architecture)
-- [Ochrana dat a audit](https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-365-copilot-architecture-data-protection-auditing)
-- [Data, soukromí a bezpečnost](https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-365-copilot-privacy)
-- [Technické požadavky](https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-copilot-requirements)
-- [Rozšíření pomocí pluginů](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/)
+- [Přehled Microsoft Copilotu](https://learn.microsoft.com/en-us/copilot/plan/copilot-overview)
+- [Ochrana dat a audit](https://learn.microsoft.com/en-us/copilot/plan/architecture-data-protection-auditing)
+- [Data, soukromí a bezpečnost](https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-privacy)
+- [Technické požadavky](https://learn.microsoft.com/en-us/copilot/plan/microsoft-copilot-requirements)
+- [Pluginy Copilotu](https://learn.microsoft.com/en-us/plugins/overview)
 
 ## Kontrola aktuálnosti
 
-Strojově čitelná mapa zdrojů leží ve veřejném repozitáři v souboru
-`data/v2/source-map.json`. U každého zdroje uvádí odpovědnou osobu, datum
-poslední kontroly a termín další kontroly. Jakmile platnost zdroje skončí,
+Soubor `data/v2/source-map.json` ve veřejném repozitáři uvádí u každého
+zdroje odpovědnou osobu a data poslední i příští kontroly. Jakmile platnost zdroje skončí,
 validace obsahu selže; tvrzení se tak nesmí zveřejnit, dokud se zdroj znovu
 neověří.
 

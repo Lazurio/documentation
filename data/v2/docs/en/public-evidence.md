@@ -1,17 +1,23 @@
 ---
-title: Security and control evidence
-description: The public source behind Lazurio's product, security and operational claims.
+title: "Security and control evidence"
+description: "Public sources behind product and security claims, and the limits of that evidence."
 stableId: lazurio-doc-public-evidence
 locale: en
-summary: See the current product form, trust boundaries, authority model, integrations, hosted surfaces and the limits of what the public source can prove.
-updatedAt: "2026-09-15"
-reviewedAt: "2026-09-15"
+summary: "Public sources behind product and security claims, and the limits of that evidence."
+updatedAt: "2026-11-17"
+reviewedAt: "2026-11-06"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
+  - lazurio-user-roles-current
+  - lazurio-onboarding-decision-register
+  - lazurio-external-apps-0162
+  - lazurio-decision-0162
+  - lazurio-platform-folder-manual
   - lazurio-readme
   - lazurio-license
+  - lazurio-platform-license
   - lazurio-architecture
   - lazurio-collaboration-model
   - lazurio-external-apps
@@ -23,7 +29,7 @@ audience:
   - agent
 ---
 
-This page connects the claims in this documentation to Lazurio source revision
+The product and architecture sections below use Lazurio source revision
 [`3c5bda5d54c5556a0e54f3c339d988aa911fda60`](https://github.com/HumanAndMachines/Lazurio/tree/3c5bda5d54c5556a0e54f3c339d988aa911fda60).
 The source documents at that revision are written in Czech. The summaries
 below explain their security implications and link to the originals. They are
@@ -52,17 +58,31 @@ its second anniversary, and the software is provided without warranty.
 The license notice names HumanAndMachine s.r.o. as copyright holder. It does
 not itself promise hosting, support or a service level for a concrete rollout.
 
+Lazurio Platform, the released product, uses
+[Elastic License 2.0](https://github.com/Lazurio/LazurioPlatform/blob/fe72f68721e3f9968e8e52cee390af106f4e319c/LICENSE) instead. It has no automatic transition to Apache.
+Offering third parties a hosted or managed service that exposes a substantial
+set of the software's features or functionality needs a separate agreement
+with the licensor, even when the service is free. The licensing scope states
+that this is not a prohibition on every kind of hosting: personal and internal
+company use, including a rented server or an internal cloud deployment, is
+allowed subject to the license ([scope and notices](https://github.com/Lazurio/LazurioPlatform/blob/fe72f68721e3f9968e8e52cee390af106f4e319c/docs/licensing.md)).
+
 ## Identity and authority
 
-The [collaboration model](https://github.com/HumanAndMachines/Lazurio/blob/3c5bda5d54c5556a0e54f3c339d988aa911fda60/AGENTS.md)
-defines a principal as the person or longer-lived AI identity for whom work is
-done. A task agent is a temporary execution session and owns no independent
-rights. A prompt cannot grant a provider or repository capability; live
-GitHub, OS and provider permissions remain authoritative.
+The current [user and agent terminology](https://github.com/Lazurio/LazurioPlatform/blob/4681f49720fa7a6a7ceaac6ec07f8bd05d4e2193/docs/decisions.md#f30--the-operator-replaces-the-principal)
+names the user as the person agents work with and for. The user has the final
+say. Under [decision 0089](https://github.com/Lazurio/LazurioPlatform/blob/fe72f68721e3f9968e8e52cee390af106f4e319c/docs/decision-register.md#0089--buddy-is-the-persons-trusted-personal-representative),
+Buddy represents that user within their rights and the mandates they give.
+A task agent is a temporary work session with no permissions of its own.
+Access comes from GitHub, the operating system and connected services.
+A prompt cannot grant it.
 
 The agent may use credentials and files available to its process. Lazurio's
-rules specify when that use is permitted. The operating system, AI tool's
-sandbox and provider controls enforce technical restrictions.
+rules specify when that use is permitted. The operating system, provider
+controls and any sandbox of the AI tool enforce technical restrictions. In a
+Lazurio Environment agents work with full access and without a sandbox: under
+[decision 0172](https://github.com/Lazurio/LazurioPlatform/blob/fe72f68721e3f9968e8e52cee390af106f4e319c/docs/decision-register.md#0172--agents-work-with-full-access-the-environment-is-the-boundary)
+the Environment is the boundary.
 
 ## Machine and Organization boundaries
 
@@ -75,7 +95,7 @@ isolated operating-system environments. A process with the same effective filesy
 that directory boundary. Stronger isolation requires separate machines or
 equivalent infrastructure.
 
-Personalspace is private to one principal and is not a shared Organization
+Personalspace is private to one user and is not a shared Organization
 store. This is an access and process boundary; it should not be described as
 cryptographic isolation unless a deployment separately provides that control.
 
@@ -93,22 +113,31 @@ exists.
 
 ## External applications and credentials
 
-The [integration standard](https://github.com/HumanAndMachines/Lazurio/blob/3c5bda5d54c5556a0e54f3c339d988aa911fda60/manual/external-app-integrations.md)
-prefers an official machine-local MCP server, then an official CLI, then a
-reviewed pinned implementation, with browser interaction as fallback. Each
-machine should use separately revocable provider credentials. New ChatGPT or
-claude.ai connectors and shared hosted brokers are outside the standard;
-an already deployed connector can be recorded as a transition state.
-Provider-operated remote MCP remains acceptable when configuration and token
-custody are per-machine. The default scope for a workflow that needs writes is
-read+write, while read-only is optional tightening. An OAuth token is a
-machine/session capability, and MCP approval settings do not automatically
-constrain CLI or shell access.
+Each connected app has exactly one path: its own tool, the Environment's
+Executor, or Composio where it is allowed, and agents use them in that order
+([Integrations at release v0.1.22](https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/integrations.md#the-path-rule)). The user connects an app
+themselves; agents never start a connection, and a custom MCP server goes into
+Executor only on the user's explicit instruction.
+
+Composio is the sole approved exception to the shared-broker ban and must be
+permitted for the Environment. It holds tokens and processes call content;
+connections belong to the Composio account and organization, not automatically
+to one machine. Decision 0162 excludes new ChatGPT or claude.ai connectors,
+other shared brokers, and scraping or browser-session servers. By rule, agents do not use
+the ChatGPT apps and connectors in their harness unless the Organization, or the
+user on a Personal Environment, allows them. In a Remote Environment Lazurio backs
+the rule with two settings in Codex's configuration; an app enabled by name and a
+configuration it cannot read stay unchanged and are reported.
+
+Write access is not approval to publish. An OAuth token can be used by a
+process that can reach it; MCP approvals do not automatically constrain CLI
+or shell access. See [Connecting an Environment to apps](/en/environment-app-connections/)
+for account scope and open questions.
 
 The [secret custody standard](https://github.com/HumanAndMachines/Lazurio/blob/3c5bda5d54c5556a0e54f3c339d988aa911fda60/manual/security/local-secret-custody.md)
-keeps real credentials outside Git in ignored, scoped custody paths or approved
-provider stores. It does not claim that Lazurio itself encrypts the endpoint,
-rotates every secret or replaces backup and incident controls.
+keeps real credentials outside Git. It does not claim that Lazurio itself
+encrypts the endpoint, rotates every secret or replaces backup and incident
+controls.
 
 ## Local and hosted services
 

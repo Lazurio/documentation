@@ -1,10 +1,10 @@
 ---
-title: Public references
-description: The evidence set used by Lazurio documentation.
+title: "Public references"
+description: "Lazurio and Microsoft source links and how their review dates are tracked."
 stableId: lazurio-doc-reference
 locale: en
-summary: Inspect the pinned Lazurio source and current Microsoft Learn pages behind architectural, security, privacy, and comparison claims.
-updatedAt: "2026-10-04"
+summary: "Lazurio and Microsoft source links and how their review dates are tracked."
+updatedAt: "2026-11-17"
 reviewedAt: "2026-10-04"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
@@ -50,18 +50,18 @@ legal translation.
 
 ## Microsoft provider documentation
 
-- [Microsoft Copilot architecture](https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-365-copilot-architecture)
-- [Data protection and auditing](https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-365-copilot-architecture-data-protection-auditing)
-- [Data, privacy, and security](https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-365-copilot-privacy)
-- [Requirements](https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-copilot-requirements)
-- [Extensibility with plugins](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/)
+- [Microsoft Copilot overview](https://learn.microsoft.com/en-us/copilot/plan/copilot-overview)
+- [Data protection and auditing](https://learn.microsoft.com/en-us/copilot/plan/architecture-data-protection-auditing)
+- [Data, privacy, and security](https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-privacy)
+- [Requirements](https://learn.microsoft.com/en-us/copilot/plan/microsoft-copilot-requirements)
+- [Copilot plugins](https://learn.microsoft.com/en-us/plugins/overview)
 
 ## Review contract
 
-The source map names an owner, review date and expiry for every reference;
-validation fails when evidence is stale. Trust-critical pages also require an
-exact-commit review before production publication. Pablo AI is the
-Organization Steward automation used for that review, not an independent
+The source map records an owner, review date and expiry for each reference.
+Expired evidence fails content validation. Trust-critical pages also require an
+exact-commit review before production publication. Pablo AI is the persona,
+an Organization's agent account, used for that review, not an independent
 auditor or certification of a customer's deployment. The deploy script checks
 for a clean main branch and an operator-supplied approved commit; matching that
 commit to the exact-head review remains an explicit delivery step.
