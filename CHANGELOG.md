@@ -2,6 +2,19 @@
 
 ## Unreleased
 
+- Add the dates now that the public decision register records them: both of its exceptions for entry without a tailnet have ended, so public entry as part of Lazurio has ended and the standard way into an Environment is only through the tailnet. Lazurio's reference Organization has been back in its tailnet since 2026-11-14 and the public entry of Personal Environments was removed on 2026-11-12. Architecture and the Tailscale guide (cs and en) say so, and the source `lazurio-decision-register-entry-without-tailnet` is re-pinned to LazurioPlatform main at 4c253f9 (reviewed 2026-11-29). No decision changes.
+- State entry without a tailnet only as far as the public decision register
+  supports it. Architecture and the Tailscale guide now say that decision 0243
+  retired it, that the register still lists two exceptions until they end
+  (Lazurio's reference Organization until its return to its tailnet, decision
+  0204, and the public entry of Personal Environments until its removal is
+  deployed) and that, as of 2026-11-27, it records neither as ended. They cite
+  the new source `lazurio-decision-register-entry-without-tailnet`, pinned to
+  LazurioPlatform main at ff5576b. A date for the reference Organization's
+  return is added once LazurioPlatform#1271 records it on main. Phone and
+  computer, Device approval and Ask the Organization Admin no longer give
+  readers steps for the reference Organization's public entry or a public
+  Environment. No decision changes.
 - Re-verify the five evidence sources due on 2026-12-12 and 2026-12-14
   against LazurioPlatform main and release v0.1.22 of 2026-11-17: `wispr-flow`
   and `codexbar` still support the recommended applications and are renewed

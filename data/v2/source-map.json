@@ -373,6 +373,16 @@
       "reviewDueAt": "2026-12-17"
     },
     {
+      "id": "lazurio-decision-register-entry-without-tailnet",
+      "title": "Lazurio decision register on main at 4c253f9 (29 November 2026): where entry without a tailnet still runs. Decision 0243 retires it; decision 0213's status says the mode runs nowhere, because the reference Organization, the last to run it, has been back in its tailnet since 2026-11-14 (decision 0204, 'What runs today'); decision 0246's 'What runs today' says the public entry of Personal Environments was removed on 2026-11-12",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/4c253f94eecd690e313cafa453209fb7fccf8efb/docs/decision-register.md",
+      "reviewOwner": "Matej Suchanek",
+      "reviewedAt": "2026-11-29",
+      "reviewDueAt": "2026-12-29"
+    },
+    {
       "id": "lazurio-platform-decision-f41",
       "title": "LazurioPlatform decision F41 with its addenda of 2026-10-09 and 2026-10-12, at release v0.1.22 (unchanged on main): the offline guide on an Environment's addresses, its formal Czech copy, and why its service worker is always updatable",
       "publisher": "Lazurio",
