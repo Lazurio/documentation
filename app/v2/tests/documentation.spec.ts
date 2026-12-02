@@ -130,11 +130,17 @@ test('the Guide, work tips and real application visuals are available in both lo
     await expect(page.getByText('Browser Use', { exact: true })).toBeVisible()
 
     await page.goto(`/${locale}/guide/recommended-apps/`)
-    for (const app of ['Wispr Flow', 'CodexBar', 'Amphetamine', 'Swatchfin']) {
+    for (const app of ['Wispr Flow', 'CodexBar', 'Amphetamine']) {
       const image = page.getByRole('img', { name: app })
       await expect(image).toBeVisible()
       await expect.poll(() => image.evaluate((element) => (element as HTMLImageElement).naturalWidth)).toBeGreaterThan(0)
     }
+    const swatchfin = page.locator('.lz-guide-app').filter({
+      has: page.getByRole('heading', { name: 'Swatchfin', exact: true }),
+    })
+    await expect(swatchfin.getByRole('heading', { name: 'Swatchfin', exact: true })).toBeVisible()
+    await expect(swatchfin.locator('a[data-analytics-app="swatchfin"]')).toHaveAttribute('href', 'https://swatchfin.onrender.com/')
+    await expect(swatchfin.getByRole('img')).toHaveCount(0)
     await expect(page.getByRole('heading', { name: 'Browser Use' })).toHaveCount(0)
   }
 })
