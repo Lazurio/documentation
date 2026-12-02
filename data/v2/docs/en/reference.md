@@ -4,7 +4,7 @@ description: "Lazurio and Microsoft source links and how their review dates are 
 stableId: lazurio-doc-reference
 locale: en
 summary: "Lazurio and Microsoft source links and how their review dates are tracked."
-updatedAt: "2026-11-17"
+updatedAt: "2026-12-02"
 reviewedAt: "2026-10-04"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
@@ -57,6 +57,10 @@ legal translation.
 - [Copilot plugins](https://learn.microsoft.com/en-us/plugins/overview)
 
 ## Review contract
+
+The **Last updated** date under a page title shows when the content last changed.
+The date of the last full factual review is recorded as `reviewedAt` in the
+page's source metadata and the [content index](/content-index.json).
 
 The source map records an owner, review date and expiry for each reference.
 Expired evidence fails content validation. Trust-critical pages also require an

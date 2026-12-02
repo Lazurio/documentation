@@ -1851,6 +1851,26 @@
       "reviewOwner": "Anna Blazickova",
       "reviewedAt": "2026-11-24",
       "reviewDueAt": "2026-12-24"
+    },
+    {
+      "id": "lazurio-platform-update-recovery",
+      "title": "Lazurio Platform v0.1.34: update order, content and builds, and forward recovery",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/v0.1.34/docs/update.md",
+      "reviewOwner": "Anna Blazickova",
+      "reviewedAt": "2026-12-02",
+      "reviewDueAt": "2027-01-02"
+    },
+    {
+      "id": "lazurio-platform-vault",
+      "title": "Lazurio Platform v0.1.34: Environment vault (F53) and secret requests (F54)",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/v0.1.34/docs/decisions.md#f53--every-environment-owns-its-vault-its-own-organization-in-the-networks-vaultwarden-created-by-its-technical-account",
+      "reviewOwner": "Anna Blazickova",
+      "reviewedAt": "2026-12-02",
+      "reviewDueAt": "2027-01-02"
     }
   ]
 }

@@ -4,7 +4,7 @@ description: "Odkazy na zdroje Lazuria a Microsoftu a pravidla jejich ověřová
 stableId: lazurio-doc-reference
 locale: cs
 summary: "Odkazy na zdroje Lazuria a Microsoftu a pravidla jejich ověřování."
-updatedAt: "2026-11-17"
+updatedAt: "2026-12-02"
 reviewedAt: "2026-10-04"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
@@ -50,6 +50,10 @@ ověření najdete v mapě zdrojů. Jazyková úprava stránky sama toto datum n
 - [Pluginy Copilotu](https://learn.microsoft.com/en-us/plugins/overview)
 
 ## Kontrola aktuálnosti
+
+Datum **Poslední aktualizace** pod titulkem ukazuje, kdy se obsah stránky
+naposledy změnil. Datum poslední kontroly všech tvrzení najdete v poli
+`reviewedAt` ve zdrojových metadatech stránky a v [indexu obsahu](/content-index.json).
 
 Soubor `data/v2/source-map.json` ve veřejném repozitáři uvádí u každého
 zdroje odpovědnou osobu a data poslední i příští kontroly. Jakmile platnost zdroje skončí,

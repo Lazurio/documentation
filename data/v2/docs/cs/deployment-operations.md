@@ -4,12 +4,14 @@ description: "Jak připravit nasazení, určit odpovědné osoby a ověřit obno
 stableId: lazurio-doc-deployment-operations
 locale: cs
 summary: "Jak připravit nasazení, určit odpovědné osoby a ověřit obnovu i odebrání přístupu."
-updatedAt: "2026-11-17"
+updatedAt: "2026-12-02"
 reviewedAt: "2026-09-15"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
+  - lazurio-platform-update-recovery
+  - lazurio-platform-content-sync
   - lazurio-user-roles-current
   - lazurio-readme
   - lazurio-platform-readme-release
@@ -120,12 +122,16 @@ Výsledky testů uložte spolu s rozhodnutím o nasazení.
 
 ## Aktualizace a návrat k předchozí verzi
 
-Zdrojové soubory Lazuria, konfigurace Organizace a jednotlivé moduly se
-verzují nezávisle. Aktualizace mají posouvat čisté primární pracovní kopie,
-projít deklarovanými kontrolami a vstoupit do produkce z přesně určeného
-zkontrolovaného commitu. Návrat k předchozí verzi se týká jen dotčeného
-repozitáře nebo nasazení; nesmí obnovit odvolané přihlašovací údaje ani
-zastaralá oprávnění.
+Provozovatel příkazem [`lazurio update`](https://github.com/Lazurio/LazurioPlatform/blob/v0.1.34/docs/update.md) sladí
+deklarovaný obsah, připraví sestavení změněných aplikací a aktualizuje Lazurio.
+Každá část hlásí výsledek zvlášť. Před aktualizací pracovní kopie si uložte
+rozpracované změny. Které kopie se aktualizují, popisuje
+[synchronizace obsahu](https://github.com/Lazurio/LazurioPlatform/blob/v0.1.34/docs/content-sync.md).
+
+Když se Lazurio po aktualizaci nespustí běžným způsobem, použijte
+[režim obnovy](https://github.com/Lazurio/LazurioPlatform/blob/v0.1.34/docs/recovery-mode.md) nebo nainstalujte novější verzi.
+Obnovu modulu nebo návrat jeho nasazení řídí pravidla modulu. Při obnově
+ponechte odvolané přihlašovací údaje a zastaralá oprávnění mimo provoz.
 
 ## Otázky, které musí zodpovědět provozovatel
 

@@ -4,12 +4,13 @@ description: "Která data může agent použít a jak otestovat skutečná omeze
 stableId: lazurio-doc-data-access-security
 locale: cs
 summary: "Která data může agent použít a jak otestovat skutečná omezení přístupu."
-updatedAt: "2026-11-21"
+updatedAt: "2026-12-02"
 reviewedAt: "2026-10-24"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
+  - lazurio-platform-vault
   - lazurio-buddy-gen4-folder
   - lazurio-user-roles-current
   - lazurio-external-apps-0162
@@ -95,6 +96,15 @@ a kontroly, které čtou jen metadata. Konkrétní nasazení musí zajistit zabe
 obměnu přihlašovacích údajů a postup při incidentu. Samotný standard
 tato opatření nezaručuje. Vedle vyhrazených cest mimo Git
 lze použít schválené úložiště poskytovatele.
+
+### Tajné údaje pro agenty
+
+Pokud má vaše Prostředí nastavený trezor, otevřete **Aplikace → Trezor**.
+Když agent požádá o tajný údaj, zadejte ho na stránce žádosti. Do trezoru
+Prostředí dejte jen údaje, které agent potřebuje k práci. Vlastní trezor
+a trezor Organizace pro lidi držte zvlášť. Tajné údaje nevkládejte do chatu
+ani do Gitu. Pokud stránka Trezor hlásí nedostupnost, řiďte se postupem,
+který ukazuje, nebo požádejte správce Prostředí.
 
 ## Hrozby, které je potřeba otestovat
 
