@@ -135,24 +135,32 @@ test('the Guide, work tips and real application visuals are available in both lo
       await expect(image).toBeVisible()
       await expect.poll(() => image.evaluate((element) => (element as HTMLImageElement).naturalWidth)).toBeGreaterThan(0)
     }
+    const swatchfin = page.locator('.lz-guide-app').filter({
+      has: page.getByRole('heading', { name: 'Swatchfin', exact: true }),
+    })
+    await expect(swatchfin.getByRole('heading', { name: 'Swatchfin', exact: true })).toBeVisible()
+    await expect(swatchfin.locator('a[data-analytics-app="swatchfin"]')).toHaveAttribute('href', 'https://swatchfin.onrender.com/')
+    await expect(swatchfin.getByRole('img')).toHaveCount(0)
     await expect(page.getByRole('heading', { name: 'Browser Use' })).toHaveCount(0)
   }
 })
 
-test('consented Guide app clicks include Amphetamine but not Browser Use tips', async ({ page }) => {
+test('consented Guide app clicks include Swatchfin and Amphetamine but not Browser Use tips', async ({ page }) => {
   await page.route('https://www.googletagmanager.com/**', (route) => route.fulfill({ status: 204, body: '' }))
   await page.goto('/en/guide/recommended-apps/?__analytics_test=1')
   await page.getByRole('button', { name: 'Allow all' }).click()
 
-  const appEvent = await page.evaluate(() => {
-    const link = document.querySelector('a[data-analytics-app="amphetamine"]')
-    if (!(link instanceof HTMLAnchorElement)) throw new Error('Amphetamine link is missing')
-    link.addEventListener('click', (event) => event.preventDefault(), { once: true })
-    link.click()
-    const dataLayer = (window as Window & { dataLayer?: unknown[][] }).dataLayer ?? []
-    return dataLayer.find((entry) => entry[0] === 'event' && entry[1] === 'guide_app_click')
-  })
-  expect(appEvent?.[2]).toMatchObject({ app: 'amphetamine', content_group: 'guide' })
+  for (const app of ['amphetamine', 'swatchfin']) {
+    const appEvent = await page.evaluate((appName) => {
+      const link = document.querySelector(`a[data-analytics-app="${appName}"]`)
+      if (!(link instanceof HTMLAnchorElement)) throw new Error(`${appName} link is missing`)
+      link.addEventListener('click', (event) => event.preventDefault(), { once: true })
+      link.click()
+      const dataLayer = (window as Window & { dataLayer?: unknown[][] }).dataLayer ?? []
+      return dataLayer.find((entry) => entry[0] === 'event' && entry[1] === 'guide_app_click' && (entry[2] as { app?: string })?.app === appName)
+    }, app)
+    expect(appEvent?.[2]).toMatchObject({ app, content_group: 'guide' })
+  }
 
   // Browser Use is a capability of the Colleague's own tool, not a product:
   // the work tip must not link out to a third-party site or carry a click event.
