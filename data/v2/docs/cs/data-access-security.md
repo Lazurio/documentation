@@ -4,21 +4,22 @@ description: "Která data může agent použít a jak otestovat skutečná omeze
 stableId: lazurio-doc-data-access-security
 locale: cs
 summary: "Která data může agent použít a jak otestovat skutečná omezení přístupu."
-updatedAt: "2026-10-28"
-reviewedAt: "2026-10-28"
-reviewOwner: Anna Blazickova
+updatedAt: "2026-12-02"
+reviewedAt: "2026-10-24"
+reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
-  - lazurio-external-apps-current
+  - lazurio-platform-vault
+  - lazurio-buddy-gen4-folder
+  - lazurio-user-roles-current
+  - lazurio-external-apps-0162
+  - lazurio-decision-0162
+  - lazurio-platform-folder-manual
   - lazurio-architecture
   - lazurio-collaboration-model
   - lazurio-external-apps
   - lazurio-secret-custody
-  - lazurio-platform-integrations-current
-  - lazurio-platform-vault-current
-  - lazurio-platform-chatgpt-apps-policy
-  - lazurio-platform-chatgpt-apps-main
 audience:
   - it-admin
   - decision-maker
@@ -37,11 +38,9 @@ Hranice důvěry určuje, kam může dosáhnout přístup nebo napadený proces.
 Oddělené složky například pomáhají uspořádat práci, ale samy nezabrání
 programu se stejnými právy číst jejich obsah.
 
-<span id="principál-a-task-agent"></span>
-
 ### Uživatel a agent
 
-Agent pracuje jménem přihlášeného uživatele a nemá vlastní oprávnění.
+Task Agent pracuje jménem přihlášeného uživatele a nemá vlastní oprávnění.
 Prompt mu nevytvoří přístup k repozitáři ani ke službě. Text pravidel zároveň
 neodebere schopnost, kterou už proces klienta má: čitelný soubor, aktivní
 relace nebo zpřístupněný přihlašovací údaj mohou být pro klienta použitelné.
@@ -59,19 +58,18 @@ zařízení nebo rovnocennou infrastrukturu.
 
 ### Personalspace
 
-Personalspace je soukromý prostor jednoho Principála, nikoli sdílené firemní
+Personalspace je soukromý prostor jednoho uživatele, nikoli sdílené firemní
 úložiště. Firemní informace, které potřebují další Kolegové, patří do
 schváleného úložiště Organizace. Personalspace nesmí sloužit k přenosu dat
 mezi přístupovými hranicemi.
 
 ### Externí aplikace
 
-[Standard integrací](https://github.com/HumanAndMachines/Lazurio/blob/b41fc7d01f748ebc4724535ce811ffceded38fdb/manual/external-app-integrations.md)
-pro nové propojení upřednostňuje oficiální MCP server, potom oficiální CLI,
-povolené Composio, prověřené open-source řešení a nakonec prohlížeč pod
-dohledem uživatele. Vlastní MCP servery v Lazuriu spravuje Executor.
-Při práci s již připojenou aplikací agent použije její nástroj, Executor nebo
-Composio podle evidované cesty, v tomto pořadí.
+Každá připojená aplikace má právě jednu cestu: vlastní nástroj z Nastavení →
+Nástroje, Executor Prostředí, nebo Composio tam, kde je povolené. Aplikaci
+připojuje uživatel sám, protože přihlášení je jeho souhlas; agent připojení
+nikdy sám nezahajuje. Vlastní MCP server patří do Executoru, a jen na výslovný
+pokyn uživatele. Viz [Napojení Prostředí na aplikace](/cs/environment-app-connections/).
 
 Composio je povolený zprostředkovatel jen tam, kde jeho použití dovoluje
 Organizace nebo uživatel Osobního Prostředí. Composio uchovává přihlašovací
@@ -90,44 +88,23 @@ a omezení zápisu ověřte podle [návodu k propojení aplikací](/cs/environme
 
 ### Tajné a přihlašovací údaje
 
-[Standard správy tajných údajů](https://github.com/HumanAndMachines/Lazurio/blob/b41fc7d01f748ebc4724535ce811ffceded38fdb/manual/security/local-secret-custody.md)
+[Standard správy tajných údajů](https://github.com/HumanAndMachines/Lazurio/blob/3c5bda5d54c5556a0e54f3c339d988aa911fda60/manual/security/local-secret-custody.md)
 udržuje skutečné přihlašovací údaje mimo Git. Lokální úložiště jsou oddělená
-podle vlastníka nebo Organizace a verzované soubory obsahují pouze schémata,
-názvy proměnných a pokyny. Konkrétní nasazení musí zajistit zabezpečení zařízení, ochranu záloh,
+podle vlastníka nebo Organizace a verzované soubory obsahují pouze standardní
+cesty, odkazy na lokální umístění, názvy proměnných, pokyny bez tajných údajů
+a kontroly, které čtou jen metadata. Konkrétní nasazení musí zajistit zabezpečení zařízení, ochranu záloh,
 obměnu přihlašovacích údajů a postup při incidentu. Samotný standard
 tato opatření nezaručuje. Vedle vyhrazených cest mimo Git
 lze použít schválené úložiště poskytovatele.
 
-### Připojujte přes katalog
+### Tajné údaje pro agenty
 
-Otevřete Apps → Integrace a kartu aplikace. Přihlásíte se zde vy; agent vám
-předá odkaz a potom ověří účet. Vlastní MCP servery patří na váš výslovný
-pokyn do Executoru. Nastavování zvlášť v každém AI klientu není současnou
-cestou Lazuria.
-
-Schválené pravidlo vypíná aplikace z ChatGPT uvnitř Prostředí ve výchozím
-stavu. Povolit je může příslušný Admin či uživatel, jen pro mezery v katalogu.
-Implementace je novější než v0.1.14; starší instalace není důkazem technického
-vynucování. Existující konektor na vašem počítači je samostatný přechodný případ.
-Podrobnosti uvádí [pravidlo a omezení podle verze](/cs/environment-app-connections/#aplikace-z-chatgpt).
-
-Executor některá volání pozastaví, ale ve výchozím režimu je obnoví agent.
-Není to obecná záruka schválení člověkem a netýká se všech cest přes CLI nebo
-řídicí API. Přesný rozsah popisují [kontroly Integrací](/cs/environment-app-connections/).
-
-### Použijte Trezor Prostředí
-
-V podporovaném nastaveném Prostředí otevřete Apps → Trezor. Agenti používají
-technický účet Prostředí, nikoli váš hlavní osobní účet. Trezor Organizace pro
-lidi je oddělený: agentům předejte jen vybrané položky zkopírované do Trezoru
-Prostředí. Osobní Prostředí připojuje samostatný účet agentů ve službě Bitwarden
-zvolené uživatelem.
-
-Potřebuje-li agent tajný údaj, může připravit `lazurio vault request`.
-Hodnotu vyplňte na stránce žádosti v Apps → Trezor, nikoli v chatu nebo
-verzovaném souboru. Nasazení bez nastaveného trezoru nejprve potřebuje podporované
-připojení; samotná existence funkce nedokazuje připojení konkrétního trezoru.
-Zabezpečte zařízení, zálohy, obměnu údajů i vyšší hranici správy hostitele.
+Pokud má vaše Prostředí nastavený trezor, otevřete **Aplikace → Trezor**.
+Když agent požádá o tajný údaj, zadejte ho na stránce žádosti. Do trezoru
+Prostředí dejte jen údaje, které agent potřebuje k práci. Vlastní trezor
+a trezor Organizace pro lidi držte zvlášť. Tajné údaje nevkládejte do chatu
+ani do Gitu. Pokud stránka Trezor hlásí nedostupnost, řiďte se postupem,
+který ukazuje, nebo požádejte správce Prostředí.
 
 ## Hrozby, které je potřeba otestovat
 
@@ -160,8 +137,11 @@ zvoleného poskytovatele, typ účtu, případný region, zapnutou telemetrii,
 podmínky uchovávání dat a případnou dohodu o nulové retenci. Tyto vlastnosti se
 od poskytovatele automaticky nepřenášejí na Lazurio jako celek.
 
-Dashboard, hostovaný týmový workspace a osobní služby Resident/Buddy jsou
-volitelné nebo se nasazují samostatně. U každé zapnuté služby určete
+Dashboard, hostovaný týmový workspace a hostovaná Osobní Prostředí jsou
+volitelné nebo se nasazují samostatně. V Osobním Prostředí převedeném na Buddyho
+GEN4 (Lazurio 0.1.24 a novější) běží Buddy uvnitř Lazuria, ne jako samostatná
+služba; Prostředí, které ještě převedené není, má do převodu dřívější službu
+Buddyho. U každé zapnuté služby určete
 provozovatele, identitu, úložiště, síťovou cestu, zpracovatele dat, logy, dobu
 uchování, zálohy, mazání a postup při incidentu. Přítomnost zdrojového kódu
 nedokazuje, že služba běží.

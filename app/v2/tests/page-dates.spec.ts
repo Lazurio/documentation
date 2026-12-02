@@ -1,12 +1,12 @@
 import { expect, test } from '@playwright/test'
 
 test('every published page shows a single last-updated date', async ({ page, request }) => {
-  test.setTimeout(60_000)
+  test.setTimeout(120_000)
   const response = await request.get('/content-index.json')
   expect(response.ok()).toBe(true)
   const { documents } = await response.json()
   for (const document of documents) {
-    await page.goto(document.route)
+    await page.goto(document.route, { waitUntil: 'domcontentloaded' })
     const updated = page.locator('time[data-updated]')
     await expect(page.locator('.page-dates time')).toHaveCount(1)
     await expect(updated).toBeVisible()

@@ -4,21 +4,32 @@ description: "Terms for everyday work, administration and development in Lazurio
 stableId: lazurio-doc-guide-glossary
 locale: en
 summary: "Terms for everyday work, administration and development in Lazurio."
-updatedAt: "2026-11-01"
-reviewedAt: "2026-11-01"
+updatedAt: "2026-11-21"
+reviewedAt: "2026-11-05"
 reviewOwner: Anna Blazickova
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
+  - lazurio-buddy-gen4-folder
+  - lazurio-buddy-gen4-sign
+  - lazurio-decision-register-access-0245-0247
+  - lazurio-user-roles-current
   - lazurio-product-vocabulary
   - lazurio-readme
   - lazurio-architecture
   - lazurio-collaboration-model
   - lazurio-onboarding-decision-register
+  - lazurio-decision-0234-role-names
   - lazurio-platform-folder-manual
   - lazurio-platform-launchpad-texts
+  - lazurio-platform-module-standard
+  - lazurio-platform-module-parts-f14
+  - lazurio-platform-marketplace
+  - lazurio-platform-release-v0-1-21
+  - lazurio-marketplace-registry
   - github-about-pull-requests
   - github-protected-branches
+  - lazurio-platform-shell-texts
 audience:
   - it-admin
   - decision-maker
@@ -52,7 +63,8 @@ kind of hosted Environment.
 
 **Apps (called Launchpad in older sources)** The part of Lazurio where
 you open Organization applications. Within an Environment, switch between
-Chat, Apps and Automate.
+Chat, Apps and Automate. In English, its home page and the browser tab still
+show "Launchpad" (release v0.1.21).
 
 **Chat** The part of an Environment where you work with agents, one thread
 per task. In an Environment it is T3 Code.
@@ -85,11 +97,15 @@ area, such as sales or product.
 **Workspace** The part of an Organization that contains applications for
 day-to-day work.
 
-**Module** One specific application in an Organization, such as Mission
-Control or Knowledgebase.
+**Module** One area of your work, such as orders, the website or
+recipes. It keeps together the process agents follow, the data the work is
+about, and the app in which you see and change it. Mission Control and
+Knowledgebase are modules. See [Modules](/en/guide/modules/).
 
-**Marketplace** A place to discover additional applications and extensions
-for Lazurio.
+**Marketplace** The place at the bottom of Apps for module templates. A
+template is added to your Organization as your own private copy. Since version
+0.1.21, released on 13 November 2026, it offers the templates of Lazurio's
+public registry.
 
 **Mission Control** The place for managing work. It shows what is being
 addressed, who is responsible, and what should happen next.
@@ -105,7 +121,7 @@ needs your consent.
 
 **Personal Workspace** Your private working content in a Personal
 Environment. It serves you and your Buddy, rather than the Organization.
-Older technical sources call it Personalspace.
+Technical sources call it Personalspace.
 
 **Colleague (Kolega)** A user in an Organization. Their roles and Teams
 decide what they may do.
@@ -122,14 +138,23 @@ responsible user answers for it. It is not a separate kind of Environment.
 representative. Buddy belongs to your Personal Environment and acts only
 within your rights and the mandates you give. Billing, secrets, access
 changes, and a merge or publication outside an explicit mandate always need
-your consent to that exact step.
+your consent to that exact step. In Buddy GEN4 (a Personal Environment on
+Lazurio 0.1.24 or later, after its move from the earlier Buddy) you open Buddy
+from the figure at the bottom right of the pages of your Personal Environment's
+Lazurio: he is a thread in a window, in the same T3 Code as Chat, and works in
+the folder `~/Buddy` with the Environment's own tools and AI source, with no
+sign-in or Telegram of his own. The mark on his figure says what is going on:
+none when all is quiet, “?” when a question waits for you, a dot when he has
+answered, “!” when something failed; a grey figure with a struck-through mark
+means his state cannot be read right now. His name and how he addresses you
+are set in Settings → Buddy.
 
 **Prompt** A request you write for AI. For example: “Prepare an overview of
 unpaid invoices and explain what I should address first.”
 
 **Start** Turn an application on so it can be used.
 
-**Open** Go to the selected application. If it is not running yet, Launchpad
+**Open** Go to the selected application. If it is not running yet, Lazurio
 may start it first.
 
 **Stop** Turn off a locally running application. This does not delete its
@@ -144,18 +169,71 @@ with the latest changes.
 
 <div class="lz-glossary">
 
-**User** An Organization user. They use available applications but do not
-normally change their source code or Organization settings.
+**User** The person agents work with and for, who has the final say. Agents
+act on their behalf within their live rights and the task they were given.
+The bare word user names no role. When someone is to be made an "admin" or a
+"user", say whether the Organization or which application is meant.
 
-**Builder** An Organization member who creates and changes applications.
-Their exact capabilities are determined by actual GitHub permissions.
+**Role** A named access of a person at one level: in the Organization, in a
+module, in an application or in an Environment. It is written with a capital
+initial and always names its level, such as Organization Admin or
+Application User. A role name authorizes nothing by itself; actual access
+decides.
 
-**Steward** Reviews changes, helps complete them and may publish them
-within their permissions. This role looks after quality in an Organization.
+**Organization Owner** Owns the GitHub Organization in which the
+Organization lives (GitHub's owner role). Appoints and removes Organization
+Admins. Gets no access to Environments by that alone.
 
-**Admin** An Organization administrator with extended permissions. They
-manage access and important settings, but this does not grant access to
-another person's Personalspace.
+**Organization Admin** Manages the Organization's members, Teams, access and
+Environments; this does not grant access to another person's Personalspace
+or to anyone's Personal Environment. Today an active Organization Owner
+performs the Organization Admin's administrative acts, such as approving
+devices and answering requests, and gets no access to any Environment by
+them. For GEN4 it is decided as a role of Lazurio that an Organization
+Owner appoints (not yet deployed).
+
+**Organization Member** Every other person in the Organization. What they may
+do follows from their roles in modules and applications. As the target,
+membership in Lazurio decides, which needs no GitHub account; for now, live
+membership of the GitHub Organization decides.
+
+**Module Reader** Reads a module's source code and changes nothing. GitHub's
+`pull` permission. This role by itself gives no role in the module's
+application.
+
+**Module Contributor** Builds the module and proposes changes. GitHub's
+`push` permission on a repository that can have branch rules.
+
+**Module Maintainer** May also merge the module's protected `main` and
+release it. GitHub's `maintain` permission, or `push` where the repository
+cannot have branch rules.
+
+**Module access** The setting that holds a person's or a Team's role in a
+module. It is not a role itself. Whoever has no role in a module has no
+access to it.
+
+**Application Admin** A role in a module's application, decided and not yet
+deployed (decision 0231). What it may do is the Organization's rule in the
+module's code. Without any setting, the
+Application Admins are the Organization Admin and whoever has the whole
+Environment where the application runs. A role in the module gives no role in
+its application.
+
+**Application User** The other role in a module's application, also not yet
+deployed. What it may do is also the Organization's rule in the module's code.
+
+**Assigned User** The person a Work Environment is assigned to.
+
+**Service entry** Entry to an Environment for someone other than its
+Assigned User. It is not a role. As decided for GEN4 and not yet deployed
+(decision 0247), the Organization Admin will have service entry to every Work and
+Team Environment of their Organization, never to a Personal Environment:
+the Admin opens it with a reason, it passes a recording entry point, and by
+default the Admin only observes. Anyone else has it only when it is granted
+for one Environment.
+
+**Persona** An Organization's agent account, such as Henry's. It never names
+a person's role.
 
 **Principal** A term for the responsible identity in older Lazurio sources.
 Current copy uses “user” for the person who assigns work and has the final say.
@@ -195,7 +273,9 @@ before it enters the official version.
 
 **Draft pull request** A pull request that is still in progress. GitHub does
 not let anyone merge it until it is marked ready for review. Agents in
-Lazurio open one as soon as they start a change.
+Lazurio open one as soon as they start a change; where the repository's
+GitHub plan offers no drafts, they open an ordinary pull request and say in
+its description that the work is in progress.
 
 **Review** A check of a pull request by someone other than its author before
 it is merged. On a protected branch, GitHub can require an approving review.
@@ -225,8 +305,10 @@ repository permissions. A role name alone grants no access.
 
 </div>
 
-These names follow the public [Lazurio decisions](https://github.com/Lazurio/LazurioPlatform/blob/4d5ee62a963a0ae2fc98287f0072e739ff6d2cd8/docs/decision-register.md),
+These names follow the public [Lazurio decisions](https://github.com/Lazurio/LazurioPlatform/blob/fe72f68721e3f9968e8e52cee390af106f4e319c/docs/decision-register.md),
 especially 0170 and 0207 with their addenda, 0169 for Henry and 0089 for
-Buddy. A particular installation may still show older labels; technical
+Buddy. [Decision 0234](https://github.com/Lazurio/LazurioPlatform/blob/7db84856de0181645884f18893aa9579804c20eb/docs/decision-register.md#0234--the-names-of-access-roles-one-vocabulary-for-every-text-screen-and-agent)
+sets the names of roles; the earlier names Builder, Steward and User no
+longer name roles. A particular installation may still show older labels; technical
 names and commands stay unchanged. The [onboarding course](/en/guide/course/)
 uses these terms step by step.

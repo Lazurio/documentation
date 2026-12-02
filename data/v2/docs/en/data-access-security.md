@@ -4,21 +4,22 @@ description: "Which data an agent can use and how to test access restrictions."
 stableId: lazurio-doc-data-access-security
 locale: en
 summary: "Which data an agent can use and how to test access restrictions."
-updatedAt: "2026-10-28"
-reviewedAt: "2026-10-28"
-reviewOwner: Anna Blazickova
+updatedAt: "2026-12-02"
+reviewedAt: "2026-10-24"
+reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
-  - lazurio-external-apps-current
+  - lazurio-platform-vault
+  - lazurio-buddy-gen4-folder
+  - lazurio-user-roles-current
+  - lazurio-external-apps-0162
+  - lazurio-decision-0162
+  - lazurio-platform-folder-manual
   - lazurio-architecture
   - lazurio-collaboration-model
   - lazurio-external-apps
   - lazurio-secret-custody
-  - lazurio-platform-integrations-current
-  - lazurio-platform-vault-current
-  - lazurio-platform-chatgpt-apps-policy
-  - lazurio-platform-chatgpt-apps-main
 audience:
   - it-admin
   - decision-maker
@@ -39,7 +40,7 @@ the same permissions from reading their contents.
 
 ### Identity and session
 
-A task agent works for the signed-in principal and owns no separate rights. A
+A task agent works for the signed-in user and owns no separate rights. A
 prompt creates no repository or provider grant. At the same time, policy text
 cannot remove a capability already available to the process: a readable file,
 active session or exposed credential may be usable by the client.
@@ -55,18 +56,17 @@ cross company boundaries.
 
 ### Personalspace
 
-Personalspace is private to one principal, not a shared company store. Company
+Personalspace is private to one user, not a shared company store. Company
 knowledge needed by colleagues belongs in an authorized Organization source of
 truth rather than another person's private context.
 
 ### External tools and secrets
 
-For a new connection, the [integration standard](https://github.com/HumanAndMachines/Lazurio/blob/b41fc7d01f748ebc4724535ce811ffceded38fdb/manual/external-app-integrations.md)
-prefers an official MCP server, then an official CLI, permitted Composio,
-a reviewed open-source implementation and finally supervised browser use.
-Executor manages custom MCP servers in Lazurio. For an existing connection,
-agents use the app's tool, Executor or Composio according to its recorded
-route, in that order.
+Every connected app has exactly one path: its own tool from Settings → Tools,
+the Environment's Executor, or Composio where it is allowed. The user connects
+an app themselves, because signing in is their consent; agents never start a
+connection. A custom MCP server goes into Executor only on the user's explicit
+instruction. See [Connecting an Environment to apps](/en/environment-app-connections/).
 
 Composio is an approved broker only where the Organization or Personal
 Environment user permits it. Composio holds credentials and processes call
@@ -85,37 +85,14 @@ and write restrictions in [Connecting an Environment to apps](/en/environment-ap
 Real credentials stay outside Git in scoped ignored paths or approved provider
 stores. Endpoint, backup, rotation and incident controls must protect them.
 
-### Connect through the catalog
+### Secrets for agents
 
-Open Apps → Integrations and the app's card. You sign in there; the agent
-returns the card link and verifies the account afterwards. Custom MCP servers
-belong in Executor on your explicit instruction. A separate AI-client setup is
-not the current Lazurio route.
-
-The approved ChatGPT-app policy is default-off inside an Environment, with
-Admin/user permission and only for gaps in the catalog. Its implementation is
-newer than v0.1.14; an older installation is not proof of technical enforcement.
-An existing connector on your own computer is a separate transition case.
-See the [version and policy details](/en/environment-app-connections/#chatgpt-apps).
-
-Executor pauses certain calls, but in the default mode the agent resumes them.
-This is not a universal human-approval gate and does not cover every CLI or
-management API path. [Integration controls](/en/environment-app-connections/)
-explain the exact scope.
-
-### Use the Environment vault
-
-For a supported configured Environment, use Apps → Vault. Agents use the
-Environment's technical account, not your personal master account. The
-Organization vault for people is separate: give agents only the selected
-items copied into their Environment vault. Personal Environments connect a
-separate agent account in the user's chosen Bitwarden service.
-
-If an agent needs a secret, it can prepare a `lazurio vault request`. Enter
-the value on the request page in Apps → Vault, not in chat or a tracked file.
-A deployment without a configured vault needs its supported setup first;
-the feature's presence does not prove that any particular vault is connected.
-Protect the endpoint, backups, rotation and the higher host-administration boundary.
+If your Environment has a configured vault, open **Apps → Vault**. When an
+agent asks for a secret, enter it on the request page. Give the Environment's
+vault only the credentials its work requires. Keep your personal or
+Organization vault for people separate, and keep secret values out of chat
+and Git. If the Vault page says it is unavailable, follow the setup instructions
+there or ask the person who manages the Environment.
 
 ## Threats to test
 
@@ -141,8 +118,11 @@ model provider. Lazurio does not handle those model requests itself. The operato
 authentication, telemetry, retention and region where relevant. This site
 makes no universal training or retention claim across providers.
 
-Dashboard, hosted team workspaces and per-owner Resident/Buddy services are
-optional or separately deployed. If enabled, each needs its own operator,
+Dashboard, hosted team workspaces and hosted Personal Environments are
+optional or separately deployed. In a Personal Environment moved to Buddy GEN4
+(Lazurio 0.1.24 and later), Buddy runs inside Lazurio rather than as a
+separate service; an Environment not yet moved still runs the earlier Buddy
+service until its move. If enabled, each needs its own operator,
 identity, storage, network path, processor list, logs, retention, backup,
 deletion and incident controls. Source code being present does not prove that a
 service is active.

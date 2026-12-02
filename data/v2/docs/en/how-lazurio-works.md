@@ -4,15 +4,16 @@ description: "Who assigns work, how an agent prepares a draft and who approves p
 stableId: lazurio-doc-how-it-works
 locale: en
 summary: "Who assigns work, how an agent prepares a draft and who approves publication."
-updatedAt: "2026-10-28"
-reviewedAt: "2026-10-28"
-reviewOwner: Anna Blazickova
+updatedAt: "2026-12-02"
+reviewedAt: "2026-11-05"
+reviewOwner: Matej Suchanek
 sourceRefs:
+  - lazurio-platform-readme-release
+  - lazurio-user-roles-current
+  - lazurio-onboarding-decision-register
   - lazurio-readme
   - lazurio-architecture
   - lazurio-collaboration-model
-  - lazurio-platform-release-current
-  - lazurio-platform-content-sync
 audience:
   - it-admin
   - decision-maker
@@ -25,11 +26,28 @@ the result. The agent may prepare a document, an application change or other
 work. Publishing or deploying that result requires approval from someone
 authorized to make the decision. The agent cannot authorize itself.
 
-The [glossary](/en/guide/glossary/) explains Environment, Buddy and Apps. Older technical sources also use Principal and Personalspace.
+The model at the referenced revision is described in the [Lazurio architecture](https://github.com/HumanAndMachines/Lazurio/blob/3c5bda5d54c5556a0e54f3c339d988aa911fda60/ARCHITECTURE.md)
+and the [rules for working with agents](https://github.com/HumanAndMachines/Lazurio/blob/3c5bda5d54c5556a0e54f3c339d988aa911fda60/AGENTS.md).
 
-## Five useful concepts
+User, Buddy and task agent below follow the current user and agent
+vocabulary; Organization, Workspace module and Personalspace still describe
+the older source model. For current Environment and Apps names, see the
+[glossary](/en/guide/glossary/). What a module is
+today is explained in [Modules](/en/guide/modules/), and how the parts fit
+together in [Architecture](/en/architecture/).
 
-**User** is the person for whom work is done. Their actual permissions and instructions define what the agent may do. Older sources call this identity the Principal.
+## Who does what
+
+**User** is the person agents work with and for. The user holds real
+permissions and has the final say. In an Organization, that person is a
+**Colleague**, whose roles and Teams decide what they may do. The bare word
+user names no role: roles always name their level, such as Organization Admin,
+Module Contributor or Application User. A role name alone does not grant
+access.
+
+**Buddy** is the user's personal AI representative. It acts on the user's
+behalf within their rights and the mandates they give; it is not a separate
+user.
 
 **Task agent** is the active tool session. It works for the user and has
 no independent authority. It can propose and prepare; a prompt does not make it
@@ -44,7 +62,7 @@ remains one shared trust domain rather than a set of isolated operating-system e
 Organization. It has its own rules for running, testing and deployment.
 You can change it or restore a previous version independently.
 
-**Personal Workspace** is private to one user in a Personal Environment. Older technical sources call it Personalspace. It is not an organizational
+**Personalspace** is private to one user. It is not an organizational
 collaboration store and is never a shortcut for moving company data across
 access boundaries.
 
@@ -69,7 +87,7 @@ the result; it does not mean that all preceding work stays on your machine.
     <source media="(max-width: 80rem)" srcset="/diagrams/draft-publication-flow-mobile.svg" />
     <img src="/diagrams/draft-publication-flow.svg" alt="A person defines the outcome, an Agent prepares a proposed change and proof, and the change takes effect only when the account is allowed to perform it and the responsible person approves it." />
   </picture>
-  <figcaption>The Agent prepares; it does not self-authorize. Older sources call the responsible identity the Principal.</figcaption>
+  <figcaption>The agent prepares the result. The authorized user decides whether to publish it.</figcaption>
 </figure>
 
 Git provides the clearest mechanical version of this flow. A task agent with
@@ -95,13 +113,11 @@ does not restrict anything by itself.
 
 ## What runs today
 
-Platform v0.1.14 ships CLI, Apps, diagnostics and the component that generates
-agent instructions in the Lazurio Folder. Users install a release rather than
-clone the product's source. Organization repositories and modules remain
-separate versioned content. `lazurio update` synchronizes clean content, builds
-changed modules and updates the product; each part reports its own result.
+Install Lazurio Platform as a versioned release. One program includes the
+CLI and Apps and generates the instructions agents read in your Lazurio Folder.
+Day-to-day work uses that installation and the separate working copies of your
+Organization and modules. See [deployment and operations](/en/deployment-operations/).
 
-Model requests follow the selected AI client's and provider's terms. Lazurio
-Account, the Organization overview, hosted services and Buddy have their own
-availability and operating requirements. They are not hidden dependencies of
-every self-hosted installation. See [deployment](/en/deployment-operations/).
+Your chosen AI client and model provider process requests under their own
+terms. Hosted services have their own operating requirements. The
+[IT guide](/en/it-administrators/) explains what to check for your deployment.

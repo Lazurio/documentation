@@ -6,15 +6,16 @@ tableOfContents: false
 stableId: lazurio-doc-overview
 locale: cs
 summary: "První kroky, návody a podklady pro nasazení Lazuria."
-updatedAt: "2026-10-28"
-reviewedAt: "2026-10-28"
-reviewOwner: Anna Blazickova
+updatedAt: "2026-11-17"
+reviewedAt: "2026-09-15"
+reviewOwner: Matej Suchanek
 sourceRefs:
   - lazurio-readme
+  - lazurio-platform-readme-release
   - lazurio-license
+  - lazurio-platform-license
   - lazurio-architecture
   - lazurio-collaboration-model
-  - lazurio-platform-release-current
 audience:
   - it-admin
   - decision-maker
@@ -44,17 +45,17 @@ zveřejnění nebo nasazení schvaluje oprávněná osoba.
 
 ## Co je Lazurio dnes
 
-Lazurio Platform v0.1.14 je instalovatelné vydání z 27. října 2026. Obsahuje
-nástroj příkazové řádky, Apps a diagnostiku. Připravuje také instrukce, které
-agenti čtou v pracovní složce Lazuria. Pro každodenní práci nepotřebujete kopii
-zdrojového kódu Platformu. Podrobnosti najdete v [nasazení a
-aktualizacích](/cs/deployment-operations/).
+Lazurio Platform v0.1.21 je instalovatelné vydání z 13. listopadu 2026.
+Obsahuje nástroj příkazové řádky a Aplikace v jednom instalovaném programu.
+Připravuje také instrukce, které agenti čtou ve vašem Lazurio Folderu. Pro
+každodenní práci nepotřebujete kopii zdrojového kódu Lazurio Platform.
+Podrobnosti najdete v [nasazení a provozu](/cs/deployment-operations/).
 
-Klienta AI a poskytovatele modelu si vybíráte zvlášť. Vlastní instalace
-nevyžaduje volitelné služby Lazurio účtu a spravovaného hostingu. Lazurio
-nepřidává univerzální bezpečnostní sandbox pro AI nástroje; ověřte poskytovatele
-a přístupy používané ve vašem nasazení. [Bezpečnost a podklady k
-ověření](/cs/public-evidence/) vysvětlují tyto hranice.
+AI model i nástroj pro práci s ním si vybíráte samostatně. Lazurio samo
+neposkytuje spravovanou SaaS službu ani bezpečnostní sandbox pro všechny
+AI nástroje. Před nasazením proto ověřte i podmínky vybraných poskytovatelů.
+[Bezpečnost a podklady k ověření](/cs/public-evidence/) ukazují, odkud tato
+tvrzení vycházejí a co naopak nedokazují.
 
 ## Kde začít
 
@@ -112,6 +113,8 @@ přístupy a provoz najdete v navazujících částech.
   </a>
 </nav>
 
-Současný Platform používá [Elastic License 2.0](https://github.com/Lazurio/LazurioPlatform/blob/v0.1.14/LICENSE).
-Starší kód, cizí součásti a volitelné služby mají vlastní licenční hranice;
-vysvětluje je [přehled licence](/cs/public-evidence/#podoba-produktu-a-jeho-zralost).
+Vydaná Lazurio Platform je dostupná pod licencí
+[Elastic License 2.0](https://github.com/Lazurio/LazurioPlatform/blob/fe72f68721e3f9968e8e52cee390af106f4e319c/LICENSE) (`Elastic-2.0`); starší repozitář Lazurio
+rootu zůstává pod [FSL-1.1-Apache-2.0](https://github.com/HumanAndMachines/Lazurio/blob/3c5bda5d54c5556a0e54f3c339d988aa911fda60/LICENSE.md).
+Podrobnosti o licenci, zralosti produktu a mezích těchto podkladů najdete v
+části [Bezpečnost a podklady k ověření](/cs/public-evidence/#podoba-produktu-a-jeho-zralost).

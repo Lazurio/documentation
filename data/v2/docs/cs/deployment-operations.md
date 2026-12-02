@@ -1,49 +1,61 @@
 ---
 title: "Nasazení a provoz"
-description: "Jak připravit nasazení, určit správce a ověřit obnovu i odebrání přístupu."
+description: "Jak připravit nasazení, určit odpovědné osoby a ověřit obnovu i odebrání přístupu."
 stableId: lazurio-doc-deployment-operations
 locale: cs
-summary: "Jak připravit nasazení, určit správce a ověřit obnovu i odebrání přístupu."
-updatedAt: "2026-10-28"
-reviewedAt: "2026-10-28"
-reviewOwner: Anna Blazickova
+summary: "Jak připravit nasazení, určit odpovědné osoby a ověřit obnovu i odebrání přístupu."
+updatedAt: "2026-12-02"
+reviewedAt: "2026-09-15"
+reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
+  - lazurio-platform-update-recovery
+  - lazurio-platform-content-sync
+  - lazurio-user-roles-current
   - lazurio-readme
+  - lazurio-platform-readme-release
   - lazurio-architecture
   - lazurio-collaboration-model
   - lazurio-external-apps
+  - lazurio-external-apps-0162
   - lazurio-secret-custody
-  - lazurio-platform-release-current
-  - lazurio-platform-content-sync
-  - lazurio-platform-recovery-current
 audience:
   - it-admin
   - builder
   - agent
 ---
 
-Lazurio může běžet na vašem počítači nebo v hostovaném Prostředí. Provozovatel spravuje instalovaný produkt, pracovní kopie a moduly. Sepište zařízení, repozitáře, AI nástroje, poskytovatele modelů a připojené
-služby. U každé položky určete správce.
+Nasazení Lazuria nemá jedinou podobu. V popsané verzi provozovatel spravuje
+lokální pracovní kopie a jednotlivé moduly. Sepište zařízení, repozitáře, AI nástroje, poskytovatele modelů a připojené
+služby. U každé položky určete odpovědnou osobu.
 
 ## Dostupné součásti a budoucí cíle
 
-Výchozím bodem je Platform v0.1.14 z 27. října 2026. Před použitím návodu
-ověřte instalovanou verzi a zapnuté služby.
+Následující stav odpovídá revizi zdrojů Lazuria
+[`3c5bda5`](https://github.com/HumanAndMachines/Lazurio/tree/3c5bda5d54c5556a0e54f3c339d988aa911fda60),
+ne automaticky nejnovější verzi produktu.
 
-| Součást | Dostupné chování | Co ověřit |
+Současný produkt se od této revize liší: Lazurio Platform se instaluje jako
+verzovaná vydání; tato stránka je ověřená proti v0.1.21 z 13. listopadu 2026.
+Instalované vydání obsahuje CLI a Aplikace v jednom programu a generuje Lazurio
+Folder; aktualizace přicházejí jako nová vydání
+([README](https://github.com/Lazurio/LazurioPlatform/blob/8c11468b8f7d90c91ea3a6c618af4b38563c3a56/README.md)).
+Do seznamu dnes nasazovaných součástí zapište instalované vydání, ne tuto
+tabulku.
+
+| Součást | Stav | Co to znamená pro provoz |
 | --- | --- | --- |
-| Instalované CLI a Apps | Jeden vydaný program s diagnostikou a generováním instrukcí pro agenty. | Podporovaný systém a architekturu, ověření vydání a spuštění. |
-| Repozitáře Organizací a moduly | Samostatný verzovaný obsah; čisté deklarované kopie lze synchronizovat. | Oprávnění k repozitářům, deklarované moduly, sestavení a případné migrace dat. |
-| Lokální adresy | Apps a moduly mohou naslouchat na loopbacku. Naslouchání na loopback adrese samo neověřuje identitu volajícího. | Vstup do hostovaného Prostředí nebo místní kontroly přístupu konkrétního nasazení. |
-| Účet, hostované služby a Buddy | Samostatné služby s vlastní dostupností. | Provozovatele, identitu, síť, úložiště a podmínky služby. |
-
-Instalovaný produkt pro každodenní práci nevyžaduje kopii zdrojového kódu Platformu.
+| Zdrojová pracovní kopie s Gitem a Bunem | Dostupná | Provozovatel spravuje přístupy k repozitářům, závislosti a aktualizace. |
+| Launchpad, Guide a Doctor | Dostupné | Lokální nástroje pro hledání a spouštění aplikací, návody a kontrolu instalace. Naslouchání na loopback adrese samo neověřuje identitu volajícího. |
+| CLI v0 | Experimentální | Používejte pevně určené verze a otestujte produkční automatizaci, která na CLI závisí. |
+| Balíčkované CLI a generovaný root bez Gitu | Cíl v této revizi | V této revizi nebyly součástí instalace. Vydaná Lazurio Platform dnes instaluje balíčkované CLI a generuje Lazurio Folder; do seznamu dnes nasazovaných součástí zapište instalované vydání. |
+| Dashboard, hostovaný workspace a Resident/Buddy | Volitelné, samostatně nasazované | U každé zapnuté služby evidujte vlastní identitu, síť, úložiště a provozovatele. |
 
 ## Součásti nasazení
 
-1. **Zařízení uživatele:** počítač uživatele nebo hostované Prostředí s určeným vlastníkem a odpovědným uživatelem.
+1. **Zařízení uživatele:** koncové zařízení, ze kterého uživatel pracuje
+   s Lazuriem a agenty.
 2. **Lokální root Lazuria:** rozhraní a spouštěcí prostředí nad povolenými
    pracovními kopiemi Organizací.
 3. **Repozitář Organizace:** hranice jedné firmy, její konfigurace a sdílené
@@ -89,9 +101,10 @@ vlastníka. Posouzení zopakujte při změně klienta, poskytovatele nebo typu �
 ### 4. Povolte jen potřebné repozitáře a integrace
 
 Začněte jedním jasně vymezeným scénářem. Uživatel má mít přístup pouze k
-repozitářům a rozsahům oprávnění, které pro něj potřebuje. Postupujte podle
-veřejného [standardu pro externí aplikace](https://github.com/HumanAndMachines/Lazurio/blob/b41fc7d01f748ebc4724535ce811ffceded38fdb/manual/external-app-integrations.md)
-a vyzkoušejte také odebrání přístupu.
+repozitářům a rozsahům oprávnění, které pro něj potřebuje. Každou aplikaci
+připojte její jedinou cestou, jak popisuje [Napojení Prostředí na
+aplikace](/cs/environment-app-connections/), a vyzkoušejte také odebrání
+přístupu.
 
 ### 5. Nastavte schvalování výsledků
 
@@ -109,22 +122,16 @@ Výsledky testů uložte spolu s rozhodnutím o nasazení.
 
 ## Aktualizace a návrat k předchozí verzi
 
-Příkaz `lazurio update` řeší instalovaný produkt i deklarovaný pracovní
-obsah. Nejprve synchronizuje čisté primární kopie, obstará verzi Bunu předepsanou
-změněnými moduly, sestaví změněné aplikace a potom aktualizuje Lazurio.
-Jednotlivé části hlásí výsledky zvlášť: selhání jedné nedokazuje úspěch ani
-selhání ostatních. Rozpracované repozitáře zachová. `lazurio organization sync`
-spouští výslovně synchronizaci obsahu; synchronizace na pozadí sama neaktualizuje
-produkt.
+Provozovatel příkazem [`lazurio update`](https://github.com/Lazurio/LazurioPlatform/blob/v0.1.34/docs/update.md) sladí
+deklarovaný obsah, připraví sestavení změněných aplikací a aktualizuje Lazurio.
+Každá část hlásí výsledek zvlášť. Před aktualizací pracovní kopie si uložte
+rozpracované změny. Které kopie se aktualizují, popisuje
+[synchronizace obsahu](https://github.com/Lazurio/LazurioPlatform/blob/v0.1.34/docs/content-sync.md).
 
-Aktualizace produktu postupují dopředu. Nezdařená příprava zachová aktivní
-verzi; po aktivaci neexistuje `lazurio update rollback`. Pokud se Apps běžně
-nespustí, použijte [Recovery mode](https://github.com/Lazurio/LazurioPlatform/blob/v0.1.14/docs/recovery-mode.md)
-a opravu pojmenovanou diagnostikou nebo novější vydání. Návrat zdrojů či
-nasazení modulu k ověřené verzi je samostatný postup daného modulu. Nesmí
-obnovit odvolané přihlašovací údaje ani zastaralá oprávnění.
-
-Přesný rozsah synchronizovaných repozitářů a operací uvádí [kontrakt synchronizace](https://github.com/Lazurio/LazurioPlatform/blob/v0.1.14/docs/content-sync.md).
+Když se Lazurio po aktualizaci nespustí běžným způsobem, použijte
+[režim obnovy](https://github.com/Lazurio/LazurioPlatform/blob/v0.1.34/docs/recovery-mode.md) nebo nainstalujte novější verzi.
+Obnovu modulu nebo návrat jeho nasazení řídí pravidla modulu. Při obnově
+ponechte odvolané přihlašovací údaje a zastaralá oprávnění mimo provoz.
 
 ## Otázky, které musí zodpovědět provozovatel
 

@@ -53,15 +53,15 @@ const safetyClaims = [
   ],
   [
     "deployment-operations",
-    "installed release",
-    "The baseline is Platform v0.1.14, released on 27 October 2026.",
-    "Výchozím bodem je Platform v0.1.14 z 27. října 2026."
+    "experimental CLI",
+    "| CLI v0 | Experimental | Pin versions and test any production automation that depends on it. |",
+    "| CLI v0 | Experimentální | Používejte pevně určené verze a otestujte produkční automatizaci, která na CLI závisí. |"
   ],
   [
     "deployment-operations",
-    "forward recovery",
-    "after activation there is no `lazurio update rollback`.",
-    "po aktivaci neexistuje `lazurio update rollback`."
+    "target of the earlier revision",
+    "| Packaged CLI and generated non-Git root | Target at that revision | They were not part of an installation at that revision. The released Lazurio Platform now installs a packaged CLI and generates the Lazurio Folder; list the installed release in a current bill of materials. |",
+    "| Balíčkované CLI a generovaný root bez Gitu | Cíl v této revizi | V této revizi nebyly součástí instalace. Vydaná Lazurio Platform dnes instaluje balíčkované CLI a generuje Lazurio Folder; do seznamu dnes nasazovaných součástí zapište instalované vydání. |"
   ],
   [
     "deployment-operations",

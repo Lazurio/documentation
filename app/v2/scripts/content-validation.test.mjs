@@ -13,7 +13,7 @@ async function fixture(t, { reviewedAt = '2026-10-28', reviewDueAt = '2099-12-31
   t.after(() => rm(root, { recursive: true, force: true }))
   const targetScripts = path.join(root, 'app/v2/scripts')
   await mkdir(targetScripts, { recursive: true })
-  for (const file of ['validate-content.mjs', 'content-library.mjs', 'locale-parity.mjs']) {
+  for (const file of ['validate-content.mjs', 'content-library.mjs', 'locale-parity.mjs', 'document-dates.mjs']) {
     await copyFile(path.join(scripts, file), path.join(targetScripts, file))
   }
   await symlink(path.resolve(scripts, '../node_modules'), path.join(root, 'app/v2/node_modules'), 'dir')

@@ -4,36 +4,31 @@ description: "Turn on Tailscale, choose the right network and troubleshoot conne
 stableId: lazurio-doc-guide-tailscale
 locale: en
 summary: "Turn on Tailscale, choose the right network and troubleshoot connection problems."
-updatedAt: "2026-10-28"
-reviewedAt: "2026-10-28"
-reviewOwner: Anna Blazickova
+updatedAt: "2026-11-29"
+reviewedAt: "2026-11-06"
+reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
+  - lazurio-decision-register-access-0245-0247
   - lazurio-environment-network-decisions
   - lazurio-environment-access-model
+  - lazurio-decision-register-entry-without-tailnet
   - lazurio-platform-decision-f41
   - lazurio-platform-release-v0-1-8-rc-41
+  - lazurio-platform-shell-texts
   - headscale-project
   - tailscale-fast-user-switching
   - tailscale-install-windows
   - google-chrome-secure-dns
   - tailscale-android-private-dns-request
   - webkit-storage-cap
-  - lazurio-platform-offline-current
-  - lazurio-platform-public-current
 audience:
   - builder
   - decision-maker
   - it-admin
   - agent
 ---
-
-This guide is for **private Environments reached through a tailnet**.
-It is not a prerequisite for every hosted Environment. Public deployments and
-the approved new Buddy personal product use their own account-entry model;
-check which access path your installation actually offers. Older personal
-tailnet installations may still use this guide.
 
 If an Environment's address will not open, first check that your device
 is connected to the right private network.
@@ -45,17 +40,31 @@ still does not open, see [Still not working?](#still-not-working)
 ## Why Tailscale
 
 A **tailnet** is a private network of devices connected with
-[Tailscale](https://tailscale.com/). The apps of a private tailnet Environment, such as
-its Launchpad, Chat or Automate, have addresses that work only inside the
-tailnet that serves them. No public route leads to them: outside that tailnet
+[Tailscale](https://tailscale.com/). The apps of a Remote Environment in a
+tailnet, such as its Launchpad, Chat or Automate, have addresses that work only
+inside the tailnet that serves them. No public route leads to them: outside that tailnet
 your browser cannot open them, and usually cannot even find the address. It
 shows an error such as "This site can't be reached".
+
+Environments are entered through a tailnet.
+[Decision 0246](https://github.com/Lazurio/LazurioPlatform/blob/25c72bcf6428cdb321d26b8b8d792a526c97c20b/docs/decision-register.md#0246--the-network-every-environment-in-one-tailnet-conglomerates-lazurios-personal-tailnet-and-one-way-edges)
+(the target model, not yet deployed) makes it the only way into every Environment.
+Decision 0243 retired entry without a tailnet, and no Organization can switch to
+it. The [public decision register](https://github.com/Lazurio/LazurioPlatform/blob/4c253f94eecd690e313cafa453209fb7fccf8efb/docs/decision-register.md)
+listed two exceptions, and both have ended: Lazurio's reference Organization has
+been back in its tailnet since 14 November 2026 (decision 0204), and the public
+entry of Personal Environments was removed on 12 November 2026. The standard
+way into an Environment is therefore only through the tailnet. When a device does not
+need to be in the tailnet is described in
+[Device approval](/en/guide/device-approval/#when-you-need-no-device-in-the-tailnet).
+Lazurio App will have the tailnet built in; until it is released, use the
+Tailscale app.
 
 To reach an Environment, your device needs three things:
 
 1. the Tailscale app, turned on;
 2. the right tailnet chosen in it;
-3. access for this device to that tailnet, which an Admin of your Organization
+3. access for this device to that tailnet, which your Organization Admin
    arranges.
 
 Lazurio runs its tailnets on [Headscale](https://github.com/juanfont/headscale),
@@ -77,7 +86,7 @@ Tailscale app names such a tailnet by the address of its server, for example
 1. Right-click the Tailscale icon at the bottom right of the taskbar. If you
    do not see it, select the up arrow (**^**) first.
 2. Point at your account and choose the tailnet in the list.
-3. If Tailscale is not connected, choose **Connect**.
+3. If the top of the menu does not show **Connected**, select **Tailscale** there.
 
 ### iPhone and iPad
 
@@ -93,8 +102,8 @@ Tailscale app names such a tailnet by the address of its server, for example
    tailnet in the list.
 3. Turn on the Tailscale switch.
 
-If the tailnet is not in the list, this device has not joined it yet. See
-[Still not working?](#still-not-working)
+If the tailnet is not in the list, this device has not joined it yet. Add it
+with [Add a new device to the tailnet](/en/guide/tailscale-add-device/).
 
 ## More than one tailnet
 
@@ -115,13 +124,15 @@ causes in order:
 1. **This device is not in the tailnet, or not approved yet.** If the tailnet
    is missing from your account list, the device has never joined it. If it is
    there and active but no Environment of the Organization opens, the device
-   may not have access yet. Ask the Admin of your Organization to add or
-   approve it. Lazurio's approved access model has an Admin approve each device
-   for each Organization (decision 0192 of 6 October 2026); how a device gets
+   may not have access yet. Follow
+   [Add a new device to the tailnet](/en/guide/tailscale-add-device/) and ask
+   your Organization Admin to approve it. Lazurio's approved access model has an Organization Admin approve each device
+   for each Organization (decision 0245); how a device gets
    in today can still differ between tailnets.
 2. **The Environment does not answer.** If other Environments in the same
    tailnet open, this one may be stopped or restarting. Wait a few minutes and
-   try again. If it does not come back, tell the Admin of its Organization. For
+   try again. If it does not come back, tell the Organization Admin of the
+   Organization it belongs to. For
    your personal Remote Environment, contact your team's support.
 3. **Your browser uses its own secure DNS.** A browser can look up addresses
    with its own DNS provider instead of your device. That provider does not
@@ -140,7 +151,7 @@ causes in order:
 ## When Lazurio shows its own page
 
 Once you have opened the Launchpad, Chat or Automate of an Environment that
-runs Lazurio Platform v0.1.8-rc.41 or later and has tailnet details in its configuration, the browser keeps the Lazurio page
+runs Lazurio Platform v0.1.8-rc.41 or later, the browser keeps the Lazurio page
 **Turn on Tailscale** for that address. When
 the address cannot be reached later, the browser shows that page at the same
 address instead of its own error. The page names the Environment, its
@@ -162,4 +173,4 @@ The page belongs to the Environment's own address and talks only to it. It
 checks for a new version whenever you open the Environment, updates itself, and
 removes itself when the Environment stops offering it. Lazurio Platform added
 the page in release candidate v0.1.8-rc.41 (8 October 2026). An Environment
-keeps it only when its configuration identifies a tailnet; a deployment without one retires the guide.
+shows it once it runs that version or a later one.
