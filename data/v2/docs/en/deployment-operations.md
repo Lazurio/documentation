@@ -4,12 +4,14 @@ description: "Plan the deployment, assign owners and test recovery and access re
 stableId: lazurio-doc-deployment-operations
 locale: en
 summary: "Plan the deployment, assign owners and test recovery and access revocation."
-updatedAt: "2026-11-17"
+updatedAt: "2026-12-02"
 reviewedAt: "2026-09-15"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
+  - lazurio-platform-update-recovery
+  - lazurio-platform-content-sync
   - lazurio-user-roles-current
   - lazurio-readme
   - lazurio-platform-readme-release
@@ -101,11 +103,16 @@ escalation. Keep the evidence with the approval decision.
 
 ## Updates, rollback and ownership
 
-Lazurio source, Organization configuration and modules are versioned
-independently. Updates should advance clean primary checkouts, run their
-declared checks and reach production from a reviewed exact commit. Rollback
-returns only the affected source or deployment to a previously verified
-revision; it must not revive revoked credentials or obsolete access.
+For operators, [`lazurio update`](https://github.com/Lazurio/LazurioPlatform/blob/v0.1.34/docs/update.md) synchronizes
+declared content, prepares builds for changed apps and updates Lazurio.
+Each part reports its own result. Preserve work in a dirty checkout before
+updating it. See [content synchronization](https://github.com/Lazurio/LazurioPlatform/blob/v0.1.34/docs/content-sync.md)
+for which checkouts are eligible.
+
+If the product fails to start normally after an update, use
+[Recovery mode](https://github.com/Lazurio/LazurioPlatform/blob/v0.1.34/docs/recovery-mode.md) or install a newer release.
+Recovering a module or reverting its deployment follows that module's own
+procedure. Keep revoked credentials and obsolete access out of any restored setup.
 
 Before production use, close the remaining deployment-specific questions:
 

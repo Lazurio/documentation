@@ -4,10 +4,11 @@ description: "Kdo zadává práci, jak agent připraví návrh a kdo schvaluje z
 stableId: lazurio-doc-how-it-works
 locale: cs
 summary: "Kdo zadává práci, jak agent připraví návrh a kdo schvaluje zveřejnění."
-updatedAt: "2026-11-21"
+updatedAt: "2026-12-02"
 reviewedAt: "2026-11-05"
 reviewOwner: Matej Suchanek
 sourceRefs:
+  - lazurio-platform-readme-release
   - lazurio-user-roles-current
   - lazurio-onboarding-decision-register
   - lazurio-readme
@@ -96,12 +97,11 @@ samo nic neomezí.
 
 ## Co běží dnes
 
-Verze popsaná v odkazovaných zdrojích běží ze zdrojové pracovní kopie s Gitem a Bunem.
-Obsahuje Launchpad, CLI/Core v0, Doctor, provozní manuály a kontrakty pro
-připojené Organizace a moduly. CLI v0 je experimentální; balíčkované CLI a
-automaticky generovaný root bez Gitu byly v té revizi plánovaným cílem.
+Lazurio Platform nainstalujete jako vydanou verzi. Jeden program obsahuje
+CLI a Aplikace a vytváří pokyny, které agenti čtou ve složce Lazurio.
+Při práci používáte tuto instalaci a samostatné pracovní kopie Organizace
+a modulů. Podrobnosti najdete v [nasazení a provozu](/cs/deployment-operations/).
 
-Vybraný klient agenta a poskytovatel modelu zpracovávají požadavky podle
-vlastních podmínek. Dashboard, hostované týmové workspaces a hostovaná
-Osobní Prostředí jsou volitelné, ne skrytá součást každé instalace. Co má
-konkrétní nasazení doložit, shrnuje [Deset minut pro IT](/cs/it-administrators/).
+Vybraný klient AI a poskytovatel modelu zpracovávají požadavky podle svých
+podmínek. Hostované služby mají vlastní provozní požadavky. Co ověřit
+při nasazení, shrnuje [Deset minut pro IT](/cs/it-administrators/).

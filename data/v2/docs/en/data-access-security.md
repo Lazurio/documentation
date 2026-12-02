@@ -4,12 +4,13 @@ description: "Which data an agent can use and how to test access restrictions."
 stableId: lazurio-doc-data-access-security
 locale: en
 summary: "Which data an agent can use and how to test access restrictions."
-updatedAt: "2026-11-21"
+updatedAt: "2026-12-02"
 reviewedAt: "2026-10-24"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
+  - lazurio-platform-vault
   - lazurio-buddy-gen4-folder
   - lazurio-user-roles-current
   - lazurio-external-apps-0162
@@ -83,6 +84,15 @@ at the provider can already transfer data. Check account scope, token custody
 and write restrictions in [Connecting an Environment to apps](/en/environment-app-connections/).
 Real credentials stay outside Git in scoped ignored paths or approved provider
 stores. Endpoint, backup, rotation and incident controls must protect them.
+
+### Secrets for agents
+
+If your Environment has a configured vault, open **Apps → Vault**. When an
+agent asks for a secret, enter it on the request page. Give the Environment's
+vault only the credentials its work requires. Keep your personal or
+Organization vault for people separate, and keep secret values out of chat
+and Git. If the Vault page says it is unavailable, follow the setup instructions
+there or ask the person who manages the Environment.
 
 ## Threats to test
 

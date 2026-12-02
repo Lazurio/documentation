@@ -4,10 +4,11 @@ description: "Who assigns work, how an agent prepares a draft and who approves p
 stableId: lazurio-doc-how-it-works
 locale: en
 summary: "Who assigns work, how an agent prepares a draft and who approves publication."
-updatedAt: "2026-11-21"
+updatedAt: "2026-12-02"
 reviewedAt: "2026-11-05"
 reviewOwner: Matej Suchanek
 sourceRefs:
+  - lazurio-platform-readme-release
   - lazurio-user-roles-current
   - lazurio-onboarding-decision-register
   - lazurio-readme
@@ -112,14 +113,11 @@ does not restrict anything by itself.
 
 ## What runs today
 
-The setup described in the linked source revision uses a source checkout with Git and Bun. It
-contains Launchpad, CLI/Core v0, Doctor, operating manuals and the contracts
-used by connected Organizations and modules. CLI v0 is experimental. At
-that revision, a packaged CLI and an automatically generated non-Git root were
-the planned target.
+Install Lazurio Platform as a versioned release. One program includes the
+CLI and Apps and generates the instructions agents read in your Lazurio Folder.
+Day-to-day work uses that installation and the separate working copies of your
+Organization and modules. See [deployment and operations](/en/deployment-operations/).
 
-The agent client sends model requests to the selected provider under their
-respective terms. Dashboard, hosted team workspaces and hosted Personal Environments
-are optional services, not hidden parts of every installation. The
-[IT briefing](/en/it-administrators/) explains what a concrete deployment must
-prove.
+Your chosen AI client and model provider process requests under their own
+terms. Hosted services have their own operating requirements. The
+[IT guide](/en/it-administrators/) explains what to check for your deployment.
