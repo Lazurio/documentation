@@ -4,15 +4,20 @@ description: "Veřejné zdroje k produktovým a bezpečnostním tvrzením a hran
 stableId: lazurio-doc-public-evidence
 locale: cs
 summary: "Veřejné zdroje k produktovým a bezpečnostním tvrzením a hranice jejich platnosti."
-updatedAt: "2026-11-06"
+updatedAt: "2026-11-17"
 reviewedAt: "2026-11-06"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
-  - lazurio-external-apps-current
+  - lazurio-user-roles-current
+  - lazurio-onboarding-decision-register
+  - lazurio-external-apps-0162
+  - lazurio-decision-0162
+  - lazurio-platform-folder-manual
   - lazurio-readme
   - lazurio-license
+  - lazurio-platform-license
   - lazurio-architecture
   - lazurio-collaboration-model
   - lazurio-external-apps
@@ -54,18 +59,31 @@ poskytován bez záruky. Licenční oznámení uvádí HumanAndMachine s.r.o. ja
 držitele autorských práv. Samotná licence neslibuje hosting, podporu ani úroveň
 služeb pro konkrétní nasazení.
 
+Vydaná Lazurio Platform místo toho používá
+[Elastic License 2.0](https://github.com/Lazurio/LazurioPlatform/blob/fe72f68721e3f9968e8e52cee390af106f4e319c/LICENSE). Na Apache se automaticky nepřevádí.
+Nabízet třetím stranám hostovanou nebo spravovanou službu, která zpřístupňuje
+podstatnou část funkcí nebo funkcionality softwaru, vyžaduje samostatnou
+smlouvu s poskytovatelem licence, i když je služba zdarma. Popis rozsahu
+licence výslovně uvádí, že nejde o zákaz každého hostingu: osobní i interní
+firemní použití, včetně pronajatého serveru nebo nasazení v interním cloudu,
+je za podmínek licence povolené ([rozsah a oznámení](https://github.com/Lazurio/LazurioPlatform/blob/fe72f68721e3f9968e8e52cee390af106f4e319c/docs/licensing.md)).
+
 ## Identita a oprávnění
 
-[Model spolupráce](https://github.com/HumanAndMachines/Lazurio/blob/3c5bda5d54c5556a0e54f3c339d988aa911fda60/AGENTS.md)
-označuje jako Principála člověka nebo dlouhodobější AI identitu, pro niž se
-práce vykonává. Task Agent je dočasná pracovní relace a nemá vlastní nezávislá
-oprávnění. Prompt nemůže udělit přístup k repozitáři ani schopnost poskytovatele:
+Současné [názvosloví uživatele a agentů](https://github.com/Lazurio/LazurioPlatform/blob/4681f49720fa7a6a7ceaac6ec07f8bd05d4e2193/docs/decisions.md#f30--the-operator-replaces-the-principal)
+označuje jako uživatele člověka, se kterým a pro kterého agenti pracují. Má
+poslední slovo. Podle [rozhodnutí 0089](https://github.com/Lazurio/LazurioPlatform/blob/fe72f68721e3f9968e8e52cee390af106f4e319c/docs/decision-register.md#0089--buddy-is-the-persons-trusted-personal-representative)
+(anglicky) ho Buddy zastupuje v jeho oprávněních a v mandátech, které mu dá.
+Task Agent je dočasná pracovní relace a nemá vlastní nezávislá oprávnění. Prompt nemůže udělit přístup k repozitáři ani schopnost poskytovatele:
 rozhodující jsou živá oprávnění v GitHubu, operačním systému a jednotlivých
 službách.
 
 Agent může použít soubory a přihlášení dostupné jeho procesu. Pravidla
 Lazuria určují, kdy je to dovoleno; technická omezení zajišťují operační
-systém, sandbox AI nástroje a poskytovatel.
+systém, poskytovatel a případný sandbox AI nástroje. V Prostředí Lazuria
+pracují agenti s plným přístupem a bez sandboxu: podle
+[rozhodnutí 0172](https://github.com/Lazurio/LazurioPlatform/blob/fe72f68721e3f9968e8e52cee390af106f4e319c/docs/decision-register.md#0172--agents-work-with-full-access-the-environment-is-the-boundary)
+(anglicky) je hranicí Prostředí.
 
 ## Hranice zařízení a Organizace
 
@@ -78,7 +96,7 @@ nejsou oddělená prostředí operačního systému: proces se stejným účinn�
 může hranici adresářů překročit. Kde firmy nemají sdílet hranici operačního
 systému, je potřeba oddělené zařízení nebo rovnocenná infrastruktura.
 
-Personalspace patří jednomu Principálovi. Není to společné úložiště Organizace
+Personalspace patří jednomu uživateli. Není to společné úložiště Organizace
 ani zkratka pro přesun firemních dat přes přístupové hranice. Jde o hranici
 přístupu a procesu; bez dalšího opatření konkrétního nasazení se nemá popisovat
 jako kryptografické oddělení.
@@ -96,17 +114,17 @@ je výslovné schválení pouze procesní pravidlo.
 
 ## Externí aplikace a přihlašovací údaje
 
-Tato část vychází z novějšího [standardu integrací](https://github.com/HumanAndMachines/Lazurio/blob/6416d27786296583baf08b75526cff225e2673f7/manual/external-app-integrations.md),
-ověřeného 24. 10. 2026. Pro nové propojení stanovuje pořadí: oficiální MCP,
-oficiální CLI, povolené Composio, prověřené open-source řešení a prohlížeč.
-Executor spravuje MCP servery Prostředí; při práci s již připojenou aplikací
-má její nástroj přednost před Executorem a Composiem.
+Každá připojená aplikace má právě jednu cestu: vlastní nástroj, Executor
+Prostředí, nebo Composio tam, kde je povolené, a agenti je používají v tomto
+pořadí ([Integrace ve vydání v0.1.22](https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/integrations.md#the-path-rule)). Aplikaci připojuje
+uživatel sám; agent připojení nikdy sám nezahajuje a vlastní MCP server patří
+do Executoru jen na výslovný pokyn uživatele.
 
 Composio je jedinou povolenou výjimkou ze zákazu sdílených brokerů a musí být
 pro dané Prostředí povolené. Uchovává tokeny a zpracovává obsah volání;
 propojení patří účtu a organizaci v Composiu, nikoli automaticky jednomu
-zařízení. Nové cloudové konektory, jiné sdílené brokery a scraping či
-cookie-session servery standard nepovoluje. Aplikace a konektory ChatGPT
+zařízení. Nové konektory ChatGPT nebo claude.ai, jiné sdílené brokery
+a scraping či cookie-session servery rozhodnutí 0162 nepovoluje. Aplikace a konektory ChatGPT
 v harnessu agenti podle pravidla nepoužívají, dokud je nepovolí Organizace,
 v Osobním Prostředí uživatel. V Prostředí na serveru pravidlo Lazurio podpírá
 dvěma nastaveními v konfiguraci Codexu; aplikace zapnutá jménem a konfigurace,

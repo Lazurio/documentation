@@ -4,14 +4,16 @@ description: "What only your Organization Admin does, how to ask them today and 
 stableId: lazurio-doc-guide-ask-the-admin
 locale: en
 summary: "What only your Organization Admin does, how to ask them today and what a request must and must never contain."
-updatedAt: "2026-11-08"
+updatedAt: "2026-11-26"
 reviewedAt: "2026-11-05"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
+  - lazurio-decision-register-access-0245-0247
   - lazurio-decision-register-admin-ai
   - lazurio-decision-0230-request
+  - lazurio-platform-folder-admin-request
   - lazurio-decision-0234-role-names
 audience:
   - builder
@@ -29,6 +31,8 @@ with a request they can act on without asking back.
   account ([Where your AI comes from](/en/guide/ai-source/)).
 - Approves or removes a device ([Device approval](/en/guide/device-approval/)).
 - Arranges a new Environment or more memory or disk.
+- Creates a new module in the Organization from a description you confirmed
+  ([Modules](/en/guide/modules/)).
 - Gives you a Module role in another Team's module, or access to its
   application. Under decision 0231, not yet deployed, that module's Module
   Contributors and Module Maintainers will also give application roles.
@@ -36,7 +40,7 @@ with a request they can act on without asking back.
 - Changes a server.
 
 What you can do yourself is in Settings. Examples are signing in to AI off the
-pool, pairing a phone where Connections offers it and connecting your own
+pool, trying [experimental phone pairing](/en/guide/phone-and-computer/#phone) where Connections offers it and connecting your own
 Integrations.
 
 ## How to ask today
@@ -52,16 +56,13 @@ carry the same content (next section):
 2. **A message to the Organization Admin**, sent the way your team usually
    reaches them.
 
-In a **public Environment**, one that anyone with a Lazurio account may try,
-no request is filed. It has no Organization Admin of yours to ask.
-
 ### With your agent
 
 Lazurio teaches agents to file such a request with the skill
-`admin-request`. It reaches your Environment with the Lazurio release that
-includes it ([LazurioPlatform#860](https://github.com/Lazurio/LazurioPlatform/pull/860),
-not yet released). In an Environment with that version, say for example "Ask
-the Organization Admin to move me to my own ChatGPT account". The agent then:
+`admin-request`, included since release v0.1.21 of 13 November 2026
+([LazurioPlatform#860](https://github.com/Lazurio/LazurioPlatform/pull/860)).
+Say for example "Ask the Organization Admin to move me to my own ChatGPT
+account". The agent then:
 
 1. checks that the matter really is the Organization Admin's;
 2. collects what the Organization Admin needs;
@@ -69,8 +70,8 @@ the Organization Admin to move me to my own ChatGPT account". The agent then:
 4. gives you the link, or, without access to the repository, a text for you
    to send.
 
-Until then, your agent can prepare the request text with you by this page,
-and you file or send it yourself.
+In an Environment on an older release, your agent can prepare the request
+text with you by this page, and you file or send it yourself.
 
 ## What a request contains
 
@@ -86,12 +87,15 @@ request.
 
 ## Who the Organization Admin is
 
-The Organization Admin is a role of Lazurio that an Organization Owner
-(GitHub's owner role) appoints
-([decision 0228](https://github.com/Lazurio/LazurioPlatform/blob/b62383756209f13b7d4113ada969e6fa3d32f1a3/docs/decision-register.md#0228--the-organization-admin-is-a-lazurio-role-and-the-admin-also-enters-every-environment-of-their-organization-in-the-browser),
-not yet deployed). Until it is deployed, an active Organization Owner is the
-Organization Admin. The role names follow
-[decision 0234](https://github.com/Lazurio/LazurioPlatform/blob/753cca123df45721c3c1395a16a3a0df9a04dbcd/docs/decision-register.md#0234--the-names-of-access-roles-one-vocabulary-for-every-text-screen-and-agent).
+Today an active Organization Owner (GitHub's owner role) answers your
+requests and performs the Organization Admin's other administrative acts;
+that gives the Owner no access to your Environment. For GEN4 the
+Organization Admin is decided as a role of Lazurio that an Organization
+Owner appoints
+([decision 0245](https://github.com/Lazurio/LazurioPlatform/blob/25c72bcf6428cdb321d26b8b8d792a526c97c20b/docs/decision-register.md#0245--who-is-who-in-an-organization-its-deployment-repo-holds-the-boundaries-of-trust-and-lazurio-auth-holds-their-use),
+not yet deployed).
+The role names follow
+[decision 0234](https://github.com/Lazurio/LazurioPlatform/blob/7db84856de0181645884f18893aa9579804c20eb/docs/decision-register.md#0234--the-names-of-access-roles-one-vocabulary-for-every-text-screen-and-agent).
 
 ## What is coming
 

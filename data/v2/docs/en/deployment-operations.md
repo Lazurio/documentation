@@ -4,16 +4,21 @@ description: "Plan the deployment, assign owners and test recovery and access re
 stableId: lazurio-doc-deployment-operations
 locale: en
 summary: "Plan the deployment, assign owners and test recovery and access revocation."
-updatedAt: "2026-09-15"
+updatedAt: "2026-12-02"
 reviewedAt: "2026-09-15"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
+  - lazurio-platform-update-recovery
+  - lazurio-platform-content-sync
+  - lazurio-user-roles-current
   - lazurio-readme
+  - lazurio-platform-readme-release
   - lazurio-architecture
   - lazurio-collaboration-model
   - lazurio-external-apps
+  - lazurio-external-apps-0162
   - lazurio-secret-custody
 audience:
   - it-admin
@@ -26,19 +31,30 @@ local working copies and individual modules. Start by listing the machines,
 repositories, AI tools, model providers and connected services you will use.
 Name an owner for each.
 
-![Lazurio deployment and data-flow overview](/diagrams/lazurio-data-flow.svg)
+![The user's machine is one trust domain holding the Lazurio root, Organization checkouts, the task agent client and local integrations. Data leaves it for GitHub, the selected model provider, approved application providers and optional hosted services.](/diagrams/lazurio-data-flow.svg)
 
 ## Current and target state
 
+The following status matches Lazurio source revision
+[`3c5bda5`](https://github.com/HumanAndMachines/Lazurio/tree/3c5bda5d54c5556a0e54f3c339d988aa911fda60),
+not automatically the latest product version.
+
+The current product differs from that revision: Lazurio Platform is installed
+as versioned releases; this page was checked against v0.1.21 of 13 November 2026.
+An installed release contains the CLI and Apps in one program and generates
+the Lazurio Folder; later updates arrive as new releases
+([README](https://github.com/Lazurio/LazurioPlatform/blob/8c11468b8f7d90c91ea3a6c618af4b38563c3a56/README.md)).
+For a current bill of materials, list the installed release, not this table.
+
 | Surface | Status | Operational meaning |
 | --- | --- | --- |
-| Source checkout with Git and Bun | Supported today | The operator owns repository access, dependencies and updates. |
-| Launchpad, Guide and Doctor | Available today | These are local tools for finding applications, reading guidance, running applications and checking the installation. Loopback listeners are not caller authentication. |
+| Source checkout with Git and Bun | Supported | The operator owns repository access, dependencies and updates. |
+| Launchpad, Guide and Doctor | Available | These are local tools for finding applications, reading guidance, running applications and checking the installation. Loopback listeners are not caller authentication. |
 | CLI v0 | Experimental | Pin versions and test any production automation that depends on it. |
-| Packaged CLI and generated non-Git root | Future target | Do not include them in a current bill of materials. |
+| Packaged CLI and generated non-Git root | Target at that revision | They were not part of an installation at that revision. The released Lazurio Platform now installs a packaged CLI and generates the Lazurio Folder; list the installed release in a current bill of materials. |
 | Dashboard, hosted workspace and Resident/Buddy | Optional, separately deployed | Inventory each enabled service with its own identity, network, storage and operating owner. |
 
-Assign an owner to each part of the installation: the principal's machine,
+Assign an owner to each part of the installation: the user's machine,
 the local Lazurio root, Organization repositories, modules, GitHub, the
 agent client, model provider and each connected application.
 Some modules remain local; others run internally or publish a public website or service.
@@ -68,9 +84,9 @@ or account tier changes.
 ### 4. Enable only the required context
 
 Begin with one bounded use case. Grant only the repositories and provider
-scopes it needs, follow the [external application
-standard](https://github.com/HumanAndMachines/Lazurio/blob/3c5bda5d54c5556a0e54f3c339d988aa911fda60/manual/external-app-integrations.md),
-and test revocation.
+scopes it needs, connect each app by its one path as [Connecting an
+Environment to apps](/en/environment-app-connections/) describes, and test
+revocation.
 
 ### 5. Enforce publication
 
@@ -87,11 +103,16 @@ escalation. Keep the evidence with the approval decision.
 
 ## Updates, rollback and ownership
 
-Lazurio source, Organization configuration and modules are versioned
-independently. Updates should advance clean primary checkouts, run their
-declared checks and reach production from a reviewed exact commit. Rollback
-returns only the affected source or deployment to a previously verified
-revision; it must not revive revoked credentials or obsolete access.
+For operators, [`lazurio update`](https://github.com/Lazurio/LazurioPlatform/blob/v0.1.34/docs/update.md) synchronizes
+declared content, prepares builds for changed apps and updates Lazurio.
+Each part reports its own result. Preserve work in a dirty checkout before
+updating it. See [content synchronization](https://github.com/Lazurio/LazurioPlatform/blob/v0.1.34/docs/content-sync.md)
+for which checkouts are eligible.
+
+If the product fails to start normally after an update, use
+[Recovery mode](https://github.com/Lazurio/LazurioPlatform/blob/v0.1.34/docs/recovery-mode.md) or install a newer release.
+Recovering a module or reverting its deployment follows that module's own
+procedure. Keep revoked credentials and obsolete access out of any restored setup.
 
 Before production use, close the remaining deployment-specific questions:
 

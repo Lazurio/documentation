@@ -4,16 +4,19 @@ description: "Turn on Tailscale, choose the right network and troubleshoot conne
 stableId: lazurio-doc-guide-tailscale
 locale: en
 summary: "Turn on Tailscale, choose the right network and troubleshoot connection problems."
-updatedAt: "2026-11-08"
+updatedAt: "2026-11-29"
 reviewedAt: "2026-11-06"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
+  - lazurio-decision-register-access-0245-0247
   - lazurio-environment-network-decisions
   - lazurio-environment-access-model
+  - lazurio-decision-register-entry-without-tailnet
   - lazurio-platform-decision-f41
   - lazurio-platform-release-v0-1-8-rc-41
+  - lazurio-platform-shell-texts
   - headscale-project
   - tailscale-fast-user-switching
   - tailscale-install-windows
@@ -37,15 +40,25 @@ still does not open, see [Still not working?](#still-not-working)
 ## Why Tailscale
 
 A **tailnet** is a private network of devices connected with
-[Tailscale](https://tailscale.com/). By default, the apps of a Remote
-Environment, such as its Launchpad, Chat or Automate, have addresses that work
-only inside the tailnet that serves them. No public route leads to them: outside that tailnet
+[Tailscale](https://tailscale.com/). The apps of a Remote Environment in a
+tailnet, such as its Launchpad, Chat or Automate, have addresses that work only
+inside the tailnet that serves them. No public route leads to them: outside that tailnet
 your browser cannot open them, and usually cannot even find the address. It
 shows an error such as "This site can't be reached".
 
-An Organization can switch to public addresses instead (decision 0213, partly
-deployed). Its people then need no tailnet, and this page does not apply to them:
-see [Device approval](/en/guide/device-approval/#when-you-need-no-device-in-the-tailnet).
+Environments are entered through a tailnet.
+[Decision 0246](https://github.com/Lazurio/LazurioPlatform/blob/25c72bcf6428cdb321d26b8b8d792a526c97c20b/docs/decision-register.md#0246--the-network-every-environment-in-one-tailnet-conglomerates-lazurios-personal-tailnet-and-one-way-edges)
+(the target model, not yet deployed) makes it the only way into every Environment.
+Decision 0243 retired entry without a tailnet, and no Organization can switch to
+it. The [public decision register](https://github.com/Lazurio/LazurioPlatform/blob/4c253f94eecd690e313cafa453209fb7fccf8efb/docs/decision-register.md)
+listed two exceptions, and both have ended: Lazurio's reference Organization has
+been back in its tailnet since 14 November 2026 (decision 0204), and the public
+entry of Personal Environments was removed on 12 November 2026. The standard
+way into an Environment is therefore only through the tailnet. When a device does not
+need to be in the tailnet is described in
+[Device approval](/en/guide/device-approval/#when-you-need-no-device-in-the-tailnet).
+Lazurio App will have the tailnet built in; until it is released, use the
+Tailscale app.
 
 To reach an Environment, your device needs three things:
 
@@ -73,7 +86,7 @@ Tailscale app names such a tailnet by the address of its server, for example
 1. Right-click the Tailscale icon at the bottom right of the taskbar. If you
    do not see it, select the up arrow (**^**) first.
 2. Point at your account and choose the tailnet in the list.
-3. If Tailscale is not connected, choose **Connect**.
+3. If the top of the menu does not show **Connected**, select **Tailscale** there.
 
 ### iPhone and iPad
 
@@ -114,7 +127,7 @@ causes in order:
    may not have access yet. Follow
    [Add a new device to the tailnet](/en/guide/tailscale-add-device/) and ask
    your Organization Admin to approve it. Lazurio's approved access model has an Organization Admin approve each device
-   for each Organization (decision 0192 of 6 October 2026); how a device gets
+   for each Organization (decision 0245); how a device gets
    in today can still differ between tailnets.
 2. **The Environment does not answer.** If other Environments in the same
    tailnet open, this one may be stopped or restarting. Wait a few minutes and

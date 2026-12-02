@@ -4,16 +4,19 @@ description: "Zapněte Tailscale, vyberte správnou síť a ověřte, proč se a
 stableId: lazurio-doc-guide-tailscale
 locale: cs
 summary: "Zapněte Tailscale, vyberte správnou síť a ověřte, proč se adresa neotevírá."
-updatedAt: "2026-11-08"
+updatedAt: "2026-11-29"
 reviewedAt: "2026-11-06"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
+  - lazurio-decision-register-access-0245-0247
   - lazurio-environment-network-decisions
   - lazurio-environment-access-model
+  - lazurio-decision-register-entry-without-tailnet
   - lazurio-platform-decision-f41
   - lazurio-platform-release-v0-1-8-rc-41
+  - lazurio-platform-shell-texts
   - headscale-project
   - tailscale-fast-user-switching
   - tailscale-install-windows
@@ -30,23 +33,32 @@ audience:
 Pokud se adresa Prostředí neotevírá, ověřte nejdřív připojení zařízení
 do správné soukromé sítě. **Zapněte
 Tailscale, vyberte tailnet, který Prostředí potřebuje, a otevřete adresu
-znovu.** Stránka Lazuria **Zapni Tailscale** vás přesměruje automaticky,
+znovu.** Stránka Lazuria **Zapněte Tailscale** vás přesměruje automaticky,
 jakmile Prostředí odpoví. Když se adresa ani pak neotevře, pokračujte
 částí [Pořád to nejde?](#pořád-to-nejde)
 
 ## Proč Tailscale
 
 **Tailnet** je soukromá síť zařízení propojených přes
-[Tailscale](https://tailscale.com/). Ve výchozím stavu mají aplikace Prostředí
-na serveru, třeba jeho Launchpad, Chat nebo Automate, adresy, které fungují jen
-uvnitř tailnetu,
+[Tailscale](https://tailscale.com/). Části Prostředí v tailnetu, třeba
+jeho Chat, Aplikace nebo Automatizace, mají adresy, které fungují jen uvnitř
+tailnetu,
 který je obsluhuje. Žádná veřejná cesta k nim nevede: mimo tento tailnet je
 prohlížeč neotevře a adresu obvykle ani nenajde. Ukáže chybu, třeba „Tento web
 není dostupný“.
 
-Organizace může místo toho přejít na veřejné adresy (rozhodnutí 0213, nasazené
-částečně). Její lidé pak tailnet nepotřebují a tato stránka se jich netýká: viz
+Do Prostředí se vstupuje přes tailnet.
+[Rozhodnutí 0246](https://github.com/Lazurio/LazurioPlatform/blob/25c72bcf6428cdb321d26b8b8d792a526c97c20b/docs/decision-register.md#0246--the-network-every-environment-in-one-tailnet-conglomerates-lazurios-personal-tailnet-and-one-way-edges)
+(cílový model, zatím nenasazené) z něj dělá jedinou cestu do každého Prostředí.
+Vstup bez tailnetu zrušilo rozhodnutí 0243 a žádná Organizace na něj nepřejde.
+[Veřejný rejstřík rozhodnutí](https://github.com/Lazurio/LazurioPlatform/blob/4c253f94eecd690e313cafa453209fb7fccf8efb/docs/decision-register.md) u něj
+vedl dvě výjimky a obě skončily: referenční Organizace Lazuria je od
+14. listopadu 2026 zpátky ve svém tailnetu (rozhodnutí 0204) a veřejný vstup
+Osobních Prostředí byl odstraněn 12. listopadu 2026. Standardní cesta do
+Prostředí tak vede jen přes tailnet. Kdy zařízení v tailnetu mít nemusíte, popisuje
 [Schválení zařízení](/cs/guide/device-approval/#kdy-zařízení-v-tailnetu-nepotřebujete).
+Lazurio App bude mít tailnet vestavěný; do jejího vydání použijte aplikaci
+Tailscale.
 
 K Prostředí tak vaše zařízení potřebuje tři věci:
 
@@ -58,7 +70,7 @@ Lazurio provozuje své tailnety na
 [Headscale](https://github.com/juanfont/headscale), open-source serveru, ke
 kterému se aplikace Tailscale připojuje. Proto aplikace Tailscale takový
 tailnet pojmenuje adresou jeho serveru, třeba `headscale.example.com`, a ne
-názvem firmy. Přesný název, který potřebujete, ukazuje stránka Lazuria **Zapni
+názvem firmy. Přesný název, který potřebujete, ukazuje stránka Lazuria **Zapněte
 Tailscale**.
 
 ## Zapněte Tailscale a vyberte tailnet
@@ -74,7 +86,7 @@ Tailscale**.
 1. Klikněte pravým tlačítkem na ikonu Tailscale vpravo dole na hlavním
    panelu. Když ji nevidíte, klikněte nejdřív na šipku nahoru (**^**).
 2. Najeďte na svůj účet a v seznamu vyberte tailnet.
-3. Když Tailscale není připojený, zvolte **Connect**.
+3. Když nahoře v nabídce není **Connected**, klikněte tam na **Tailscale**.
 
 ### iPhone a iPad
 
@@ -116,7 +128,7 @@ v tomto pořadí:
    [Přidání nového zařízení do tailnetu](/cs/guide/tailscale-add-device/)
    a požádejte Admina Organizace o schválení.
    Schválený model přístupu Lazuria počítá s tím, že každé zařízení pro každou
-   Organizaci schvaluje Admin Organizace (rozhodnutí 0192 ze 6. října 2026); jak se
+   Organizaci schvaluje Admin Organizace (rozhodnutí 0245); jak se
    zařízení do tailnetu dostane dnes, se ale může mezi tailnety ještě lišit.
 2. **Prostředí neodpovídá.** Když se jiná Prostředí ve stejném tailnetu
    otevřou, toto je možná zastavené nebo se restartuje. Počkejte pár minut
@@ -139,9 +151,9 @@ v tomto pořadí:
 
 ## Kdy Lazurio ukáže vlastní stránku
 
-Jakmile v prohlížeči jednou otevřete Launchpad, Chat nebo Automate
+Jakmile v prohlížeči jednou otevřete Chat, Aplikace nebo Automatizaci
 Prostředí, které běží na Lazurio Platform v0.1.8-rc.41 nebo novější,
-prohlížeč si pro tuto adresu podrží stránku Lazuria **Zapni Tailscale**. Když
+prohlížeč si pro tuto adresu podrží stránku Lazuria **Zapněte Tailscale**. Když
 pak adresa není dostupná, prohlížeč na téže adrese ukáže tuto
 stránku místo vlastní chyby. Stránka jmenuje Prostředí, jeho Organizaci
 a tailnet a sama na adresu pokračuje, jakmile adresa odpoví.

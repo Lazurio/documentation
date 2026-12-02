@@ -4,13 +4,18 @@ description: "Which data an agent can use and how to test access restrictions."
 stableId: lazurio-doc-data-access-security
 locale: en
 summary: "Which data an agent can use and how to test access restrictions."
-updatedAt: "2026-10-24"
+updatedAt: "2026-12-02"
 reviewedAt: "2026-10-24"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
-  - lazurio-external-apps-current
+  - lazurio-platform-vault
+  - lazurio-buddy-gen4-folder
+  - lazurio-user-roles-current
+  - lazurio-external-apps-0162
+  - lazurio-decision-0162
+  - lazurio-platform-folder-manual
   - lazurio-architecture
   - lazurio-collaboration-model
   - lazurio-external-apps
@@ -35,7 +40,7 @@ the same permissions from reading their contents.
 
 ### Identity and session
 
-A task agent works for the signed-in principal and owns no separate rights. A
+A task agent works for the signed-in user and owns no separate rights. A
 prompt creates no repository or provider grant. At the same time, policy text
 cannot remove a capability already available to the process: a readable file,
 active session or exposed credential may be usable by the client.
@@ -51,18 +56,17 @@ cross company boundaries.
 
 ### Personalspace
 
-Personalspace is private to one principal, not a shared company store. Company
+Personalspace is private to one user, not a shared company store. Company
 knowledge needed by colleagues belongs in an authorized Organization source of
 truth rather than another person's private context.
 
 ### External tools and secrets
 
-For a new connection, the [integration standard](https://github.com/HumanAndMachines/Lazurio/blob/6416d27786296583baf08b75526cff225e2673f7/manual/external-app-integrations.md)
-prefers an official MCP server, then an official CLI, permitted Composio,
-a reviewed open-source implementation and finally supervised browser use.
-Executor manages custom MCP servers in Lazurio. For an existing connection,
-agents use the app's tool, Executor or Composio according to its recorded
-route, in that order.
+Every connected app has exactly one path: its own tool from Settings → Tools,
+the Environment's Executor, or Composio where it is allowed. The user connects
+an app themselves, because signing in is their consent; agents never start a
+connection. A custom MCP server goes into Executor only on the user's explicit
+instruction. See [Connecting an Environment to apps](/en/environment-app-connections/).
 
 Composio is an approved broker only where the Organization or Personal
 Environment user permits it. Composio holds credentials and processes call
@@ -80,6 +84,15 @@ at the provider can already transfer data. Check account scope, token custody
 and write restrictions in [Connecting an Environment to apps](/en/environment-app-connections/).
 Real credentials stay outside Git in scoped ignored paths or approved provider
 stores. Endpoint, backup, rotation and incident controls must protect them.
+
+### Secrets for agents
+
+If your Environment has a configured vault, open **Apps → Vault**. When an
+agent asks for a secret, enter it on the request page. Give the Environment's
+vault only the credentials its work requires. Keep your personal or
+Organization vault for people separate, and keep secret values out of chat
+and Git. If the Vault page says it is unavailable, follow the setup instructions
+there or ask the person who manages the Environment.
 
 ## Threats to test
 
@@ -105,8 +118,11 @@ model provider. Lazurio does not handle those model requests itself. The operato
 authentication, telemetry, retention and region where relevant. This site
 makes no universal training or retention claim across providers.
 
-Dashboard, hosted team workspaces and per-owner Resident/Buddy services are
-optional or separately deployed. If enabled, each needs its own operator,
+Dashboard, hosted team workspaces and hosted Personal Environments are
+optional or separately deployed. In a Personal Environment moved to Buddy GEN4
+(Lazurio 0.1.24 and later), Buddy runs inside Lazurio rather than as a
+separate service; an Environment not yet moved still runs the earlier Buddy
+service until its move. If enabled, each needs its own operator,
 identity, storage, network path, processor list, logs, retention, backup,
 deletion and incident controls. Source code being present does not prove that a
 service is active.
