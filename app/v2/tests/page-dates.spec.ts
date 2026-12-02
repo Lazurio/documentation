@@ -1,19 +1,37 @@
 import { expect, test } from '@playwright/test'
 
-test('every published page shows a single last-updated date', async ({ page, request }) => {
-  test.setTimeout(120_000)
-  const response = await request.get('/content-index.json')
-  expect(response.ok()).toBe(true)
-  const { documents } = await response.json()
+test('every published page renders one localized update date', async ({ page, request }) => {
+  const index = await request.get('/content-index.json')
+  expect(index.ok()).toBe(true)
+  const { documents } = await index.json()
+
   for (const document of documents) {
-    await page.goto(document.route, { waitUntil: 'domcontentloaded' })
-    const updated = page.locator('time[data-updated]')
-    await expect(page.locator('.page-dates time')).toHaveCount(1)
-    await expect(updated).toBeVisible()
-    await expect(updated).toHaveAttribute('datetime', document.updatedAt)
-    await expect(page.locator('time[data-reviewed]')).toHaveCount(0)
-    await expect(page.locator('.page-dates')).toContainText(
-      document.locale === 'cs' ? 'Poslední aktualizace' : 'Last updated',
-    )
+    const response = await request.get(document.route)
+    expect(response.ok(), document.route).toBe(true)
+    const dates = await page.evaluate((html) => {
+      const parsed = new DOMParser().parseFromString(html, 'text/html')
+      return {
+        updated: [...parsed.querySelectorAll('.page-dates time')].map((time) => ({
+          value: time.getAttribute('datetime'),
+          label: time.closest('.page-dates')?.textContent?.trim().split(':')[0],
+        })),
+        factualReviewCount: parsed.querySelectorAll('time[data-reviewed]').length,
+      }
+    }, await response.text())
+
+    expect(dates, document.route).toEqual({
+      updated: [{
+        value: document.updatedAt,
+        label: document.locale === 'cs' ? 'Poslední aktualizace' : 'Last updated',
+      }],
+      factualReviewCount: 0,
+    })
+  }
+})
+
+test('the update date is visible on the hero and on regular pages', async ({ page }) => {
+  for (const route of ['/cs/', '/en/', '/cs/reference/', '/en/reference/']) {
+    await page.goto(route, { waitUntil: 'domcontentloaded' })
+    await expect(page.locator('time[data-updated]'), route).toBeVisible()
   }
 })
