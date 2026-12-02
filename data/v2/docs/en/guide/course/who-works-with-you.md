@@ -4,7 +4,7 @@ description: "You as the user, agents, colleagues and their roles, Henry and Bud
 stableId: lazurio-doc-guide-course-who-works-with-you
 locale: en
 summary: "You as the user, agents, colleagues and their roles, Henry and Buddy: who decides what."
-updatedAt: "2026-11-21"
+updatedAt: "2026-12-02"
 reviewedAt: "2026-11-01"
 reviewOwner: Anna Blazickova
 secondReviewOwner: Pablo AI
@@ -13,6 +13,7 @@ sourceRefs:
   - lazurio-buddy-gen4-folder
   - lazurio-onboarding-decision-register
   - lazurio-decision-0234-role-names
+  - lazurio-decision-0236-mission-control-readers
   - lazurio-platform-folder-manual
 audience:
   - decision-maker
@@ -56,6 +57,8 @@ say what they may do. Every role names its level (decision 0234):
 A role name authorizes nothing by itself. For the Organization and Module
 roles, the live grant on GitHub decides today (decisions 0062 and 0232).
 
+Under [decision 0236](https://github.com/Lazurio/LazurioPlatform/blob/cfbd1b3cf2887f4f254f2fa63a20f5f90e8ef26f/docs/decision-register.md#0236--mission-control-is-every-members-each-organization-member-reads-it-and-proposes-through-issues), every Organization Member will be at least a Module Reader of their Organization’s Mission Control and submit proposals as issues (not yet deployed).
+
 **Henry** is the name of an Organization's Work Environment with
 automations. A team of bots works there under the Organization's persona,
 and one responsible user, an Organization Owner or an Organization Admin,
@@ -74,6 +77,7 @@ A persona is an Organization's agent account, such as Henry's. Like the name
 you give your Buddy, it is not a user and holds no authority of its own. The
 decision numbers refer to the public
 [Lazurio decision register](https://github.com/Lazurio/LazurioPlatform/blob/fe72f68721e3f9968e8e52cee390af106f4e319c/docs/decision-register.md).
+[Decision 0234](https://github.com/Lazurio/LazurioPlatform/blob/7db84856de0181645884f18893aa9579804c20eb/docs/decision-register.md#0234--the-names-of-access-roles-one-vocabulary-for-every-text-screen-and-agent) defines the role names and builds on decisions 0231 and 0232.
 
 ## Your task
 

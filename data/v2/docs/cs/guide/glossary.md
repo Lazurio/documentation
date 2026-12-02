@@ -4,7 +4,7 @@ description: "Pojmy pro každodenní práci, správu a vývoj Lazuria."
 stableId: lazurio-doc-guide-glossary
 locale: cs
 summary: "Pojmy pro každodenní práci, správu a vývoj Lazuria."
-updatedAt: "2026-11-21"
+updatedAt: "2026-12-02"
 reviewedAt: "2026-11-05"
 reviewOwner: Anna Blazickova
 secondReviewOwner: Pablo AI
@@ -20,6 +20,7 @@ sourceRefs:
   - lazurio-collaboration-model
   - lazurio-onboarding-decision-register
   - lazurio-decision-0234-role-names
+  - lazurio-decision-0236-mission-control-readers
   - lazurio-platform-folder-manual
   - lazurio-platform-launchpad-texts
   - lazurio-platform-module-standard
@@ -187,6 +188,7 @@ kterou jmenuje Vlastník Organizace (zatím nenasazená).
 **Člen Organizace** Každý další člověk v Organizaci. Co smí, plyne z jeho
 rolí v modulech a aplikacích. Cílově ho určuje členství v Lazuriu, které účet
 na GitHubu nepotřebuje; zatím rozhoduje živé členství v GitHub Organization.
+Podle [rozhodnutí 0236](https://github.com/Lazurio/LazurioPlatform/blob/cfbd1b3cf2887f4f254f2fa63a20f5f90e8ef26f/docs/decision-register.md#0236--mission-control-is-every-members-each-organization-member-reads-it-and-proposes-through-issues) má každý Člen Organizace v jejím Mission Controlu mít aspoň roli Čtenář modulu a návrhy podávat jako issues (zatím nenasazené).
 
 **Čtenář modulu** Čte zdrojový kód modulu a nic nemění. Na GitHubu oprávnění
 `pull`. Sama tato role nedává žádnou roli v aplikaci modulu.

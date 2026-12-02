@@ -4,7 +4,7 @@ description: "Terms for everyday work, administration and development in Lazurio
 stableId: lazurio-doc-guide-glossary
 locale: en
 summary: "Terms for everyday work, administration and development in Lazurio."
-updatedAt: "2026-11-21"
+updatedAt: "2026-12-02"
 reviewedAt: "2026-11-05"
 reviewOwner: Anna Blazickova
 secondReviewOwner: Pablo AI
@@ -20,6 +20,7 @@ sourceRefs:
   - lazurio-collaboration-model
   - lazurio-onboarding-decision-register
   - lazurio-decision-0234-role-names
+  - lazurio-decision-0236-mission-control-readers
   - lazurio-platform-folder-manual
   - lazurio-platform-launchpad-texts
   - lazurio-platform-module-standard
@@ -196,6 +197,7 @@ Owner appoints (not yet deployed).
 do follows from their roles in modules and applications. As the target,
 membership in Lazurio decides, which needs no GitHub account; for now, live
 membership of the GitHub Organization decides.
+Under [decision 0236](https://github.com/Lazurio/LazurioPlatform/blob/cfbd1b3cf2887f4f254f2fa63a20f5f90e8ef26f/docs/decision-register.md#0236--mission-control-is-every-members-each-organization-member-reads-it-and-proposes-through-issues), every Organization Member will be at least a Module Reader of their Organization’s Mission Control and submit proposals as issues (not yet deployed).
 
 **Module Reader** Reads a module's source code and changes nothing. GitHub's
 `pull` permission. This role by itself gives no role in the module's

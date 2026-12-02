@@ -4,7 +4,7 @@ description: "Vy jako uživatel, agenti, Kolegové a jejich role, Henry a Buddy:
 stableId: lazurio-doc-guide-course-who-works-with-you
 locale: cs
 summary: "Vy jako uživatel, agenti, Kolegové a jejich role, Henry a Buddy: kdo o čem rozhoduje."
-updatedAt: "2026-11-21"
+updatedAt: "2026-12-02"
 reviewedAt: "2026-11-01"
 reviewOwner: Anna Blazickova
 secondReviewOwner: Pablo AI
@@ -13,6 +13,7 @@ sourceRefs:
   - lazurio-buddy-gen4-folder
   - lazurio-onboarding-decision-register
   - lazurio-decision-0234-role-names
+  - lazurio-decision-0236-mission-control-readers
   - lazurio-platform-folder-manual
 audience:
   - decision-maker
@@ -54,6 +55,8 @@ Každá role říká, na jaké úrovni platí (rozhodnutí 0234):
 Název role sám nic neopravňuje. U rolí v Organizaci a v modulu dnes rozhoduje
 živý grant na GitHubu (rozhodnutí 0062 a 0232).
 
+Podle [rozhodnutí 0236](https://github.com/Lazurio/LazurioPlatform/blob/cfbd1b3cf2887f4f254f2fa63a20f5f90e8ef26f/docs/decision-register.md#0236--mission-control-is-every-members-each-organization-member-reads-it-and-proposes-through-issues) má každý Člen Organizace v jejím Mission Controlu mít aspoň roli Čtenář modulu a návrhy podávat jako issues (zatím nenasazené).
+
 **Henry** je jméno Pracovního Prostředí Organizace s automatizacemi.
 Pracuje v něm tým botů pod personou Organizace a odpovídá za něj jeden
 odpovědný uživatel, Vlastník Organizace nebo Admin Organizace (rozhodnutí
@@ -71,6 +74,7 @@ Persona je účet agenta Organizace, třeba Henryho. Stejně jako jméno, které
 dáte svému Buddymu, není uživatel a nemá žádnou vlastní pravomoc. Čísla
 rozhodnutí odkazují na veřejný
 [rejstřík rozhodnutí Lazuria](https://github.com/Lazurio/LazurioPlatform/blob/fe72f68721e3f9968e8e52cee390af106f4e319c/docs/decision-register.md).
+Názvy rolí určuje [rozhodnutí 0234](https://github.com/Lazurio/LazurioPlatform/blob/7db84856de0181645884f18893aa9579804c20eb/docs/decision-register.md#0234--the-names-of-access-roles-one-vocabulary-for-every-text-screen-and-agent), které navazuje na rozhodnutí 0231 a 0232.
 
 ## Váš úkol
 

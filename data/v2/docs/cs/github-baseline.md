@@ -4,7 +4,7 @@ description: "Co musí mít GitHub Organization, než v ní začne pracovat Lazu
 stableId: lazurio-doc-github-baseline
 locale: cs
 summary: "Nastavení GitHubu, které Vlastník Organizace připraví a ověří před prvním Přispěvatelem modulu: aplikace, výchozí oprávnění none, Team builders, infra jen pro Vlastníky Organizace, chráněná main a merge."
-updatedAt: "2026-11-17"
+updatedAt: "2026-12-02"
 reviewedAt: "2026-11-05"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
@@ -14,6 +14,7 @@ sourceRefs:
   - lazurio-decision-register-gen4
   - lazurio-decision-register-admin-ai
   - lazurio-decision-0234-role-names
+  - lazurio-decision-0236-mission-control-readers
   - lazurio-first-organization-rollout
   - lazurio-organization-install
   - lazurio-root-agent-rules
@@ -122,7 +123,7 @@ identifikátor i nasazenou hodnotu, na kterou se mapuje, určuje rozhodnutí 023
 | --- | --- | --- |
 | Vlastník Organizace | Vlastní GitHub Organization a jmenuje a odvolává Adminy Organizace. Sám tím do Prostředí přístup nemá (rozhodnutí 0245). | Role owner |
 | Admin Organizace | Spravuje členy, Teamy, granty, omezené repozitáře a pravidla větví a také Prostředí, zařízení a zdroj AI Organizace. Správní úkony Admina Organizace (schvalování zařízení, zdroj AI, odpovědi na žádosti, role aplikací) dnes dělá aktivní Vlastník Organizace a vstup do žádného Prostředí mu nedávají (rozhodnutí 0234). Pro GEN4 je rozhodnutý jako role Lazuria, kterou Vlastník Organizace jmenuje v Deployment Repu Organizace a kterou drží Lazurio Auth, a role Vlastníka Organizace ji tam pro přístup nikdy nezastupuje (rozhodnutí 0245, zatím nenasazené). Svůj pull request smí mergnout, kde to GitHub dovolí (rozhodnutí 0095). | Správní úkony dnes dělá role owner v GitHubu; v GEN4 bude samotnou roli držet Lazurio Auth |
-| Člen Organizace | Každý další člověk v Organizaci. Co smí, plyne z jeho rolí v modulech a aplikacích; bez role v modulu nic neinstaluje a používá aplikace, které mu někdo zpřístupnil (rozhodnutí 0060 a 0231). | Členství v GitHub Organization |
+| Člen Organizace | Každý další člověk v Organizaci. Co smí, plyne z jeho rolí v modulech a aplikacích; bez role v modulu nic neinstaluje a používá aplikace, které mu někdo zpřístupnil (rozhodnutí 0060 a 0231). Podle [rozhodnutí 0236](https://github.com/Lazurio/LazurioPlatform/blob/cfbd1b3cf2887f4f254f2fa63a20f5f90e8ef26f/docs/decision-register.md#0236--mission-control-is-every-members-each-organization-member-reads-it-and-proposes-through-issues) má každý Člen Organizace v jejím Mission Controlu mít aspoň roli Čtenář modulu a návrhy podávat jako issues (zatím nenasazené). | Členství v GitHub Organization |
 | Čtenář modulu | Čte zdrojový kód modulu a nic nemění. Sama tato role nedává žádnou roli v aplikaci. | `pull` |
 | Přispěvatel modulu | Staví modul a navrhuje změny a smí mergovat mladou `main`, která je zatím vědomě otevřená. | `push` tam, kde repozitář smí mít pravidla větví |
 | Správce modulu | Navíc smí mergovat chráněnou `main` modulu a typicky ho vydává. | `maintain`, nebo `push` tam, kde repozitář pravidla větví mít nemůže (rozhodnutí 0232) |

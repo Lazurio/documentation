@@ -4,7 +4,7 @@ description: "What a GitHub Organization needs before Lazurio works in it: roles
 stableId: lazurio-doc-github-baseline
 locale: en
 summary: "The GitHub settings an Organization Owner prepares and reads back before the first Module Contributor: the app, base permission none, the builders Team, infra only for Organization Owners, protected main and merging."
-updatedAt: "2026-11-17"
+updatedAt: "2026-12-02"
 reviewedAt: "2026-11-05"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
@@ -14,6 +14,7 @@ sourceRefs:
   - lazurio-decision-register-gen4
   - lazurio-decision-register-admin-ai
   - lazurio-decision-0234-role-names
+  - lazurio-decision-0236-mission-control-readers
   - lazurio-first-organization-rollout
   - lazurio-organization-install
   - lazurio-root-agent-rules
@@ -122,7 +123,7 @@ names, identifier and the deployed value it maps to are fixed by decision 0234.
 | --- | --- | --- |
 | Organization Owner | Owns the GitHub Organization and appoints and removes the Organization Admins. Gets no access to Environments by that alone (decision 0245). | GitHub's owner role |
 | Organization Admin | Administers members, Teams, grants, restricted repositories and branch rules, and the Organization's Environments, devices and AI source. Today an active Organization Owner performs the Organization Admin's administrative acts (approving devices, the AI source, answering requests, application roles), and those acts give that Owner no access to any Environment (decision 0234). For GEN4 it is decided as a role of Lazurio that an Organization Owner appoints in the Organization's Deployment Repo and that Lazurio Auth holds, and there the Organization Owner role never stands in for it for access (decision 0245, not yet deployed). May merge their own pull request where GitHub allows it (decision 0095). | Today GitHub's owner role performs the administrative acts; in GEN4 the role itself will be held by Lazurio Auth |
-| Organization Member | Everyone else in the Organization. What they may do follows from their Module and application roles; without a Module role they install nothing and use the applications made available to them (decisions 0060 and 0231). | Membership of the GitHub Organization |
+| Organization Member | Everyone else in the Organization. What they may do follows from their Module and application roles; without a Module role they install nothing and use the applications made available to them (decisions 0060 and 0231). Under [decision 0236](https://github.com/Lazurio/LazurioPlatform/blob/cfbd1b3cf2887f4f254f2fa63a20f5f90e8ef26f/docs/decision-register.md#0236--mission-control-is-every-members-each-organization-member-reads-it-and-proposes-through-issues), every Organization Member will be at least a Module Reader of their Organization’s Mission Control and submit proposals as issues (not yet deployed). | Membership of the GitHub Organization |
 | Module Reader | Reads a Module's source and changes nothing. Gives no application role by itself. | `pull` |
 | Module Contributor | Builds the Module and proposes changes, and may merge a young `main` that is still deliberately open. | `push` where the repository can have branch rules |
 | Module Maintainer | May also merge the Module's protected `main` and typically releases it. | `maintain`, or `push` where the repository cannot have branch rules (decision 0232) |
