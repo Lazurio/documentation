@@ -1,11 +1,11 @@
 ---
-title: Doporučené aplikace
-description: Externí nástroje, které mohou zpříjemnit práci s Lazuriem a AI.
+title: "Doporučené aplikace"
+description: "Nástroje pro diktování, přehled AI limitů, udržení Macu vzhůru a tvorbu design systému."
 stableId: lazurio-doc-guide-recommended-apps
 locale: cs
-summary: Nástroje pro diktování, kontrolu AI limitů, Mac bez uspání a tvorbu design systému.
-updatedAt: "2026-10-23"
-reviewedAt: "2026-10-23"
+summary: "Nástroje pro diktování, přehled AI limitů, udržení Macu vzhůru a tvorbu design systému."
+updatedAt: "2026-12-02"
+reviewedAt: "2026-10-24"
 reviewOwner: Anna Blazickova
 secondReviewOwner: Pablo AI
 trustCritical: true
@@ -23,8 +23,10 @@ audience:
   - agent
 ---
 
-Tyto aplikace vám mohou usnadnit práci s AI i přípravu vlastního design
-systému. Před použitím s pracovními daty si ověřte pravidla své Organizace.
+Swatchfin připraví podklady pro design systém z vašeho veřejného webu.
+Další nástroje v přehledu pomáhají s diktováním, kontrolou AI limitů
+a udržením Macu vzhůru. Před instalací nebo použitím s pracovními daty
+si ověřte pravidla své Organizace.
 
 <div class="lz-guide-apps">
   <article class="lz-guide-app">
@@ -32,7 +34,7 @@ systému. Před použitím s pracovními daty si ověřte pravidla své Organiza
     <div><p class="lz-guide-app__eyebrow">Hlasové zadávání</p><h2>Wispr Flow</h2></div>
     <p>Diktování, které funguje v textových polích napříč aplikacemi. Mluvte přirozeně a Wispr Flow z řeči připraví upravený text.</p>
     <p><strong>Kdy se hodí:</strong> Když chcete rychle nadiktovat delší prompt, e-mail nebo zprávu a nechcete vše psát na klávesnici.</p>
-    <p><strong>Soukromí:</strong> Zapnuté Context Awareness může číst okolní text i historii konverzace. Podle aktuální dokumentace nepořizuje screenshoty. Nejde tedy jen o to, co nadiktujete. Před použitím s pracovními daty nechte schválit zpracování a oprávnění; pro citlivé prostředí vypněte Context awareness v Settings → Data and Privacy. Nastavení uchování a použití dat pro trénink ověřte zvlášť. <a href="https://docs.wisprflow.ai/articles/4678293671-Context-Awareness">Co může Wispr číst</a>.</p>
+    <p><strong>Soukromí:</strong> Context Awareness je ve výchozím stavu zapnuté. Spolu s diktováním pak Flow může odesílat text kolem kurzoru, další text na obrazovce, údaje o aplikaci, váš identifikátor uživatele v dané aplikaci a aplikace z aktuální relace. Podle dokumentace Wispr Flow pracuje s textem a nepořizuje screenshoty. Na iPhonu se posílá okolí kurzoru a samostatný přepínač této funkce není. Před použitím s pracovními daty nechte schválit zpracování a oprávnění; na Macu a Windows v citlivém prostředí vypněte Context awareness v Settings → Data and Privacy. I potom se podle Wispr posílá název aplikace a doména webu; Command Mode a Polish odesílají upravovaný text. Nastavení uchování a použití dat pro trénink ověřte zvlášť. <a href="https://docs.wisprflow.ai/articles/4678293671-Context-Awareness">Co může Wispr číst</a>.</p>
     <a class="lz-guide-app__link" href="https://wisprflow.ai/downloads" data-analytics-event="Guide App Click" data-analytics-app="wispr-flow">Stáhnout Wispr Flow →</a>
   </article>
   <article class="lz-guide-app">
@@ -40,22 +42,22 @@ systému. Před použitím s pracovními daty si ověřte pravidla své Organiza
     <div><p class="lz-guide-app__eyebrow">Přehled AI limitů</p><h2>CodexBar</h2></div>
     <p>Bezplatná open-source aplikace pro macOS, která v horní liště ukazuje využití AI služeb, dostupné limity a čas jejich obnovení.</p>
     <p><strong>Kdy se hodí:</strong> Než zadáte delší práci agentovi, rychle uvidíte, kolik kapacity zbývá a kdy se limit obnoví.</p>
-    <p><strong>Oprávnění:</strong> Podle připojené služby může CodexBar používat cookies prohlížeče, Keychain nebo OAuth údaje. Čtení Safari cookies může vyžadovat Full Disk Access (úplný přístup k disku). Tato oprávnění nejsou pouhým zobrazením limitů: před připojením pracovního účtu nechte konkrétní přístup schválit a zvolte nejmenší potřebný rozsah. Cookies ani tokeny neposílejte do chatu. <a href="https://github.com/steipete/CodexBar/blob/main/README.md#macos-permissions-why-theyre-needed">Dokumentace oprávnění</a>.</p>
+    <p><strong>Oprávnění:</strong> Podle připojené služby může CodexBar používat cookies prohlížeče, Keychain nebo OAuth údaje. Čtení Safari cookies může vyžadovat Full Disk Access (úplný přístup k disku). Tato oprávnění nejsou pouhým zobrazením limitů: před připojením pracovního účtu nechte konkrétní přístup schválit a zvolte nejmenší potřebný rozsah. Cookies ani tokeny neposílejte do chatu. <a href="https://github.com/steipete/CodexBar/blob/d34fbb47afe73f81dd591bae28a60f72c39a9fe4/README.md#macos-permissions-why-theyre-needed">Dokumentace oprávnění</a>.</p>
     <a class="lz-guide-app__link" href="https://codexbar.app/" data-analytics-event="Guide App Click" data-analytics-app="codexbar">Otevřít CodexBar →</a>
   </article>
   <article class="lz-guide-app">
     <div class="lz-guide-app__visual lz-guide-app__visual--icon"><img src="/guide-assets/amphetamine.svg" alt="Amphetamine" /></div>
     <div><p class="lz-guide-app__eyebrow">Mac, který neusne</p><h2>Amphetamine</h2></div>
-    <p>Bezplatná aplikace pro macOS z Mac App Storu, která zabrání uspání počítače. S připojeným napájením umí udržet MacBook v chodu i se zavřeným víkem.</p>
-    <p><strong>Kdy se hodí:</strong> Když agent pracuje na delším úkolu a vy notebook zavřete nebo odejdete; práce mezitím neusne.</p>
+    <p>Bezplatná aplikace pro macOS z Mac App Storu, která zabrání uspání počítače. Udrží MacBook vzhůru i se zavřeným víkem. Na Macu s Apple Silicon k tomu Amphetamine nabídne Power Protect, samostatně stahovaný doplněk pro chvíle, kdy během toho připojíte nebo odpojíte napájení.</p>
+    <p><strong>Kdy se hodí:</strong> Při delším úkolu, během kterého Mac nesmí usnout.</p>
     <a class="lz-guide-app__link" href="https://apps.apple.com/app/amphetamine/id937984704" data-analytics-event="Guide App Click" data-analytics-app="amphetamine">Otevřít Amphetamine v App Storu →</a>
   </article>
   <article class="lz-guide-app">
     <div class="lz-guide-app__visual"><img src="/guide-assets/swatchfin.svg" alt="Swatchfin" /></div>
     <div><p class="lz-guide-app__eyebrow">Tvorba design systému</p><h2>Swatchfin</h2></div>
     <p>Swatchfin z vašeho webu získá logo, barvy, písma a tón komunikace. Hodí se, když zakládáte vlastní design systém a chcete vyjít z toho, co už používáte.</p>
-    <p><strong>Jak začít:</strong> Zadejte adresu svého veřejného webu. Výsledek projděte a předejte agentovi jako podklad pro modul design systému v Lazuriu. Barvy a písma lze stáhnout jako CSS nebo pojmenované hodnoty pro použití v aplikacích.</p>
-    <p>Swatchfin je open source pod licencí MIT. Pomůže vám se základem; pravidla, komponenty a příklady použití pak doplníte ve svém design systému.</p>
+    <p><strong>Jak začít:</strong> Zadejte adresu svého veřejného webu. Výsledek projděte a předejte agentovi jako podklad pro vlastní design systém. Barvy a písma lze stáhnout jako proměnné CSS nebo design tokeny.</p>
+    <p>Swatchfin je open source pod licencí MIT. Pomůže vám se základem. Pravidla, komponenty a příklady použití pak doplníte ve svém design systému.</p>
     <p><a href="https://github.com/ankanhq/swatchfin">Zdrojový kód a návod na GitHubu</a></p>
     <a class="lz-guide-app__link" href="https://swatchfin.onrender.com/" data-analytics-event="Guide App Click" data-analytics-app="swatchfin">Otevřít Swatchfin →</a>
   </article>

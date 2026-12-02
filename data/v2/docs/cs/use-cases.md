@@ -1,16 +1,18 @@
 ---
-title: Kdy dává Lazurio smysl
-description: Praktické scénáře a podmínky, za kterých je Lazurio dobrá volba.
+title: "Kdy dává Lazurio smysl"
+description: "Příklady práce s agentem, od přípravy porady po změnu aplikace. Podle čeho vybrat první úkol pro váš tým."
 stableId: lazurio-doc-use-cases
 locale: cs
-summary: Kde Lazurio pomůže s vývojem, provozem, znalostmi, agentními postupy a prací pro více Organizací — a kde naopak ne.
-updatedAt: "2026-09-15"
+summary: "Příklady práce s agentem, od přípravy porady po změnu aplikace. Podle čeho vybrat první úkol pro váš tým."
+updatedAt: "2026-11-23"
 reviewedAt: "2026-09-15"
 reviewOwner: Matej Suchanek
 sourceRefs:
+  - lazurio-user-roles-current
   - lazurio-readme
   - lazurio-architecture
   - lazurio-collaboration-model
+  - lazurio-external-apps-0162
 audience:
   - it-admin
   - decision-maker
@@ -18,38 +20,31 @@ audience:
   - agent
 ---
 
-Lazurio se hodí pro práci, jejíž výsledek potřebujete uchovat, zkontrolovat
-a sdílet: změnu aplikace, pracovní postup nebo podklady k rozhodnutí.
-Následující příklady ukazují, co může připravit agent a co dál zůstává na týmu.
+Každý týden sestavujete program týmové porady. Z poznámek potřebujete vybrat, co zjistit předem a o čem má tým rozhodnout společně. V Lazuriu můžete s agentem připravit program, upravit ho a po schválení uložit postup do společné Knowledgebase. Příště z něj může vyjít i kolega, který u původního rozhovoru nebyl.
+
+[Vyzkoušejte si přípravu porady na ukázkových poznámkách](/cs/guide/first-steps/).
 
 ## Kde může Lazurio pomoci
 
 ### Vývoj produktů a softwaru
 
-Zadejte agentovi konkrétní změnu aplikace. Může projít vybraný modul,
-upravit kód, spustit testy a připravit pull request. Tým před přijetím změny
-zkontroluje rozdíly a výsledky testů. Historie zůstává v Gitu.
+Tým potřebuje upravit formulář v aplikaci. Popište, které pole lidem chybí a na jakém příkladu poznáte, že funguje správně. Agent s přístupem k modulu může změnu připravit, spustit testy a předložit návrh ke kontrole v pull requestu. Před přijetím změny si v něm tým prohlédne úpravy i výsledky testů. Git uchová historii změn.
 
 ### Provozní postupy napříč nástroji
 
-Jeden úkol může vyžadovat podklady z repozitáře i přístup ke schválené externí
-aplikaci. Každé takové propojení je v Lazuriu konkrétní, dohledatelné a
-samostatně odvolatelné pro dané zařízení. Systém nespoléhá na jedinou
-prostřednickou cloudovou službu se souhrnným přístupem ke všem nástrojům.
+Máte návrh v repozitáři a připomínky ve složce na SharePointu. Zadání může znít: „Porovnej návrh s připomínkami v této složce. Vypiš, co ještě potřebujeme rozhodnout, a ke každému bodu přidej odkaz na zdroj. Dokumenty zatím neupravuj.“
+
+Nejdřív ověřte, ke které složce a pod jakým účtem má agent přístup. Každá připojená aplikace má jednu cestu přes nástroj, Executor nebo Composio, pokud ho Organizace povolí. Přihlášení nástroje a Executoru zůstávají v Prostředí a lze je jednotlivě odvolat. U Composia patří připojení účtu Composia, který můžete používat na více zařízeních. Composio uchovává tokeny i obsah volání. [Jak ověřit a odvolat přístup aplikace](/cs/environment-app-connections/).
 
 ### Trvalé organizační znalosti
 
-Z rozhovoru s agentem může vzniknout pracovní postup, plán nebo návrh
-rozhodnutí. Nechte ho uložit na odpovídající místo v organizaci a projít
-schválením. Ostatní pak nemusí hledat důležité informace ve vašem chatu.
+Kolega se ptá, jak má připravit příští poradu. Pošlete mu odkaz na schválený postup v Knowledgebase. Pokud pravidla zatím existují jen ve vašem chatu, požádejte agenta, ať z nich připraví návrh a zkontroluje, zda už podobný postup máte. Před zveřejněním ověřte, že pravidla odpovídají tomu, jak tým pracuje.
 
 ### Opakované agentní role
 
-Pro opakovanou práci lze připravit vymezenou sadu instrukcí, nástrojů, testů a
-schvalovacích podmínek. Další úkol pak vychází z předem zkontrolovaného
-postupu, nikoli z kopie zadání se skrytými předpoklady.
+Když agent pravidelně připravuje třeba přehled otevřených úkolů, zapište do postupu, odkud má úkoly číst, jak pozná uzavřený úkol a kdo přehled před sdílením kontroluje. Při příštím zadání odkažte na schválený postup. Výsledek můžete zkontrolovat podle stejných pravidel.
 
-### Více firem na zařízení jednoho Principála
+### Více firem na zařízení jednoho uživatele
 
 Lazurio může na jednom zařízení zpřístupnit několik povolených Organizací a
 každou zachovat jako samostatnou hranici v GitHubu i v lokálních repozitářích.

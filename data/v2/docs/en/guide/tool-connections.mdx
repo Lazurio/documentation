@@ -1,16 +1,18 @@
 ---
-title: Connect your tools
-description: Connect AI to your email or calendar. Choose an app, walk through the example chat and copy the prompt into your assistant.
+title: "Connect your tools"
+description: "Connect email or a calendar and check what the agent can access."
 stableId: lazurio-doc-tool-connections
 locale: en
-summary: Connect AI to your email or calendar. Choose an app, walk through the example chat and copy the prompt into your assistant.
-updatedAt: "2026-09-15"
-reviewedAt: "2026-09-15"
+summary: "Connect email or a calendar and check what the agent can access."
+updatedAt: "2026-11-25"
+reviewedAt: "2026-11-06"
 reviewOwner: Anna Blazickova
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
+  - lazurio-platform-folder-manual
   - lazurio-external-apps
+  - lazurio-external-apps-0162
   - composio-authentication
   - mcp-local-servers
   - google-third-party-connections
@@ -41,7 +43,7 @@ export const walkthrough = {
     "First task"
   ],
   "manual": "Your part",
-  "note": "This is a scripted example, not a live AI chat. It does not connect accounts or send anything. Your assistant's replies may differ; it must verify real tools and permissions.",
+  "note": "Scripted example: no accounts are connected and nothing is sent. Your assistant must verify available tools and permissions; its replies may differ.",
   "apps": [
     {
       "id": "gmail",
@@ -62,23 +64,23 @@ export const walkthrough = {
     {
       "id": "mcp",
       "name": "Approved local MCP server",
-      "prerequisite": "You need an MCP-compatible AI client and a trusted server for the selected app. MCP is a communication protocol, not automatic access to every account.",
-      "connect": "I want to use an approved local MCP server. First ask for my AI client, operating system and recommended server. Verify the official source or reviewed version; explain installation, permissions and credential storage. Do not install anything until I approve the specific proposal. Preserve existing configuration and do not put secrets in chat.",
+      "prerequisite": "You need a trusted MCP server and a compatible client. Executor manages MCP servers in Lazurio; check the supported route for older versions. MCP itself does not grant account access.",
+      "connect": "I want to use an approved local MCP server. First ask for my AI client, operating system and recommended server. In Lazurio, check the Executor route; in another client, follow that client's documentation. Verify the official source or reviewed version; explain installation, permissions and credential storage. Do not install anything until I approve the specific proposal. Preserve existing configuration and do not put secrets in chat.",
       "reply": "First we select a compatible server and verify its source. Installation and authorization follow approval. We do not consider the connection ready until the client lists real available tools.",
       "action": "Approve the specific server and procedure. Add it using your client's documentation without replacing other settings. Authenticate as instructed and reload the client if required. Running locally does not mean data never leaves the computer."
     },
     {
       "id": "composio",
-      "name": "Composio · outside Lazurio",
-      "prerequisite": "For standalone non-work use only, outside the Lazurio standard. Do not connect company data here. You need a Composio account and an AI environment with Composio tools already available. An account or this prompt alone does not configure the AI environment.",
-      "connect": "I want to use Composio. If you do not have its tools, say so: ask for my AI app and version and guide me to its supported setup instructions. If you have them, initiate connecting my account and show the real authorization link returned by the tool. Explain the requested permissions first. Do not ask for passwords or tokens in chat.",
-      "reply": "First I will check whether Composio is available. If configured, I can request an account connection. You complete sign-in and permission approval; a prompt does not grant access.",
-      "action": "In your real AI app, open the authorization link returned by the tool and check the domain and account. Read the permissions. If they are broader than needed, clarify them before proceeding. Then return to chat."
+      "name": "Composio",
+      "prerequisite": "In Lazurio, use Composio only where the Organization or Personal Environment user permits it. Composio holds credentials and processes call content. Check permissions and data-processing terms before connecting a work account. An account or prompt alone does not make Composio tools available to your AI client.",
+      "connect": "I want to use Composio. If you do not have its tools, say so: ask for my AI app and version and guide me to its supported setup instructions. In Lazurio, do not start the connection yourself: send me the link to the app's card in Apps → Integrations, where I connect it. In another app, if you have its tools, initiate connecting my account and show the real authorization link returned by the tool. Explain the requested permissions first. Do not ask for passwords or tokens in chat.",
+      "reply": "First I will check whether Composio is available. In Lazurio I send you the link to the app's card; elsewhere, if it is configured, I can request an account connection. You complete sign-in and permission approval; a prompt does not grant access.",
+      "action": "In Lazurio, connect the app on its card in Apps → Integrations. In another AI app, open the authorization link returned by the tool and check the domain and account. Read the permissions. If they are broader than needed, clarify them before proceeding. Then return to chat."
     },
     {
       "id": "plugin",
       "name": "Built-in connection",
-      "prerequisite": "Use a connection supported by your specific AI app and plan. A workplace administrator may restrict it. A separate subscription does not guarantee availability.",
+      "prerequisite": "This option illustrates connections in a standalone AI app. Do not create new ChatGPT or claude.ai connectors in Lazurio; agents do not use ChatGPT apps in an Environment unless your Organization allows them. Availability depends on the app, plan and administrator settings.",
       "connect": "I want to use my AI app's built-in connection. If you do not know my app and plan, ask first. Show verified steps in its app directory or settings and explain permissions. If unavailable, say so; do not switch to another service without approval.",
       "reply": "First we need to verify your AI app and whether the connection is available. You install the add-on and sign in through that app. Different connections support different operations.",
       "action": "Check the add-on's publisher and capabilities in your AI app's directory. Connect the correct account, approve appropriate permissions and make the connection available in chat following the app's instructions."
@@ -89,27 +91,47 @@ export const walkthrough = {
   "testReply": "The assistant should return a result from the connected app or explain exactly why it cannot. Compare the result with the app. Approve sending messages, changing events or other writes separately."
 };
 
-Connect AI to your email or calendar. Choose an app, walk through the example chat and copy the prompt into your assistant.
-
-<ConnectionGuide copy={walkthrough} />
+Want to ask Chat for tomorrow’s meetings? Connect the Google account that holds your work calendar in Lazurio. If you also want the agent to work with email, you can follow the same steps for Gmail.
 
 ## Before you start
 
-The example takes you from connecting through verification to a first task. Have your AI app name, plan and intended account ready. Start with test or non-sensitive data.
+Open the Environment where you want to use the calendar. In a Work or Team Environment, follow your Organization’s rules. If you share the Environment, check which team account to use.
 
-**Follow your organization's rules in workplace Lazurio.** Its standard favors approved local MCP or CLI integrations; Composio and built-in connections are also explained here for standalone AI apps. This does not approve a new provider for company data.
+Before connecting your first app, [review the conditions for data access](/en/environment-app-connections/#what-you-accept-before-the-first-connection). If the app card lists Composio, check who holds the access tokens and request content, and how long logs are kept.
+
+## Connect Google Calendar
+
+1. In **Apps → Integrations**, find **Google Calendar**. Its card shows how it connects in this Environment. You can also ask the agent for a link to the card.
+2. If an account is already connected, check its email address. If yours is not connected yet, choose **Connect**. If the app uses Composio, Lazurio may ask you to sign in to Composio first.
+3. On Google’s sign-in page, choose the correct account and read the requested permissions. If they are broader than you want to grant, stop here. After connecting, return to the card and check the account address.
+
+[See the steps with screenshots of the app card](/en/environment-app-connections/#connecting-an-app).
+
+## Check the connection against a meeting you know
+
+Pick a day when your primary calendar has an event you recognize. For example, try this in Chat:
+
+> Find tomorrow’s first meeting in my primary Google Calendar. Give me its title, date, time and time zone. If you can’t verify the connected account, stop. Leave the calendar unchanged and don’t send any invitations.
+
+Compare the result with the event in the same Google account. This checks whether the agent can read the calendar. If you later ask it to send an invitation, review the time and recipients before sending.
 
 ## If the connection fails
 
-Check the account, plan availability, administrator restrictions and authentication state. A prompt cannot supply a missing connection or MCP server. Never paste passwords, tokens or sensitive diagnostic output into chat.
+If the agent finds no events, check the day, time zone and whether the event is on your primary calendar. If the agent reports that it lacks access, open the app card and check which account is connected. If the card has no option to connect, ask your Organization Admin for help. Keep passwords and sign-in credentials out of Chat.
 
 ## Revoke access
 
-Disconnect the account in the chosen integration service or AI app and check third-party permissions in your Google account too. For MCP, disable the server in your client and revoke its provider access according to the authentication method. Closing a chat does not revoke permissions.
+Open the app card, find the account and choose **Disconnect** if available. To withdraw consent at Google as well, open the third-party connections for that Google account and check which app you are removing. Environments using the same Composio account and Composio organization can share a connection. Check with your colleagues before disconnecting a shared account. [Manage third-party connections in Google](https://support.google.com/accounts/answer/13533235).
+
+## Example chats for Gmail and Google Calendar
+
+The walkthrough covers connecting an app, checking the account and trying a first task. Choose an app and a connection method available to you. In Lazurio, the app card determines that method. The built-in connector example is for a standalone AI app. The replies in this walkthrough are scripted.
+
+<ConnectionGuide copy={walkthrough} />
 
 ## Sources and example scope
 
-Use this example to request a connection and check that it works. Exact setup steps depend on your AI app and plan; check that app's documentation.
+In a standalone AI app, check its documentation and plan for the available setup options. To revoke access for a custom MCP server, disable it where it is managed (in Executor in Lazurio) and revoke its provider permissions according to the sign-in method.
 
 - [Composio: authentication and connected accounts](https://docs.composio.dev/docs/authentication)
 - [MCP: connect local servers](https://modelcontextprotocol.io/docs/develop/connect-local-servers)

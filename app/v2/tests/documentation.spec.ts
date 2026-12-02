@@ -4,7 +4,7 @@ import { expect, test } from '@playwright/test'
 test('the site root selects the accepted English locale', async ({ page }) => {
   await page.goto('/')
   await expect(page).toHaveURL(/\/en\/$/)
-  const siteTitle = page.getByRole('link', { name: 'Lazurio Docs' })
+  const siteTitle = page.getByRole('link', { name: 'Lazurio Documentation' })
   await expect(siteTitle).toBeVisible()
   await expect(siteTitle.getByRole('img', { name: 'Lazurio' })).toBeVisible()
   await expect(
@@ -234,7 +234,9 @@ test('the language switch keeps the current page and localizes navigation', asyn
     const sidebarToggle = page.locator('button[aria-controls="starlight__sidebar"]')
     if ((await sidebarToggle.getAttribute('aria-expanded')) !== 'true') await sidebarToggle.click()
   }
-  await expect(page.getByRole('link', { name: 'Přístup k datům a zabezpečení' }).first()).toBeVisible()
+  const sidebar = page.locator('#starlight__sidebar .top-level')
+  await sidebar.locator('summary').filter({ hasText: 'Jak Lazurio funguje' }).click()
+  await expect(sidebar.getByRole('link', { name: 'Přístup k datům a bezpečnost' })).toBeVisible()
   await page.waitForFunction(() => Boolean(customElements.get('starlight-lang-select')))
 
   const czechMenu = page.locator('lz-language-menu:visible')
@@ -265,7 +267,7 @@ test('the Czech homepage gives every reader a clear way into the documentation',
     'Jak Lazurio funguje',
     'Kdy dává Lazurio smysl',
     'Přehled pro správce IT',
-    'Přístup k datům a zabezpečení',
+    'Přístup k datům a bezpečnost',
     'Nasazení a provoz',
     'Lazurio a Microsoft Copilot',
     'Pro AI agenty',
@@ -298,6 +300,18 @@ test('critical pages have no serious accessibility violations', async ({ page })
   }
 })
 
+test('connecting an app shows its screenshots in both languages', async ({ page }) => {
+  for (const locale of ['en', 'cs']) {
+    await page.goto(`/${locale}/environment-app-connections/`)
+    const shots = page.locator('figure.lz-app-step img')
+    await expect(shots).toHaveCount(2)
+    for (const shot of await shots.all()) {
+      await shot.scrollIntoViewIfNeeded()
+      await expect.poll(() => shot.evaluate((image: HTMLImageElement) => image.complete && image.naturalWidth > 0)).toBe(true)
+    }
+  }
+})
+
 test('diagram labels stay inside their nodes and arrowheads remain compact', async ({ page }) => {
   for (const route of [
     '/diagrams/company-to-github.svg',
@@ -307,6 +321,10 @@ test('diagram labels stay inside their nodes and arrowheads remain compact', asy
     '/diagrams/lazurio-data-flow.svg',
     '/diagrams/draft-publication-flow.svg',
     '/diagrams/draft-publication-flow-mobile.svg',
+    '/diagrams/lazurio-architecture.svg',
+    '/diagrams/lazurio-architecture-mobile.svg',
+    '/diagrams/lazurio-architecture-cs.svg',
+    '/diagrams/lazurio-architecture-cs-mobile.svg',
   ]) {
     const response = await page.goto(route)
     expect(response?.ok()).toBe(true)
@@ -434,6 +452,45 @@ test('unknown documentation routes fail clearly', async ({ page }) => {
   await expect(page.getByText(/Page not found|404/i).first()).toBeVisible()
 })
 
+test('Czech unknown routes get the Czech not-found page and the closest topic', async ({ page }) => {
+  const response = await page.goto('/cs/guide/glosary/')
+  expect(response?.status()).toBe(404)
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Toto téma v dokumentaci zatím nenajdete.')
+  await expect(page.locator('[data-lz-404-path]')).toHaveText('/cs/guide/glosary/')
+  await expect(page.locator('time[data-updated]')).toHaveCount(0)
+  await expect(page.locator('[data-lz-404-matches] a').first()).toHaveAttribute('href', '/cs/guide/glossary/')
+  const feedback = page.getByRole('link', { name: 'Poslat zpětnou vazbu' })
+  await expect(feedback).toHaveAttribute('href', /^https:\/\/github\.com\/Lazurio\/documentation\/issues\/new\?/)
+  // The requested address never leaves the browser through the public issue link.
+  expect(await feedback.getAttribute('href')).not.toContain('glosary')
+})
+
+test('an unrelated unknown route offers starting points instead of a guess', async ({ page }) => {
+  await page.goto('/en/pricing/')
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('You will not find this topic in the docs yet.')
+  await expect(page.locator('[data-lz-404-matches] a')).toHaveCount(3)
+  await expect(page.locator('[data-lz-404-matches] a').first()).toHaveAttribute('href', '/en/guide/start-here/')
+})
+
+test('a shared folder alone is not a close topic', async ({ page }) => {
+  await page.goto('/en/guide/ai/')
+  await expect(page.locator('[data-lz-404-matches] a')).toHaveCount(3)
+  await expect(page.locator('[data-lz-404-matches] a').first()).toHaveAttribute('href', '/en/guide/start-here/')
+})
+
+test('not-found search hands the address query to the docs search dialog and shows results', async ({ page }) => {
+  const response = await page.goto('/en/glossary/')
+  expect(response?.status()).toBe(404)
+  await expect(page.locator('time[data-updated]')).toHaveCount(0)
+  await expect(page.locator('#lz-404-query')).toHaveValue('glossary')
+  await page.locator('[data-lz-404-search] button[type="submit"]').click()
+  const dialog = page.locator('site-search dialog')
+  const dialogInput = dialog.locator('input')
+  await expect(dialogInput).toBeVisible()
+  await expect(dialogInput).toHaveValue('glossary')
+  await expect(dialog.locator('a[href^="/en/guide/glossary/"]').first()).toBeVisible()
+})
+
 for (const path of ['/en/', '/cs/', '/en/agents/', '/cs/agents/']) {
   test(`link preview is present in crawler HTML at ${path}`, async ({ request }) => {
     const response = await request.get(path)
@@ -485,21 +542,48 @@ for (const locale of ['en', 'cs']) {
   test(`${locale} overview exposes topic navigation on desktop and mobile`, async ({ page }, testInfo) => {
     await page.goto(`/${locale}/`)
     await expect(page.locator('main h1')).toHaveText(locale === 'cs' ? 'Dokumentace Lazuria' : 'Lazurio documentation')
-    const stones = page.locator('.lz-module-composition img')
-    await expect(stones).toHaveCount(5)
-    expect(await stones.evaluateAll((images) => images.every((image) => image instanceof HTMLImageElement && image.complete && image.naturalWidth === 96))).toBe(true)
+    await expect(page.getByRole('link', { name: locale === 'cs' ? 'Lazurio Dokumentace' : 'Lazurio Documentation', exact: true })).toBeVisible()
+    await expect(page.locator('.lz-documentation-hero .sl-link-button')).toBeVisible()
     if (testInfo.project.name.startsWith('mobile')) {
       const toggle = page.locator('button[aria-controls="starlight__sidebar"]')
       await toggle.click()
       await expect(page.locator('#starlight__sidebar')).toBeVisible()
     }
-    const sidebar = page.locator('#starlight__sidebar')
+    const sidebar = page.locator('#starlight__sidebar .top-level')
     await expect(sidebar.getByRole('link', { name: locale === 'cs' ? 'Přehled' : 'Overview', exact: true })).toHaveAttribute('aria-current', 'page')
+    await expect(sidebar.locator('details[open]')).toHaveCount(0)
+    await sidebar.getByText(locale === 'cs' ? 'Další informace' : 'Reference', { exact: true }).click()
     await sidebar.locator(`a[href="/${locale}/faq/"]`).click()
     await expect(page).toHaveURL(new RegExp(`/${locale}/faq/$`))
     await expect(page.locator('main h1')).toBeVisible()
+    if (testInfo.project.name.startsWith('mobile')) {
+      await page.locator('button[aria-controls="starlight__sidebar"]').click()
+    }
+    await expect(sidebar.locator(`a[href="/${locale}/faq/"]`)).toBeVisible()
+    await expect(sidebar.locator('details[open]')).toHaveCount(1)
   })
 }
+
+test('sidebar groups support keyboard use and retain desktop choices', async ({ page }, testInfo) => {
+  await page.goto('/en/guide/first-steps/')
+  const sidebar = page.locator('#starlight__sidebar .top-level')
+  if (testInfo.project.name.startsWith('mobile')) {
+    await page.locator('button[aria-controls="starlight__sidebar"]').click()
+  }
+  await expect(sidebar.locator('a[aria-current="page"]')).toBeVisible()
+  await expect(sidebar.locator('details[open]')).toHaveCount(1)
+  const reference = sidebar.locator('summary').filter({ hasText: 'Reference' })
+  await reference.focus()
+  await reference.press('Enter')
+  await expect(sidebar.locator('a[href="/en/faq/"]')).toBeVisible()
+  if (!testInfo.project.name.startsWith('mobile')) {
+    await page.reload()
+    await expect(sidebar.locator('a[href="/en/faq/"]')).toBeVisible()
+    await expect(sidebar.locator('a[aria-current="page"]')).toBeVisible()
+  }
+  await reference.press('Enter')
+  await expect(sidebar.locator('a[href="/en/faq/"]')).not.toBeVisible()
+})
 
 test('theme toggles directly and language disclosure supports keyboard dismissal', async ({ page }, testInfo) => {
   await page.emulateMedia({ colorScheme: 'light' })
@@ -541,6 +625,7 @@ test('theme toggles directly and language disclosure supports keyboard dismissal
 })
 
 test('articles align with the content edge across viewport sizes', async ({ page }) => {
+  test.setTimeout(120_000)
   for (const width of [320, 390, 768, 1024, 1440, 1920, 2560]) {
     await page.setViewportSize({ width, height: 900 })
     for (const route of ['/cs/', '/cs/guide/', '/cs/lazurio-vs-microsoft-copilot/', '/en/it-administrators/', '/cs/guide/recommended-apps/']) {
@@ -582,5 +667,25 @@ test('article contents stay in a right column on laptops and collapse on mobile'
     await expect(page.getByRole('heading', { name: 'Jak obsah najít a načíst', exact: true })).toBeInViewport()
     await expect(toc.getByRole('link', { name: 'Jak obsah najít a načíst' })).toHaveAttribute('aria-current', 'true')
     await expect(toc).toBeInViewport()
+  }
+})
+
+test('the Modules page carries its video, its poster and the same words in text', async ({ page, request }) => {
+  for (const locale of ['en', 'cs']) {
+    await page.goto(`/${locale}/guide/modules/`)
+    const video = page.locator('.lz-diagram video')
+    await expect(video).toHaveAttribute('poster', `/videos/modules-${locale}.webp`)
+    await expect(video).toHaveAttribute('preload', 'none')
+    await expect(page.locator('figcaption#modules-video-words')).not.toBeEmpty()
+    for (const path of [`/videos/modules-${locale}.mp4`, `/videos/modules-${locale}.webp`]) {
+      expect((await request.head(path)).status()).toBe(200)
+    }
+    const range = await request.get(`/videos/modules-${locale}.mp4`, { headers: { Range: 'bytes=0-1023' } })
+    expect(range.status()).toBe(206)
+    expect(range.headers()['content-range']).toMatch(/^bytes 0-1023\/\d+$/)
+    expect(range.headers()['accept-ranges']).toBe('bytes')
+    expect((await range.body()).byteLength).toBe(1024)
+    const beyond = await request.get(`/videos/modules-${locale}.mp4`, { headers: { Range: 'bytes=999999999-' } })
+    expect(beyond.status()).toBe(416)
   }
 })

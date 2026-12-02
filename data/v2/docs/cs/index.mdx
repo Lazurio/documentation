@@ -1,17 +1,19 @@
 ---
-title: Co kdyby šla firma řídit přes GitHub?
-description: "Seznamte se s Lazuriem: soukromými procesy na GitHubu pro firemní práci, kterou lidé vedou a agenti koordinují."
+title: "Dokumentace Lazuria"
+description: "První kroky, návody a podklady pro nasazení Lazuria."
 template: doc
 tableOfContents: false
 stableId: lazurio-doc-overview
 locale: cs
-summary: Začněte u modelu práce, v němž lidé určují směr, a pak pokračujte k podkladům, bezpečnosti a otázkám před nasazením.
-updatedAt: "2026-09-15"
+summary: "První kroky, návody a podklady pro nasazení Lazuria."
+updatedAt: "2026-11-17"
 reviewedAt: "2026-09-15"
 reviewOwner: Matej Suchanek
 sourceRefs:
   - lazurio-readme
+  - lazurio-platform-readme-release
   - lazurio-license
+  - lazurio-platform-license
   - lazurio-architecture
   - lazurio-collaboration-model
 audience:
@@ -29,12 +31,11 @@ hero:
       variant: primary
 ---
 
-Lazurio je pracovní prostředí pro lidi a AI agenty. Pomáhá udržet firemní
-postupy, plány a aplikace na místech, kde je tým najde a může zkontrolovat
-jejich změny.
+V Lazuriu pracujete s AI agenty nad společnými podklady. Postupy, plány
+a aplikace má tým na určených místech, kde může zkontrolovat jejich změny.
 
 Základem je GitHub: kromě kódu v něm mohou být úkoly, dokumentace a rozhodnutí.
-Historie ukáže, kdo co změnil. Oprávnění určují, kdo smí podklady číst,
+Historie ukáže, kdo co změnil; oprávnění určují, kdo smí podklady číst,
 upravovat a schvalovat. Účetnictví, e-mail nebo další zavedené služby kvůli
 tomu nemusíte přesouvat.
 
@@ -44,10 +45,11 @@ zveřejnění nebo nasazení schvaluje oprávněná osoba.
 
 ## Co je Lazurio dnes
 
-Verze Lazuria popsaná v odkazovaných zdrojích se spouští pomocí Gitu a Bunu. Obsahuje
-Launchpad, diagnostiku, experimentální CLI v0 a provozní pravidla pro
-připojené Organizace a moduly. Jednoduchá balíčkovaná instalace je cíl do
-budoucna, nikoli hotová distribuce.
+Lazurio Platform v0.1.21 je instalovatelné vydání z 13. listopadu 2026.
+Obsahuje nástroj příkazové řádky a Aplikace v jednom instalovaném programu.
+Připravuje také instrukce, které agenti čtou ve vašem Lazurio Folderu. Pro
+každodenní práci nepotřebujete kopii zdrojového kódu Lazurio Platform.
+Podrobnosti najdete v [nasazení a provozu](/cs/deployment-operations/).
 
 AI model i nástroj pro práci s ním si vybíráte samostatně. Lazurio samo
 neposkytuje spravovanou SaaS službu ani bezpečnostní sandbox pro všechny
@@ -63,35 +65,35 @@ přístupy a provoz najdete v navazujících částech.
 <nav className="lz-directory" aria-label="Části dokumentace">
   <a href="/cs/guide/">
     <strong>Guide</strong>
-    <span>Najděte praktické odpovědi, srozumitelný slovníček a doporučené aplikace.</span>
+    <span>Začněte prvním úkolem nebo si vyberte konkrétní návod.</span>
   </a>
   <a href="/cs/how-lazurio-works/">
     <strong>Jak Lazurio funguje</strong>
-    <span>Udělejte si jasno v lidech, agentech, Organizacích, návrzích a zveřejnění.</span>
+    <span>Od zadání úkolu přes návrh až po schválení výsledku.</span>
   </a>
   <a href="/cs/use-cases/">
     <strong>Kdy dává Lazurio smysl</strong>
-    <span>Podívejte se, jaké druhy firemní práce těží ze soukromého a kontrolovatelného procesu na GitHubu.</span>
+    <span>Příklady vhodných úkolů a situace, kdy zvolit jiné řešení.</span>
   </a>
   <a href="/cs/it-administrators/">
     <strong>Přehled pro správce IT</strong>
-    <span>Prověřte podobu produktu, provozní hranice a minimum podkladů pro schválení.</span>
+    <span>Co ověřit před pilotem a nasazením.</span>
   </a>
   <a href="/cs/data-access-security/">
-    <strong>Přístup k datům a zabezpečení</strong>
-    <span>Zjistěte, kam se lze dostat, která identita jedná a kde jsou skutečné kontroly.</span>
+    <strong>Přístup k datům a bezpečnost</strong>
+    <span>Která data agent vidí a co přístup skutečně omezuje.</span>
   </a>
   <a href="/cs/deployment-operations/">
     <strong>Nasazení a provoz</strong>
     <span>Naplánujte omezený pilot, běžný provoz, obnovu i návrat k předchozí verzi.</span>
   </a>
   <a href="/cs/environment-app-connections/">
-    <strong>Napojení Environmentu na aplikace</strong>
-    <span>Rozhodněte, kam agenti dosáhnou, jak funguje přihlášení přes Composio a jaké kompromisy přijímáte.</span>
+    <strong>Napojení Prostředí na aplikace</strong>
+    <span>Výběr propojení, přihlášení a odebrání přístupu.</span>
   </a>
   <a href="/cs/lazurio-vs-microsoft-copilot/">
     <strong>Lazurio a Microsoft Copilot</strong>
-    <span>Porovnejte dva přístupy k AI ve firmě, které se mohou překrývat, ale mají jiné těžiště.</span>
+    <span>Rozdíly v účelu, přístupech a správě.</span>
   </a>
   <a href="/cs/agents/">
     <strong>Pro AI agenty</strong>
@@ -99,19 +101,20 @@ přístupy a provoz najdete v navazujících částech.
   </a>
   <a href="/cs/faq/">
     <strong>Časté otázky</strong>
-    <span>Otevřete si přímé odpovědi na otázky, které se opakují nejčastěji.</span>
+    <span>Odpovědi k produktu, datům a schvalování.</span>
   </a>
   <a href="/cs/public-evidence/">
     <strong>Bezpečnost a podklady k ověření</strong>
-    <span>Dohledejte důležitá tvrzení k přesnému veřejnému zdroji a přečtěte si jejich limity.</span>
+    <span>Zdroje k tvrzením o produktu a jejich omezení.</span>
   </a>
   <a href="/cs/reference/">
     <strong>Použité zdroje</strong>
-    <span>Projděte kanonické veřejné podklady k produktu a jeho provoznímu modelu.</span>
+    <span>Dokumentace Lazuria a Microsoftu použitá na tomto webu.</span>
   </a>
 </nav>
 
-Lazurio je dnes dostupné pod licencí
-[FSL-1.1-Apache-2.0](https://github.com/HumanAndMachines/Lazurio/blob/3c5bda5d54c5556a0e54f3c339d988aa911fda60/LICENSE.md).
+Vydaná Lazurio Platform je dostupná pod licencí
+[Elastic License 2.0](https://github.com/Lazurio/LazurioPlatform/blob/fe72f68721e3f9968e8e52cee390af106f4e319c/LICENSE) (`Elastic-2.0`); starší repozitář Lazurio
+rootu zůstává pod [FSL-1.1-Apache-2.0](https://github.com/HumanAndMachines/Lazurio/blob/3c5bda5d54c5556a0e54f3c339d988aa911fda60/LICENSE.md).
 Podrobnosti o licenci, zralosti produktu a mezích těchto podkladů najdete v
 části [Bezpečnost a podklady k ověření](/cs/public-evidence/#podoba-produktu-a-jeho-zralost).
