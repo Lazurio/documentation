@@ -26,11 +26,16 @@ change before everyone else gets it.
 
 ## Three versions of one app
 
-| Version | Where you open it | How you recognise it |
-| --- | --- | --- |
-| **PROD** | Your Organization's Application at its own address. It belongs to the Organization, not to any Environment. People the Organization Admin gave access open it with their Lazurio account, without an Environment. | No frame. |
-| **STAGING** | In your Environment, from the module's tile in Apps. It is the module's latest approved state. It belongs to the Environment it runs in. | A solid blue frame labelled **STAGING**. |
-| **DEV** | One agent's change in progress, not approved yet. It opens only in the Environment browser, which you watch through the view your agent sends you. | A dashed blue frame labelled **DEV**. |
+- **PROD – your Organization's Application, no frame.** It runs at its own
+  address and belongs to the Organization, not to any Environment. People the
+  Organization Admin gave access open it with their Lazurio account, without
+  an Environment.
+- **STAGING – a solid blue frame.** It runs in your Environment and you open
+  it from the module's tile in Apps. It is the module's latest approved state
+  and belongs to the Environment it runs in.
+- **DEV – a dashed blue frame.** One agent's change in progress, not approved
+  yet. It opens only in the Environment browser, which you watch through the
+  view your agent sends you.
 
 The question mark in the label opens this page.
 
