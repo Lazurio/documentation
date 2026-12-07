@@ -29,12 +29,15 @@ dostanou ostatní.
 - **PROD – Aplikace vaší Organizace, bez rámečku.** Běží na její vlastní
   adrese a patří Organizaci, ne žádnému Prostředí. Otevírají ji lidé, kterým
   Admin Organizace dal přístup, svým účtem Lazurio a bez Prostředí.
-- **STAGING – plný modrý rámeček.** Běží ve vašem Prostředí a otevřete ji
-  z dlaždice modulu v Aplikacích. Je to poslední schválená podoba modulu
-  a patří tomu Prostředí, ve kterém běží.
+- **STAGING – plný modrý rámeček.** Běží ve vašem Prostředí. Je to poslední
+  schválená podoba modulu a patří tomu Prostředí, ve kterém běží. Otevře ji
+  dlaždice modulu v Aplikacích. Když už modul má Aplikaci, do které máte
+  přístup, dlaždice otevře Aplikaci a STAGING najdete v nabídce dlaždice jako
+  „Verze z tohoto Pracovního Prostředí“.
 - **DEV – čárkovaný modrý rámeček.** Rozpracovaná změna jednoho agenta, která
-  ještě není schválená. Otevře se jen v prohlížeči Prostředí, do kterého se
-  díváte přes pohled, který vám pošle agent.
+  ještě není schválená. V Prostředí na serveru se otevře jen v prohlížeči
+  Prostředí, do kterého se díváte přes pohled, který vám pošle agent. Když
+  Lazurio běží na vašem počítači, otevře se v jeho prohlížeči.
 
 Otazník ve štítku otevře krátké vysvětlení přímo v Lazuriu a z jeho
 posledního kroku pokračujete sem.
