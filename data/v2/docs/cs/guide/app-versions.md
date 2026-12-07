@@ -36,7 +36,8 @@ dostanou ostatní.
   ještě není schválená. Otevře se jen v prohlížeči Prostředí, do kterého se
   díváte přes pohled, který vám pošle agent.
 
-Otazník ve štítku otevře tuto stránku.
+Otazník ve štítku otevře krátké vysvětlení přímo v Lazuriu a z jeho
+posledního kroku pokračujete sem.
 
 ## S jakými daty která verze pracuje
 

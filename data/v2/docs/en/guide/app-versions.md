@@ -37,7 +37,8 @@ change before everyone else gets it.
   yet. It opens only in the Environment browser, which you watch through the
   view your agent sends you.
 
-The question mark in the label opens this page.
+The question mark in the label opens a short explanation right in Lazurio,
+and its last step leads here.
 
 ## Which data each version works with
 
