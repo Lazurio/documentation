@@ -26,11 +26,15 @@ dostanou ostatní.
 
 ## Tři verze jedné aplikace
 
-| Verze | Kde ji otevřete | Jak ji poznáte |
-| --- | --- | --- |
-| **PROD** | Aplikace vaší Organizace na její vlastní adrese. Patří Organizaci, ne žádnému Prostředí. Otevírají ji lidé, kterým Admin Organizace dal přístup, svým účtem Lazurio a bez Prostředí. | Bez rámečku. |
-| **STAGING** | Ve vašem Prostředí, z dlaždice modulu v Aplikacích. Je to poslední schválená podoba modulu. Patří tomu Prostředí, ve kterém běží. | Plný modrý rámeček se štítkem **STAGING**. |
-| **DEV** | Rozpracovaná změna jednoho agenta, která ještě není schválená. Otevře se jen v prohlížeči Prostředí, do kterého se díváte přes pohled, který vám pošle agent. | Čárkovaný modrý rámeček se štítkem **DEV**. |
+- **PROD – Aplikace vaší Organizace, bez rámečku.** Běží na její vlastní
+  adrese a patří Organizaci, ne žádnému Prostředí. Otevírají ji lidé, kterým
+  Admin Organizace dal přístup, svým účtem Lazurio a bez Prostředí.
+- **STAGING – plný modrý rámeček.** Běží ve vašem Prostředí a otevřete ji
+  z dlaždice modulu v Aplikacích. Je to poslední schválená podoba modulu
+  a patří tomu Prostředí, ve kterém běží.
+- **DEV – čárkovaný modrý rámeček.** Rozpracovaná změna jednoho agenta, která
+  ještě není schválená. Otevře se jen v prohlížeči Prostředí, do kterého se
+  díváte přes pohled, který vám pošle agent.
 
 Otazník ve štítku otevře tuto stránku.
 
