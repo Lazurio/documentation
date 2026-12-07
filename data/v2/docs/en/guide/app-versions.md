@@ -30,12 +30,15 @@ change before everyone else gets it.
   address and belongs to the Organization, not to any Environment. People the
   Organization Admin gave access open it with their Lazurio account, without
   an Environment.
-- **STAGING – a solid blue frame.** It runs in your Environment and you open
-  it from the module's tile in Apps. It is the module's latest approved state
-  and belongs to the Environment it runs in.
+- **STAGING – a solid blue frame.** It runs in your Environment. It is the
+  module's latest approved state and belongs to the Environment it runs in.
+  The module's tile in Apps opens it. Once the module has an Application you
+  can use, the tile opens the Application and you find STAGING in the tile's
+  menu as “The version from this Work Environment”.
 - **DEV – a dashed blue frame.** One agent's change in progress, not approved
-  yet. It opens only in the Environment browser, which you watch through the
-  view your agent sends you.
+  yet. In a Remote Environment it opens only in the Environment browser, which
+  you watch through the view your agent sends you. When Lazurio runs on your
+  own computer, it opens in that computer's browser.
 
 The question mark in the label opens a short explanation right in Lazurio,
 and its last step leads here.
