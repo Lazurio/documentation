@@ -4,7 +4,7 @@ description: "Co je modul, kde ho najdete, jak vzniká, kdo ho dostane a kde le�
 stableId: lazurio-doc-guide-modules
 locale: cs
 summary: "Co je modul, kde ho najdete, jak vzniká, kdo ho dostane a kde leží jeho data."
-updatedAt: "2026-11-17"
+updatedAt: "2026-12-07"
 reviewedAt: "2026-11-05"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
@@ -76,6 +76,10 @@ pracují.
 Otevřete **Aplikace**. V části **Workspace** vidíte každý modul své Organizace, ke
 kterému se vaše Prostředí dostane, a to každý jednou. Dlaždice otevře aplikaci
 modulu v prohlížeči; samotná aplikace běží ve vašem Prostředí.
+
+Barevný rámeček se štítkem STAGING nebo DEV kolem aplikace znamená, že máte
+otevřenou verzi z Prostředí, ne Aplikaci Organizace. Vysvětluje to stránka
+[Verze aplikace: DEV, STAGING a PROD](/cs/guide/app-versions/).
 
 Když Kolega zmíní modul, který nevidíte, možná k němu nemáte přístup. Zeptejte
 se Admina Organizace.
