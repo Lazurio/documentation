@@ -1901,6 +1901,36 @@
       "reviewOwner": "Anna Blazickova",
       "reviewedAt": "2026-12-02",
       "reviewDueAt": "2027-01-23"
+    },
+    {
+      "id": "lazurio-decision-0249-app-versions",
+      "title": "Decision 0249 in the register (main of 2026-12-07): Module and Application; the addendum of 2026-11-22 names DEV, STAGING and PROD, the Environment's own data branch and the marking of DEV and STAGING; status decided, not yet deployed",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/503c3cc1099330f5964b836212e061d77810742b/docs/decision-register.md#0249--module-and-application-two-terms-for-people-every-module-with-an-app-becomes-an-application-and-its-development-version-stays-in-the-environment",
+      "reviewOwner": "Matej Suchanek",
+      "reviewedAt": "2026-12-07",
+      "reviewDueAt": "2027-01-07"
+    },
+    {
+      "id": "lazurio-decision-0248-frame",
+      "title": "Decision 0248 in the register (main of 2026-12-07): a frame shows whose Environment it is, red for another person's and blue for a shared one, none on the person's own; the version's frame",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/503c3cc1099330f5964b836212e061d77810742b/docs/decision-register.md#0248--lazurio-app-in-two-generations-gen4-shows-the-web-lazurio-in-a-native-app-with-the-built-in-tailnet-and-the-devices-capabilities-gen5-is-the-native-app-on-t3-code",
+      "reviewOwner": "Matej Suchanek",
+      "reviewedAt": "2026-12-07",
+      "reviewDueAt": "2027-01-07"
+    },
+    {
+      "id": "lazurio-platform-version-frame",
+      "title": "Lazurio Platform at release v0.1.38: the version frame of a Module's app (solid STAGING, dashed DEV, none in PROD) and the frame of another person's or a shared Environment, as the shell draws them",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/503c3cc1099330f5964b836212e061d77810742b/src/shell/env-frame.ts",
+      "reviewOwner": "Matej Suchanek",
+      "reviewedAt": "2026-12-07",
+      "reviewDueAt": "2027-01-07"
     }
   ]
 }
