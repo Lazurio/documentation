@@ -1,5 +1,6 @@
 ---
 import { getCollection } from 'astro:content'
+import { announcement } from '../announcement'
 
 interface Props {
   locale: 'cs' | 'en'
@@ -55,6 +56,8 @@ const copy = locale === 'cs'
     data-locale={locale}
     data-analytics-paths={JSON.stringify(analyticsPaths)}
     data-allow-test-host={allowTestHost ? 'true' : 'false'}
+    data-announcement-campaign={announcement.enabled ? announcement.campaign : undefined}
+    data-announcement-placement={announcement.enabled ? announcement.placement : undefined}
     hidden
   >
     <div class="lz-analytics-consent__backdrop" aria-hidden="true"></div>
@@ -288,6 +291,17 @@ const copy = locale === 'cs'
 
       document.addEventListener('click', (event) => {
         if (readChoice() !== 'granted' || !analyticsLoaded || !(event.target instanceof Element)) return
+        const announcementLink = event.target.closest('a[data-analytics-event="Announcement Click"]')
+        if (announcementLink instanceof HTMLAnchorElement) {
+          // Only the campaign and placement built into this page are sent, never link text or URL.
+          const campaign = consent.dataset.announcementCampaign
+          const placement = consent.dataset.announcementPlacement
+          if (!campaign || !placement
+            || announcementLink.dataset.analyticsCampaign !== campaign
+            || announcementLink.dataset.analyticsPlacement !== placement) return
+          window.gtag('event', 'announcement_click', { ...pageFields, placement, campaign, locale, send_to: measurementId })
+          return
+        }
         const link = event.target.closest('a[data-analytics-event="Guide App Click"]')
         if (!(link instanceof HTMLAnchorElement)) return
         const app = link.dataset.analyticsApp

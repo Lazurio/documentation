@@ -167,7 +167,8 @@ test('consented Guide app clicks include Swatchfin and Amphetamine but not Brows
   await page.goto('/en/guide/work-tips/?__analytics_test=1')
   await expect(page.getByText('Browser Use', { exact: true })).toBeVisible()
   await expect(page.locator('a[href*="browser-use.com"]')).toHaveCount(0)
-  await expect(page.locator('main a[data-analytics-event]')).toHaveCount(0)
+  // The site-wide announcement bar is measured separately and is not part of the tip.
+  await expect(page.locator('main a[data-analytics-event]:not([data-analytics-event="Announcement Click"])')).toHaveCount(0)
 })
 
 test('the IT decision path is readable and navigable', async ({ page }, testInfo) => {
