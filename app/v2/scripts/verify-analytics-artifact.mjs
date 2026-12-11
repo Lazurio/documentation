@@ -30,6 +30,11 @@ for (const path of htmlFiles) {
 
   if (hasPlausible) throw new Error(`Plausible must not be present in ${path}.`)
   if (staticallyLoadsGoogle) throw new Error(`Google Analytics must not load before consent in ${path}.`)
+  // The announcement bar's own script only remembers closing; measurement lives in the consent bootstrap.
+  const announcementScript = html.match(/<script[^>]*data-lz-announcement-bootstrap[^>]*>([\s\S]*?)<\/script>/u)?.[1] ?? ''
+  if (/gtag|dataLayer|googletagmanager/u.test(announcementScript)) {
+    throw new Error(`The announcement bar must not send analytics outside the consent bootstrap in ${path}.`)
+  }
 
   if (configuredMeasurementId) {
     if (!hasGaBootstrap || !hasMeasurementId) {
@@ -37,6 +42,9 @@ for (const path of htmlFiles) {
     }
     if (!html.includes("window.location.pathname") || !html.includes("'launchpad'")) {
       throw new Error(`Privacy-safe page attribution is missing from ${path}.`)
+    }
+    if (html.includes('data-lz-announcement=') && !html.includes("'announcement_click'")) {
+      throw new Error(`Announcement bar is present without its consent-gated click event in ${path}.`)
     }
   } else if (hasGaBootstrap || html.includes('googletagmanager.com/gtag/js')) {
     throw new Error(`GA4 must not be present in a build without PUBLIC_GOOGLE_ANALYTICS_ID: ${path}.`)

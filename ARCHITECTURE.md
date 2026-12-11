@@ -132,8 +132,11 @@ canonical documentation hostname and affirmative visitor consent before it
 loads GA4. A build-time allowlist comes from the published documentation
 collection. One fail-closed normalizer returns a matching canonical path or
 `/404`; arbitrary path segments, query and hash never enter page payloads.
-Config, page-view and app-click payloads share these normalized page fields
-and explicitly clear `page_referrer`. A fixed Launchpad UTM triplet becomes bounded entry attribution; arbitrary URL,
+Config, page-view, app-click and announcement-click payloads share these
+normalized page fields and explicitly clear `page_referrer`. The announcement
+bar (`app/v2/src/announcement.ts`) adds only its build-time campaign, placement
+and page locale; it never sends link text, its target URL or anything before
+consent. A fixed Launchpad UTM triplet becomes bounded entry attribution; arbitrary URL,
 search, Organization and user data remain outside the analytics contract.
 The property owner must separately confirm that Enhanced Measurement page
 changes based on browser history events are disabled; source tests cannot

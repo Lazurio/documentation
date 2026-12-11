@@ -98,6 +98,7 @@ export default defineConfig({
         SiteTitle: './src/components/SiteTitle.astro',
         Head: './src/components/Head.astro',
         Footer: './src/components/Footer.astro',
+        Banner: './src/components/Banner.astro',
         Hero: './src/components/DocumentationHero.astro',
         LanguageSelect: './src/components/IconLanguageSelect.astro',
         ThemeSelect: './src/components/IconThemeSelect.astro',
