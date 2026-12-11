@@ -7,7 +7,7 @@ export const announcement = {
   placement: 'announcement-bar',
   locales: {
     en: {
-      text: 'App templates in Lazurio are now free.',
+      text: 'App templates in Lazurio are free.',
       linkText: 'Read more',
       href: 'https://lazurio.ai/blog/free-app-templates/?utm_source=documentation&utm_medium=announcement-bar&utm_campaign=marketplace-templates-2026-12',
       regionLabel: 'Announcement',
