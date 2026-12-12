@@ -4,7 +4,7 @@ description: "The Organization's AI pool or your own ChatGPT account: where you 
 stableId: lazurio-doc-guide-ai-source
 locale: en
 summary: "The Organization's AI pool or your own ChatGPT account: where you see which one your Environment uses, who switches it and what a switch interrupts."
-updatedAt: "2026-11-25"
+updatedAt: "2026-12-12"
 reviewedAt: "2026-11-05"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
@@ -76,7 +76,7 @@ Once the change is done:
 ## What is still coming
 
 Decision 0229 is decided but not yet deployed. When it is, the Organization Admin will set
-the source per Environment in the Organization's Dashboard. You will ask for
+the source per Environment in the Organization overview. You will ask for
 the other source right in Getting started, and you will see there when a
 change is under way. Until then the Organization Admin makes the change by a reviewed
 change to the Organization's server configuration.

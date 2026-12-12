@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Re-verify the expired source `lazurio-decision-0236-mission-control-readers` against LazurioPlatform main at 1afa56c (2026-12-12): decision 0236 is unchanged in content and still not deployed, so the Glossary, Lesson 4 and GitHub baseline (cs and en) stay as written; the source is re-pinned and renewed until 2027-01-12 ([record](docs/source-review-2026-12-12.md)).
+- Name places in texts for people the way decision 0170 does: Apps, Settings and the Organization overview instead of the internal names Launchpad and Dashboard, in Connecting an Environment to apps (cs and en) and in the English Tailscale, Device approval, AI source and Ask the Organization Admin guides; the Czech versions already used the target names. The Tailscale guide (cs and en) no longer announces what a future Lazurio App will do and says only what readers use today, the Tailscale app. Editorial change only: no fact review date moves and no source changes.
 - Add the dates now that the public decision register records them: both of its exceptions for entry without a tailnet have ended, so public entry as part of Lazurio has ended and the standard way into an Environment is only through the tailnet. Lazurio's reference Organization has been back in its tailnet since 2026-11-14 and the public entry of Personal Environments was removed on 2026-11-12. Architecture and the Tailscale guide (cs and en) say so, and the source `lazurio-decision-register-entry-without-tailnet` is re-pinned to LazurioPlatform main at 4c253f9 (reviewed 2026-11-29). No decision changes.
 - State entry without a tailnet only as far as the public decision register
   supports it. Architecture and the Tailscale guide now say that decision 0243

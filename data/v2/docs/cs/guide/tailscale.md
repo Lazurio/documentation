@@ -4,7 +4,7 @@ description: "Zapněte Tailscale, vyberte správnou síť a ověřte, proč se a
 stableId: lazurio-doc-guide-tailscale
 locale: cs
 summary: "Zapněte Tailscale, vyberte správnou síť a ověřte, proč se adresa neotevírá."
-updatedAt: "2026-11-29"
+updatedAt: "2026-12-12"
 reviewedAt: "2026-11-06"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
@@ -57,8 +57,7 @@ vedl dvě výjimky a obě skončily: referenční Organizace Lazuria je od
 Osobních Prostředí byl odstraněn 12. listopadu 2026. Standardní cesta do
 Prostředí tak vede jen přes tailnet. Kdy zařízení v tailnetu mít nemusíte, popisuje
 [Schválení zařízení](/cs/guide/device-approval/#kdy-zařízení-v-tailnetu-nepotřebujete).
-Lazurio App bude mít tailnet vestavěný; do jejího vydání použijte aplikaci
-Tailscale.
+Do tailnetu se připojíte aplikací Tailscale.
 
 K Prostředí tak vaše zařízení potřebuje tři věci:
 
