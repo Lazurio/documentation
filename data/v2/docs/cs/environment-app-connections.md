@@ -4,7 +4,7 @@ description: "Jak vybrat propojení, schválit oprávnění a později přístup
 stableId: lazurio-doc-environment-app-connections
 locale: cs
 summary: "Jak vybrat propojení, schválit oprávnění a později přístup odvolat."
-updatedAt: "2026-11-17"
+updatedAt: "2026-12-12"
 reviewedAt: "2026-11-06"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
@@ -132,16 +132,16 @@ Katalog uvádí nástroje, které lze agentům určit k používání. Každý m
 
 | Nástroj | Příkaz | Úroveň | Způsob nastavení |
 | --- | --- | --- | --- |
-| GitHub CLI | `gh` | Povinný: vždy zapnutý, nejde vypnout | Launchpad |
+| GitHub CLI | `gh` | Povinný: vždy zapnutý, nejde vypnout | Nastavení |
 | Executor | `executor` | Povinný; nabízí se v Prostředí na serveru s Linuxem | Vlastní nastavení Lazuria |
-| Composio | `composio` | Doporučený | Launchpad |
+| Composio | `composio` | Doporučený | Nastavení |
 | Bitwarden CLI | `bw` | Doporučený; nabízí se v Prostředí na serveru s Linuxem | Vlastní postup |
-| wacli | `wacli` | Volitelný | Launchpad |
+| wacli | `wacli` | Volitelný | Nastavení |
 | gogcli | `gog` | Volitelný; nabízí se na počítači a v Osobním Prostředí na serveru, ne v Pracovním | Agent |
 | Neon CLI | `neon` | Volitelný | Agent |
 
-- **Nastavení v Launchpadu** má připravenou instalaci a přihlášení, v Launchpadu
-  i na příkazové řádce. Viz [Připojení nástroje](#připojení-nástroje).
+- **Nastavení v Lazuriu** má připravenou instalaci a přihlášení, v Nastavení →
+  Nástroje i na příkazové řádce. Viz [Připojení nástroje](#připojení-nástroje).
 - **Nastavení agentem** vám dá připravený prompt. Zkopírujete ho do nového chatu
   s agentem; ten nástroj nainstaluje a provede vás přihlášením.
 
@@ -156,7 +156,7 @@ přepínač zamčený a nenabídne přidání ani přihlášení.
 
 ## Připojení nástroje
 
-V Launchpadu otevřete **Nastavení → Nástroje**. Každý nástroj má řádek se svým
+V Lazuriu otevřete **Nastavení → Nástroje**. Každý nástroj má řádek se svým
 skutečným názvem, jednou větou o tom, k čemu slouží, a stavem: **Připojeno jako**
 účet, nebo **Nepřipojeno**. Řádek nabízí jednu akci:
 
@@ -200,7 +200,7 @@ se nabídne připravený prompt pro agenta.
 
 ## Co dělá přepínač „Používají agenti“
 
-Každý řádek má přepínač **Používají agenti**. Nástroj, který v Launchpadu
+Každý řádek má přepínač **Používají agenti**. Nástroj, který v Nastavení
 připojíte, ho zapne sám, aby ho agenti mohli rovnou použít; vypnout ho můžete
 kdykoli. Pro IT a agenty: na příkazové řádce ho ovládají `lazurio tools enable`
 a `lazurio tools disable`.
@@ -274,7 +274,7 @@ patří celému Prostředí. Může je používat každý člen Teamu i každý 
   osobním účtem člověka.
 - **Ostatní aplikace.** Přihlašujte jen týmové účty, třeba sdílenou schránku nebo
   kalendář, které smí používat celý Team. Osobní účty připojujte ve svém
-  Prostředí. Launchpad na to před přihlášením upozorní a agent se před připojením
+  Prostředí. Lazurio na to před přihlášením upozorní a agent se před připojením
   aplikace zeptá, který týmový účet připojit.
 
 ## Doporučení pro Adminy Organizace

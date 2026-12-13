@@ -1734,13 +1734,13 @@
     },
     {
       "id": "lazurio-decision-0236-mission-control-readers",
-      "title": "Decision 0236 in the register on 2026-11-11: every Organization Member is at least a Module Reader of the Organization's Mission Control and proposes through issues (decided, not yet deployed)",
+      "title": "Decision 0236 in the register on LazurioPlatform main at 1afa56c (2026-12-12), content unchanged since 2026-11-11: every Organization Member is at least a Module Reader of the Organization's Mission Control and proposes through issues (decided, not yet deployed)",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/cfbd1b3cf2887f4f254f2fa63a20f5f90e8ef26f/docs/decision-register.md#0236--mission-control-is-every-members-each-organization-member-reads-it-and-proposes-through-issues",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/1afa56c01ab9df65ce01af5739b73a0d374cb0c0/docs/decision-register.md#0236--mission-control-is-every-members-each-organization-member-reads-it-and-proposes-through-issues",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-11",
-      "reviewDueAt": "2026-12-11"
+      "reviewedAt": "2026-12-12",
+      "reviewDueAt": "2027-01-12"
     },
     {
       "id": "lazurio-documentation-readme",

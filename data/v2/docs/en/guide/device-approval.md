@@ -4,7 +4,7 @@ description: "Why a registered device may still not reach your Environments, who
 stableId: lazurio-doc-guide-device-approval
 locale: en
 summary: "Why a registered device may still not reach your Environments, who decides about access and what to do when you lose a device."
-updatedAt: "2026-11-26"
+updatedAt: "2026-12-12"
 reviewedAt: "2026-11-05"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
@@ -56,7 +56,7 @@ Admin does it.
 ## For the Organization Admin
 
 How to approve a device today, what to check first and the target in the
-Dashboard are in [For the Organization
+Organization overview are in [For the Organization
 Admin](/en/guide/tailscale-add-device/#what-happens-next).
 Approving a device for the Organization's Environments opens nothing in a
 person's Personal Environment.

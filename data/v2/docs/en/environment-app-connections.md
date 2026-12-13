@@ -4,7 +4,7 @@ description: "Choose a connection, approve its permissions and revoke access whe
 stableId: lazurio-doc-environment-app-connections
 locale: en
 summary: "Choose a connection, approve its permissions and revoke access when needed."
-updatedAt: "2026-11-17"
+updatedAt: "2026-12-12"
 reviewedAt: "2026-11-06"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
@@ -55,7 +55,7 @@ of Environment.
 
 ## The model in one paragraph
 
-The `lazurio` command and Apps (called Launchpad in the sources) use the same
+The `lazurio` command and Lazurio's Apps and Settings (called Launchpad in the sources) use the same
 core. They manage the Environment's tools and prepare agent instructions. Codex,
 Claude Code, `gh`, Composio and other tools are command-line programs installed
 and signed in on the Machine. If you work across several Organizations, the same
@@ -138,16 +138,16 @@ The catalog lists the tools that agents can be told to use. Each has a
 
 | Tool | Command | Tier | Setup mode |
 | --- | --- | --- | --- |
-| GitHub CLI | `gh` | Required: always on, cannot be turned off | Launchpad |
+| GitHub CLI | `gh` | Required: always on, cannot be turned off | Settings |
 | Executor | `executor` | Required; offered in a Remote Environment on Linux | Lazurio's own setup |
-| Composio | `composio` | Recommended | Launchpad |
+| Composio | `composio` | Recommended | Settings |
 | Bitwarden CLI | `bw` | Recommended; offered in a Remote Environment on Linux | Its own flow |
-| wacli | `wacli` | Optional | Launchpad |
+| wacli | `wacli` | Optional | Settings |
 | gogcli | `gog` | Optional; offered on a computer and in a personal Remote Environment, not in a work one | Agent |
 | Neon CLI | `neon` | Optional | Agent |
 
-- **Launchpad setup** has a curated installation and sign-in, both in the
-  Launchpad and on the command line. See
+- **Settings setup** has a curated installation and sign-in, both in
+  Settings → Tools and on the command line. See
   [connecting a tool](#connecting-a-tool).
 - **Agent setup** gives you a prepared prompt. You copy it into a new agent
   chat; the agent installs the tool and guides your sign-in.
@@ -164,7 +164,7 @@ signing in.
 
 ## Connecting a tool
 
-Open **Settings → Tools** in the Launchpad. Each tool has a row with its real
+Open **Settings → Tools** in Lazurio. Each tool has a row with its real
 name, one sentence on what it is for and its state: **Connected as** an
 account, or **Not connected**. The row offers one action:
 
@@ -208,7 +208,7 @@ prepared agent prompt is offered instead.
 
 ## What "Used by agents" does
 
-Each row has a switch, **Used by agents**. A tool you connect in the Launchpad
+Each row has a switch, **Used by agents**. A tool you connect in Settings
 turns it on, so agents can use the tool right away; you can turn it off again.
 For IT and agents, the switch on the command line is `lazurio tools enable` and
 `lazurio tools disable`.
@@ -281,7 +281,7 @@ agent there can use them.
   never with a person's own.
 - **Other apps.** Sign in only team accounts, such as a shared mailbox or
   calendar, that everyone in the Team may use. Connect personal accounts in your
-  own Environment. The Launchpad warns about this before a sign-in, and an agent
+  own Environment. Lazurio warns about this before a sign-in, and an agent
   asks which team account to connect before it connects an app.
 
 ## Guidance for Organization Admins

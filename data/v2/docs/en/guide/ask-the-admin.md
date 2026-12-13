@@ -4,7 +4,7 @@ description: "What only your Organization Admin does, how to ask them today and 
 stableId: lazurio-doc-guide-ask-the-admin
 locale: en
 summary: "What only your Organization Admin does, how to ask them today and what a request must and must never contain."
-updatedAt: "2026-11-26"
+updatedAt: "2026-12-12"
 reviewedAt: "2026-11-05"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
@@ -101,7 +101,7 @@ The role names follow
 
 Under decision 0230 you will ask the Organization Admin right in Lazurio. You
 will file the request where the matter shows, and it reaches every
-Organization Admin in the Organization's Dashboard. You will see its state and may withdraw it while it waits.
+Organization Admin in the Organization overview. You will see its state and may withdraw it while it waits.
 The first such request is the AI source in Getting started (decision 0229).
 Until Lazurio carries requests, the ways above apply.
 

@@ -4,7 +4,7 @@ description: "Turn on Tailscale, choose the right network and troubleshoot conne
 stableId: lazurio-doc-guide-tailscale
 locale: en
 summary: "Turn on Tailscale, choose the right network and troubleshoot connection problems."
-updatedAt: "2026-11-29"
+updatedAt: "2026-12-12"
 reviewedAt: "2026-11-06"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
@@ -41,7 +41,7 @@ still does not open, see [Still not working?](#still-not-working)
 
 A **tailnet** is a private network of devices connected with
 [Tailscale](https://tailscale.com/). The apps of a Remote Environment in a
-tailnet, such as its Launchpad, Chat or Automate, have addresses that work only
+tailnet, such as its Apps, Chat or Automate, have addresses that work only
 inside the tailnet that serves them. No public route leads to them: outside that tailnet
 your browser cannot open them, and usually cannot even find the address. It
 shows an error such as "This site can't be reached".
@@ -57,8 +57,7 @@ entry of Personal Environments was removed on 12 November 2026. The standard
 way into an Environment is therefore only through the tailnet. When a device does not
 need to be in the tailnet is described in
 [Device approval](/en/guide/device-approval/#when-you-need-no-device-in-the-tailnet).
-Lazurio App will have the tailnet built in; until it is released, use the
-Tailscale app.
+To join a tailnet, use the Tailscale app.
 
 To reach an Environment, your device needs three things:
 
@@ -150,7 +149,7 @@ causes in order:
 
 ## When Lazurio shows its own page
 
-Once you have opened the Launchpad, Chat or Automate of an Environment that
+Once you have opened the Apps, Chat or Automate of an Environment that
 runs Lazurio Platform v0.1.8-rc.41 or later, the browser keeps the Lazurio page
 **Turn on Tailscale** for that address. When
 the address cannot be reached later, the browser shows that page at the same
