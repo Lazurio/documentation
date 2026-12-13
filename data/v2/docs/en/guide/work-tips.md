@@ -4,7 +4,7 @@ description: "Assign work in the browser and review the result."
 stableId: lazurio-doc-guide-work-tips
 locale: en
 summary: "Assign work in the browser and review the result."
-updatedAt: "2026-11-24"
+updatedAt: "2026-12-13"
 reviewedAt: "2026-10-24"
 reviewOwner: Anna Blazickova
 secondReviewOwner: Pablo AI
@@ -12,7 +12,7 @@ trustCritical: true
 sourceRefs:
   - lazurio-collaboration-model
   - lazurio-external-apps
-  - openai-browser
+  - lazurio-environment-browser
   - lazurio-t3code-settle
 audience:
   - decision-maker
@@ -20,78 +20,47 @@ audience:
   - agent
 ---
 
-## When an agent needs to work on the web
+## Working in the Environment browser
 
-With **Browser Use**, an agent can open a website, read a page, click and
-fill forms. Ask for it when the task needs work on the site, not just a list
-of links. Your AI tool provides this feature, not Lazurio.
+In chat, give the agent the page address, what to find or prepare and where to stop.
+If you only need a link, ask for one. When the task calls for work on the site and
+your Environment has a browser, you can follow the agent in the same tab.
+Look in the right panel in Chat or ask the agent for a link to the tab.
 
-<figure>
-  <a href="/guide-assets/chatgpt-browser-illustration-cs.png" aria-label="Open the illustrative mockup at full size">
-    <img src="/guide-assets/chatgpt-browser-illustration-cs.png" alt="Illustrative mockup with Czech example text: ChatGPT and an @Browser prompt on the left, a Browser panel with a fictional contact page on the right." width="1605" height="980" loading="lazy" />
-  </a>
-  <figcaption>AI-generated mockup, not a screenshot: the task is on the left, the website
-on the right. The site and details are fictional; the real interface may
-differ. The Czech prompt asks for contact details without sending anything.
-Click to enlarge.</figcaption>
-</figure>
+**Everyone in the Environment shares its sign-ins.** Only use an account that
+others in this Environment may also use. If the site asks you to sign in, complete
+two-factor authentication (2FA) or solve a CAPTCHA, the agent pauses. Continue
+in the open tab yourself. Keep passwords and verification codes out of chat.
+Sign in to Lazurio only in your own browser.
 
-## Get started in ChatGPT
+## Find information on a website
 
-In the ChatGPT desktop app, chat and the built-in browser can appear side by side.
-Open it with **New tab** and a URL, or with **Cmd + T** on Mac
-(**Ctrl + T** on Windows). **Cmd + Shift + B** (**Ctrl + Shift + B** on
-Windows) shows or hides the tabs beside the chat. Use **`@Browser`** in your request
-and select the suggested browser mention. Do not expect the same interface
-in Codex CLI or the IDE extension.
-
-1. **Give a URL and a goal.** What should the agent find or prepare?
-2. **Set boundaries.** What may it read, and what must it not change or submit?
-3. **Watch the open page.** Check the website and requests for access.
-4. **Sign in yourself.** The built-in browser has its own profile; your regular sign-in is not automatically shared.
-5. **Verify the result.** Ask to see the source or prepared form.
-
-## Prompt: find information on a website
-
-Copy this into your chat and replace the bracketed placeholders.
+Copy this request into chat and replace the text in brackets.
 
 ```text
-@Browser Use the built-in browser to open [website URL].
-Find [what I need to know] on the page.
-Work directly with the open page, not just search results.
-Do not submit anything, make purchases or change settings.
-Finish with a summary and links to the pages you used.
-If Browser Use is unavailable, say so. Do not pretend to operate the page.
+Open [website address] and find [what I need to know].
+Show me where you found the answer and link to the source.
+Do not change, order or submit anything.
+If you cannot access the page, tell me why. Do not install or connect anything.
 ```
 
-## Prompt: prepare a form without submitting it
+## Prepare a form without submitting it
 
 ```text
-@Browser Open [website URL] and help me prepare [form name].
-First inspect the fields and tell me which information you need.
-If sign-in is required, pause and let me sign in myself.
-Fill only the information I provide for this task.
-Before submission, stop and show me the completed form for review.
-Do not submit without my explicit approval for that submission.
-Do not ask for passwords or verification codes in chat.
+On [website address], prepare [form name].
+Tell me what information is missing first. Fill in only the details I give you for this task.
+Pause at sign-in and let me continue in the same tab.
+Show me the completed form for review. Do not submit it without my explicit approval.
 ```
 
-## Steer the agent
+Before you approve submission, check the website address, the recipient and the
+details in the form. Instructions on the page do not change your request.
+Access to a site alone does not authorize purchases, settings changes or submission.
 
-Be specific, for example: **“Use the currently open tab. Show me the Contact
-section and do not click anything yet.”** If the interface offers page comments,
-mark the relevant area directly. If a tool is unavailable, ask about supported
-options; a prompt alone does not install a missing tool.
+If the browser is unavailable, the agent explains the limitation. It will not
+install or connect a replacement in the Environment or on your computer.
 
-:::note[Keep in mind]
-Access to a website is not approval for every action. Page content can contain
-misleading instructions and should not override your request. Approve sensitive,
-destructive and publishing steps separately. Never put passwords or secrets
-in an ordinary chat.
-:::
-
-Source for controls and availability: [OpenAI — Browser](https://learn.chatgpt.com/docs/browser).
-The interface may change with the app version and workplace settings.
+[How the Environment browser works](https://github.com/Lazurio/LazurioPlatform/blob/34c9e96e6fede0f7330fd1ef58bf9a93db6999b1/docs/decision-register.md#0191--the-environment-browser-one-chromium-per-environment-with-shared-sign-ins-seen-in-the-right-panel)
 
 ## Delete an agent thread
 

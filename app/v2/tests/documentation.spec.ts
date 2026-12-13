@@ -127,7 +127,15 @@ test('the Guide, work tips and real application visuals are available in both lo
     const tipsName = locale === 'cs' ? 'Tipy pro práci' : 'Tips for working'
     await page.getByRole('link', { name: new RegExp(`^${tipsName}`) }).first().click()
     await expect(page).toHaveURL(new RegExp(`/${locale}/guide/work-tips/$`))
-    await expect(page.getByText('Browser Use', { exact: true })).toBeVisible()
+    const main = page.locator('main')
+    await expect(main.getByRole('heading', { name: locale === 'cs' ? 'Práce v prohlížeči Prostředí' : 'Working in the Environment browser' })).toBeVisible()
+    await expect(main).toContainText('CAPTCHA')
+    await expect(main).toContainText(locale === 'cs' ? 'jen ve vlastním prohlížeči' : 'only in your own browser')
+    await expect(main.locator('pre').filter({ hasText: locale === 'cs' ? 'Nic neinstaluj' : 'Do not install' })).toBeVisible()
+    await expect(main.locator('pre').filter({ hasText: locale === 'cs' ? 'výslovného souhlasu' : 'explicit approval' })).toBeVisible()
+    await expect(main).not.toContainText(/browser[ _-]*use\b|@browser\b/i)
+    await expect(main.locator('a[href*="decision-register.md#0191"]')).toBeVisible()
+    await expect(main.locator('a[href*="browser-use.com"], a[href*="learn.chatgpt.com/docs/browser"], img[src*="chatgpt-browser"]')).toHaveCount(0)
 
     await page.goto(`/${locale}/guide/recommended-apps/`)
     for (const app of ['Wispr Flow', 'CodexBar', 'Amphetamine']) {
@@ -141,11 +149,11 @@ test('the Guide, work tips and real application visuals are available in both lo
     await expect(swatchfin.getByRole('heading', { name: 'Swatchfin', exact: true })).toBeVisible()
     await expect(swatchfin.locator('a[data-analytics-app="swatchfin"]')).toHaveAttribute('href', 'https://swatchfin.onrender.com/')
     await expect(swatchfin.getByRole('img')).toHaveCount(0)
-    await expect(page.getByRole('heading', { name: 'Browser Use' })).toHaveCount(0)
+    await expect(page.getByRole('heading', { name: /browser[ _-]*use\b/i })).toHaveCount(0)
   }
 })
 
-test('consented Guide app clicks include Swatchfin and Amphetamine but not Browser Use tips', async ({ page }) => {
+test('consented Guide app clicks include Swatchfin and Amphetamine but exclude work tips', async ({ page }) => {
   await page.route('https://www.googletagmanager.com/**', (route) => route.fulfill({ status: 204, body: '' }))
   await page.goto('/en/guide/recommended-apps/?__analytics_test=1')
   await page.getByRole('button', { name: 'Allow all' }).click()
@@ -162,12 +170,20 @@ test('consented Guide app clicks include Swatchfin and Amphetamine but not Brows
     expect(appEvent?.[2]).toMatchObject({ app, content_group: 'guide' })
   }
 
-  // Browser Use is a capability of the Colleague's own tool, not a product:
-  // the work tip must not link out to a third-party site or carry a click event.
-  await page.goto('/en/guide/work-tips/?__analytics_test=1')
-  await expect(page.getByText('Browser Use', { exact: true })).toBeVisible()
-  await expect(page.locator('a[href*="browser-use.com"]')).toHaveCount(0)
-  await expect(page.locator('main a[data-analytics-event]')).toHaveCount(0)
+  for (const locale of ['en', 'cs']) {
+    await page.goto(`/${locale}/guide/work-tips/?__analytics_test=1`)
+    const source = page.locator('main a[href*="decision-register.md#0191"]')
+    await expect(source).toBeVisible()
+    await expect(page.locator('main a[data-analytics-event], main a[data-analytics-app]')).toHaveCount(0)
+    const clicked = await source.evaluate((link) => {
+      if (!(link instanceof HTMLAnchorElement)) throw new Error('Missing source link')
+      link.addEventListener('click', (event) => event.preventDefault(), { once: true })
+      link.click()
+      return ((window as Window & { dataLayer?: unknown[][] }).dataLayer ?? [])
+        .some((entry) => entry[0] === 'event' && entry[1] === 'guide_app_click')
+    })
+    expect(clicked).toBe(false)
+  }
 })
 
 test('the IT decision path is readable and navigable', async ({ page }, testInfo) => {
