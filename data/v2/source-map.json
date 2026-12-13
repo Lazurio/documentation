@@ -63,14 +63,14 @@
       "reviewDueAt": "2027-01-12"
     },
     {
-      "id": "openai-browser",
-      "title": "ChatGPT Browser",
-      "publisher": "OpenAI",
+      "id": "lazurio-environment-browser",
+      "title": "Lazurio decision 0191 on the Environment browser, shared sign-ins and working in the same tab",
+      "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://learn.chatgpt.com/docs/browser",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/34c9e96e6fede0f7330fd1ef58bf9a93db6999b1/docs/decision-register.md#0191--the-environment-browser-one-chromium-per-environment-with-shared-sign-ins-seen-in-the-right-panel",
       "reviewOwner": "Anna Blazickova",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-13",
+      "reviewDueAt": "2027-01-12"
     },
     {
       "id": "composio-authentication",

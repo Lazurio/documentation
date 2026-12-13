@@ -4,7 +4,7 @@ description: "Jak zadat práci v prohlížeči a zkontrolovat výsledek."
 stableId: lazurio-doc-guide-work-tips
 locale: cs
 summary: "Jak zadat práci v prohlížeči a zkontrolovat výsledek."
-updatedAt: "2026-11-24"
+updatedAt: "2026-12-13"
 reviewedAt: "2026-10-24"
 reviewOwner: Anna Blazickova
 secondReviewOwner: Pablo AI
@@ -12,7 +12,7 @@ trustCritical: true
 sourceRefs:
   - lazurio-collaboration-model
   - lazurio-external-apps
-  - openai-browser
+  - lazurio-environment-browser
   - lazurio-t3code-settle
 audience:
   - decision-maker
@@ -20,76 +20,46 @@ audience:
   - agent
 ---
 
-## Když má agent pracovat na webu
+## Práce v prohlížeči Prostředí
 
-S funkcí **Browser Use** může agent otevřít web, přečíst stránku, klikat a
-vyplňovat formuláře. Zadávejte ji, když potřebujete práci přímo na webu,
-ne jen seznam odkazů. Funkci poskytuje váš AI nástroj, nikoli Lazurio.
+Do chatu napište adresu stránky, co má agent zjistit nebo připravit a kde má skončit.
+Když chcete jen odkaz, řekněte si o něj. Pokud má agent pracovat přímo na webu
+a vaše Prostředí má prohlížeč, můžete práci sledovat ve stejné kartě.
+V Chatu ji najdete v pravém panelu. Můžete také požádat o odkaz na kartu.
 
-<figure>
-  <a href="/guide-assets/chatgpt-browser-illustration-cs.png" aria-label="Otevřít ilustrační maketu v plné velikosti">
-    <img src="/guide-assets/chatgpt-browser-illustration-cs.png" alt="Ilustrační maketa: vlevo chat ChatGPT s promptem @Browser, vpravo panel Browser s fiktivní kontaktní stránkou." width="1605" height="980" loading="lazy" />
-  </a>
-  <figcaption>Ilustrační maketa vytvořená pomocí AI: zadání vlevo, web vpravo. Nejde
-o skutečný screenshot; web i údaje jsou smyšlené a rozhraní se může lišit.
-Kliknutím obrázek zvětšíte.</figcaption>
-</figure>
+**Přihlášení sdílí celé Prostředí.** Použijte jen účet, který smí v tomto Prostředí
+používat i ostatní. Pokud web žádá přihlášení, dvoufázové ověření (2FA) nebo
+CAPTCHA, agent se zastaví. Pokračujte sami v otevřené kartě. Hesla ani ověřovací
+kódy nepište do chatu. Do Lazuria se přihlašujte jen ve vlastním prohlížeči.
 
-## Jak začít v ChatGPT
+## Jak zjistit informace na webu
 
-V desktopové aplikaci ChatGPT můžete mít chat a vestavěný prohlížeč vedle sebe.
-Otevřete ho volbou **New tab** a zadáním adresy, nebo zkratkou **Cmd + T**
-na Macu (**Ctrl + T** ve Windows). Zkratkou **Cmd + Shift + B**
-(**Ctrl + Shift + B** ve Windows) zobrazíte nebo skryjete karty vedle chatu. V zadání použijte **`@Browser`**
-a vyberte nabízenou zmínku prohlížeče. Stejné rozhraní nečekejte v Codex CLI
-nebo IDE rozšíření.
-
-1. **Zadejte adresu a cíl.** Co má agent najít nebo připravit?
-2. **Určete hranice.** Co může číst a co nesmí měnit nebo odeslat?
-3. **Sledujte otevřenou stránku.** Zkontrolujte web a případné žádosti o přístup.
-4. **Přihlaste se osobně.** Vestavěný prohlížeč má vlastní profil; vaše běžné přihlášení se automaticky nepřenáší.
-5. **Ověřte výsledek.** Nechte si ukázat zdroj nebo připravený formulář.
-
-## Prompt: najdi informace na webu
-
-Zkopírujte text do svého chatu a nahraďte hranaté závorky konkrétními údaji.
+Zkopírujte zadání do chatu a nahraďte údaje v hranatých závorkách.
 
 ```text
-@Browser Použij vestavěný prohlížeč a otevři [adresa webu].
-Na stránce zjisti [co potřebuji vědět].
-Pracuj přímo s otevřenou stránkou, ne jen s výsledky vyhledávání.
-Nic neodesílej, nenakupuj a neměň nastavení.
-Na konci shrň zjištění a přidej odkazy na použité stránky.
-Pokud Browser Use nemáš, řekni to. Nepředstírej ovládání stránky.
+Otevři [adresa webu] a zjisti [co potřebuji vědět].
+Ukaž mi, kde jsi odpověď našel, a připoj odkaz na zdroj.
+Nic neměň, neobjednávej ani neodesílej.
+Pokud se na stránku nedostaneš, řekni mi proč. Nic neinstaluj ani nepřipojuj.
 ```
 
-## Prompt: připrav formulář, ale neodesílej ho
+## Jak připravit formulář bez odeslání
 
 ```text
-@Browser Otevři [adresa webu] a pomoz mi připravit [název formuláře].
-Nejprve prohlédni pole a řekni mi, jaké údaje potřebuješ.
-Pokud je nutné přihlášení, zastav se a nech mě přihlásit osobně.
-Vyplň pouze údaje, které ti pro tento úkol poskytnu.
-Před odesláním zastav a ukaž mi vyplněný formulář ke kontrole.
-Neodesílej ho bez mého výslovného souhlasu s tímto odesláním.
-Hesla ani ověřovací kódy po mně v chatu nechtěj.
+Na stránce [adresa webu] připrav [název formuláře].
+Nejdřív mi řekni, jaké údaje chybí. Vyplň jen ty, které ti pro tento účel dám.
+Při přihlášení se zastav a nech mě pokračovat ve stejné kartě.
+Ukaž mi vyplněný formulář ke kontrole. Bez mého výslovného souhlasu ho neodesílej.
 ```
 
-## Jak agenta nasměrovat
+Před odesláním zkontrolujte adresu webu, příjemce a vyplněné údaje.
+Pokyny na stránce nemění vaše zadání. Přístup k webu sám o sobě nedává
+agentovi souhlas k nákupu, změně nastavení ani odeslání formuláře.
 
-Pište konkrétně, například: **„Pracuj v právě otevřené kartě. Ukaž mi sekci
-Kontakty a zatím na nic neklikej.“** Pokud rozhraní nabízí komentáře ke stránce,
-označte přímo problematické místo. Když nástroj není dostupný, požádejte
-o vysvětlení podporované varianty; prompt sám chybějící nástroj nenainstaluje.
+Když prohlížeč není dostupný, agent vysvětlí omezení. Kvůli práci na stránce
+nebude instalovat ani připojovat další nástroj do Prostředí ani k vašemu počítači.
 
-:::note[Mějte na paměti]
-Přístup na web není souhlas se všemi akcemi. Obsah stránky může obsahovat
-zavádějící pokyny a nemá přepsat vaše zadání. Citlivé, destruktivní a publikační
-kroky schvalujte zvlášť. Hesla a tajné údaje nezadávejte do běžného chatu.
-:::
-
-Podklad pro ovládání a dostupnost: [OpenAI — Browser](https://learn.chatgpt.com/docs/browser).
-Rozhraní se může měnit podle verze aplikace a nastavení pracovního prostředí.
+[Jak funguje prohlížeč Prostředí (anglicky)](https://github.com/Lazurio/LazurioPlatform/blob/34c9e96e6fede0f7330fd1ef58bf9a93db6999b1/docs/decision-register.md#0191--the-environment-browser-one-chromium-per-environment-with-shared-sign-ins-seen-in-the-right-panel)
 
 ## Jak smazat vlákno s agentem
 
