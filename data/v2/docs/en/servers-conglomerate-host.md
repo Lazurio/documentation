@@ -4,12 +4,14 @@ description: "Conventions for an Organization that runs its own servers: names, 
 stableId: lazurio-doc-servers-conglomerate-host
 locale: en
 summary: "Server and services names, one IPv4 prefix per Conglomerate Host, the Organization Owner's administration path with named identities, exact grants and a recovery route, and the two separate outcomes of handing over a Remote Environment."
-updatedAt: "2026-11-17"
+updatedAt: "2026-12-13"
 reviewedAt: "2026-11-02"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
+  - lazurio-github-identity
+  - lazurio-entry-and-access
   - lazurio-decision-register-access-0245-0247
   - lazurio-root-operator-machine-access
   - lazurio-root-conglomerate-owner-administration
@@ -74,15 +76,20 @@ This is the target contract for handing over a Remote Environment, and its imple
 - a repeated installation keeps the identity and existing work data;
 - backup and restore have their own verified result. Where a pilot explicitly postpones it, the report names that limit and does not call restore verified.
 
-**The user is ready to work** in an individual Environment, which has one assigned user, when they have:
+**When you take over a Work Environment**, sign in from your own device and
+try a task you are allowed to do. A successful sign-in alone does not prove
+that a Module works or that you can restore an application.
 
-- entered from their own device and signed in to GitHub (`gh`) with their own account;
-- chosen and set up the Organizations they need from those they can access, each as a separate checkout and access boundary;
-- found their checkouts without a change of the hosting configuration, with modules still inside their Organization's boundary and live rights;
-- set up their own tools, sign-ins and project dependencies;
-- verified real work. A successful web sign-in proves neither SSH, Git access, every module nor an application's restore.
+For work on source code, also check which [GitHub account](/en/github-baseline/)
+the Environment uses. Verify that you can reach the right Organization's
+repositories, open the required Modules and use the project's tools.
+Each Organization keeps its own checkout and permissions. You should be able
+to find the files without changing the hosting settings. If you use Git over
+SSH, test that connection separately.
 
-**A shared Team Environment** has no personal user, so the rule of an individual Environment, where the user signs in their own account and connects any of their Organizations, does not apply to it. It works on GitHub through the Organization's Lazurio for GitHub app with a limited Organization and Team scope, never with the personal token of whoever signed in last (decision 0147). Installing Lazurio needs no checkout of the Organization's data there either, and setting up the Team's content is a separate step under the Team's identity.
+**In a Team Environment**, do not connect a personal GitHub account. The Team
+uses the Organization's Lazurio for GitHub app within its granted scope.
+Installing Lazurio and preparing the Team's content are separate steps.
 
 Waiting for a person's sign-in is `onboarding pending`, not a provisioning failure; the name describes the state and is not a value in any system. A report never merges the infrastructure, the base Lazurio and the user's acceptance into one green field.
 

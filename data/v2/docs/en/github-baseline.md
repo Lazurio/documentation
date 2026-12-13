@@ -4,12 +4,15 @@ description: "What a GitHub Organization needs before Lazurio works in it: roles
 stableId: lazurio-doc-github-baseline
 locale: en
 summary: "The GitHub settings an Organization Owner prepares and reads back before the first Module Contributor: the app, base permission none, the builders Team, infra only for Organization Owners, protected main and merging."
-updatedAt: "2026-12-02"
+updatedAt: "2026-12-13"
 reviewedAt: "2026-11-05"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
+  - lazurio-github-identity
+  - lazurio-entry-and-access
+  - lazurio-first-owner
   - lazurio-decision-register-access-0245-0247
   - lazurio-decision-register-gen4
   - lazurio-decision-register-admin-ai
@@ -45,17 +48,33 @@ the first Module Contributor installs Lazurio for a new Organization, an
 Organization Owner sets up the baseline below and reads it back against the
 Organization's manifest (decision 0150).
 
-People enter Environments with a Lazurio account and need no GitHub account for
-that. GitHub still decides what can be done with the repositories and what may
-be published, and for accounts linked to GitHub, live membership of the GitHub
-Organization mirrors membership of the Lazurio Organization. This entry model
-is Lazurio's target under decision 0245; the transition is not complete.
+**Signing in today (13 December 2026).** The first Organization Owner signs in
+and completes setup in Lazurio. Lazurio verifies that they own the GitHub Organization.
+Members sign in to Lazurio through GitHub. When assigning a prepared Work
+Environment, Lazurio checks membership. This check does not require a linked
+GitHub account, but signing in still does. For linked accounts, membership
+currently mirrors the GitHub Organization's membership. [How sign-in and assignment differ](https://github.com/Lazurio/LazurioPlatform/blob/34c9e96e6fede0f7330fd1ef58bf9a93db6999b1/docs/github-identity.md#L145-L158).
+
+**Approved changes, not yet available.** Under [the new access model](https://github.com/Lazurio/LazurioPlatform/blob/5a091c3a2d5be6dbb2cd76cbf27cd520829e03ef/docs/decision-register.md#L1693-L1701),
+members will be able to enter Work and Team Environments, use Chat and work
+with agents without a personal GitHub account. Direct work with source code
+will still require GitHub access. A Work Environment will be able to use
+its own machine account or a GitHub account you choose to connect.
+
+A Personal Environment on a Conglomerate's network will still require its
+user's linked GitHub account. Outside all such networks, entry with a Lazurio
+account alone is still planned.
 
 ## The baseline
 
+These steps cover the current installation. The approved model separates
+membership management from access to selected repositories. The Organization
+Owner decides which repositories the app may reach. Under that model, an
+Admin can create Modules and grant access without owning the GitHub Organization.
+
 | Item | Required state | What enforces it |
 | --- | --- | --- |
-| GitHub Organization | One per Lazurio Organization. Its Organization Owners hold GitHub's owner role. Today an active Organization Owner performs the Organization Admin's administrative acts (approving devices, the AI source, answering requests, application roles) and gets no access to any Environment by them (decision 0234). For GEN4 the Organization Admin is decided as a role of Lazurio that an Organization Owner appoints in the Organization's Deployment Repo and that Lazurio Auth holds (decision 0245, not yet deployed). | GitHub's owner role for the Organization Owner; in GEN4 the Organization Admin role will be held by Lazurio Auth (decision 0245, not yet deployed) |
+| GitHub Organization | One per Lazurio Organization. Ownership alone gives no access to Environments. | Lazurio checks the owner role on GitHub. |
 | Root repository | The Organization's root repository on `main`, by convention `<login>/<login>_GEN3`, with the manifest `lazurio.organization.json`. | Lazurio reads it; GitHub controls access |
 | Lazurio for GitHub | An Organization Owner installs the app with access to **All repositories**. "Only select repositories" is a supported exception; it must include the root and every repository Lazurio serves, and it is never presented as the full Organization. | GitHub installation scope |
 | Base repository permission | `none` (API `default_repository_permission`). Membership alone opens no private repository. | GitHub |
@@ -122,7 +141,7 @@ names, identifier and the deployed value it maps to are fixed by decision 0234.
 | Role | What the role does | On GitHub today |
 | --- | --- | --- |
 | Organization Owner | Owns the GitHub Organization and appoints and removes the Organization Admins. Gets no access to Environments by that alone (decision 0245). | GitHub's owner role |
-| Organization Admin | Administers members, Teams, grants, restricted repositories and branch rules, and the Organization's Environments, devices and AI source. Today an active Organization Owner performs the Organization Admin's administrative acts (approving devices, the AI source, answering requests, application roles), and those acts give that Owner no access to any Environment (decision 0234). For GEN4 it is decided as a role of Lazurio that an Organization Owner appoints in the Organization's Deployment Repo and that Lazurio Auth holds, and there the Organization Owner role never stands in for it for access (decision 0245, not yet deployed). May merge their own pull request where GitHub allows it (decision 0095). | Today GitHub's owner role performs the administrative acts; in GEN4 the role itself will be held by Lazurio Auth |
+| Organization Admin | Manages Teams, grants, restricted repositories, branch rules, Environments, devices and AI sources. Under the approved model, the Owner appoints the Admin and adds members. The Admin can prepare a membership change and narrow access immediately. Admins may merge their own pull requests where allowed (decision 0095), but cannot approve their own changes. | In the current setup, an active GitHub Organization Owner handles administrative tasks such as device approvals. |
 | Organization Member | Everyone else in the Organization. What they may do follows from their Module and application roles; without a Module role they install nothing and use the applications made available to them (decisions 0060 and 0231). Under [decision 0236](https://github.com/Lazurio/LazurioPlatform/blob/cfbd1b3cf2887f4f254f2fa63a20f5f90e8ef26f/docs/decision-register.md#0236--mission-control-is-every-members-each-organization-member-reads-it-and-proposes-through-issues), every Organization Member will be at least a Module Reader of their Organization’s Mission Control and submit proposals as issues (not yet deployed). | Membership of the GitHub Organization |
 | Module Reader | Reads a Module's source and changes nothing. Gives no application role by itself. | `pull` |
 | Module Contributor | Builds the Module and proposes changes, and may merge a young `main` that is still deliberately open. | `push` where the repository can have branch rules |
@@ -206,8 +225,15 @@ control.
 A Team Environment, shared by the members of a Team, works on GitHub through the
 Lazurio for GitHub app via the Organization's token broker. People's personal
 GitHub accounts are not signed in there, and Lazurio refuses such a sign-in.
-On Personal and Work Environments the user signs in to GitHub with their own
-account, and agents act with that account's live rights (decision 0165).
+In a Personal Environment, sign in with your own GitHub account. In a Work
+Environment, all agents can use the account you connect, including in later
+tasks. GitHub shows that account as the actor on a pull request or review.
+A commit name alone cannot identify who used the account. To remove access,
+[check sessions and credentials](/en/data-access-security/) as well.
+
+Under the approved model, GitHub must distinguish each Environment's machine
+account. Its public name must be neutral and reveal no customer information.
+Lazurio must keep a record of the person behind the change.
 
 The broker's [public source](https://github.com/Lazurio/github-app/blob/56975c96615887520dddc20db60a4b647d4d344d/README.md),
 release 0.16.0 of 14 November 2026, issues a short-lived installation token for

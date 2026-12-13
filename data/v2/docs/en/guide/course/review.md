@@ -4,12 +4,13 @@ description: "Check what an agent saved, ask for changes and decide who publishe
 stableId: lazurio-doc-guide-course-review
 locale: en
 summary: "Check what an agent saved, ask for changes and decide who publishes it."
-updatedAt: "2026-11-01"
+updatedAt: "2026-12-13"
 reviewedAt: "2026-11-01"
 reviewOwner: Anna Blazickova
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
+  - lazurio-github-identity
   - lazurio-platform-folder-manual
   - lazurio-platform-folder-agent-rules
   - lazurio-onboarding-decision-register
@@ -24,8 +25,10 @@ audience:
 **In this lesson:** how to check what an agent saved and how Publication
 works.
 
-Open the link from the handoff. If the page does not open, check that you
-are signed in to GitHub with the account you connected in Getting started.
+Open the link from the handoff in your own browser. If the page does not
+open, check that your GitHub account has access to the repository. The
+agent may have opened the pull request under a different account.
+
 A pull request has a description and, in the tab **Files changed**, the
 exact change. Read the change itself, not only the agent's summary, and
 check that:
@@ -50,8 +53,9 @@ discarded. The agent publishes only when you allow it: when you choose
 **Publish in your name** in its closing question, write "publish", or allow
 it in advance for a task or a whole thread. Your last word applies.
 
-Your live rights on GitHub decide whether a merge may happen. If you may
-not merge, or you want someone else to check the work, choose **Ask another
+A merge requires permission for the account that will perform it and
+compliance with the branch rules. You cannot approve your own change.
+If you cannot merge or want another review, choose **Ask another
 Kolega**: the agent requests that colleague's review, assigns the pull
 request to them and mentions them on GitHub. In a Team Environment the
 agent asks instead whom it should hand the change to.

@@ -3,6 +3,66 @@
   "reviewedAt": "2026-09-13",
   "sources": [
     {
+      "id": "lazurio-github-identity",
+      "title": "GitHub identity, current sign-in, assignment and access removal",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/34c9e96e6fede0f7330fd1ef58bf9a93db6999b1/docs/github-identity.md",
+      "reviewOwner": "Matej Suchanek",
+      "reviewedAt": "2026-12-13",
+      "reviewDueAt": "2027-01-12"
+    },
+    {
+      "id": "lazurio-entry-and-access",
+      "title": "Sign-in and access under decision 0254, including the amendment to 0245",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/5a091c3a2d5be6dbb2cd76cbf27cd520829e03ef/docs/decision-register.md#L1675-L1749",
+      "reviewOwner": "Matej Suchanek",
+      "reviewedAt": "2026-12-13",
+      "reviewDueAt": "2027-01-12"
+    },
+    {
+      "id": "lazurio-first-owner",
+      "title": "First Organization Owner and verification of GitHub ownership",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/5a091c3a2d5be6dbb2cd76cbf27cd520829e03ef/src/folder/manual.ts#L1715-L1716",
+      "reviewOwner": "Matej Suchanek",
+      "reviewedAt": "2026-12-13",
+      "reviewDueAt": "2027-01-12"
+    },
+    {
+      "id": "lazurio-github-ssh-removal",
+      "title": "GitHub SSH key checks and removal outcomes in Lazurio v0.1.39",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/ad36254a036d2937966d31f9619f5aed926ff5f3/src/launchpad/messages.ts",
+      "reviewOwner": "Matej Suchanek",
+      "reviewedAt": "2026-12-13",
+      "reviewDueAt": "2027-01-12"
+    },
+    {
+      "id": "lazurio-recovery-report",
+      "title": "Recovery report when GitHub is unavailable or the report cannot be shared",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/5a091c3a2d5be6dbb2cd76cbf27cd520829e03ef/src/recover/prompt.ts#L53-L61",
+      "reviewOwner": "Matej Suchanek",
+      "reviewedAt": "2026-12-13",
+      "reviewDueAt": "2027-01-12"
+    },
+    {
+      "id": "lazurio-service-entry",
+      "title": "Service entry, access levels and notice after a visit",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/5a091c3a2d5be6dbb2cd76cbf27cd520829e03ef/src/folder/manual-mechanisms.ts#L506-L507",
+      "reviewOwner": "Matej Suchanek",
+      "reviewedAt": "2026-12-13",
+      "reviewDueAt": "2027-01-12"
+    },
+    {
       "id": "openai-browser",
       "title": "ChatGPT Browser",
       "publisher": "OpenAI",

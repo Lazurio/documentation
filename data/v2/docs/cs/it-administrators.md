@@ -4,12 +4,13 @@ description: "Co ověřit před pilotem a produkčním nasazením Lazuria."
 stableId: lazurio-doc-it-administrators
 locale: cs
 summary: "Přehled pro správce IT: hranice přístupu, podmínky poskytovatelů a schvalování výsledků před nasazením."
-updatedAt: "2026-11-21"
+updatedAt: "2026-12-13"
 reviewedAt: "2026-09-15"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
+  - lazurio-github-identity
   - lazurio-buddy-gen4-folder
   - lazurio-user-roles-current
   - lazurio-readme
@@ -61,7 +62,7 @@ jen tehdy, když je konkrétní nasazení zapne.
 
 | Oblast | Jak je Lazurio navržené | Co má IT ověřit v konkrétním nasazení |
 | --- | --- | --- |
-| Identita | Agent pracuje s oprávněními přihlášeného uživatele; samotným zadáním žádná další práva nezíská. | Správnost lidské nebo servisní identity, členství v repozitářích a vlastníka zařízení. |
+| Identita | Agent se musí držet oprávnění uživatele. GitHub zaznamená účet, který úkon provedl. | Ověřte použitý účet, práva k repozitáři a vlastníka zařízení. Ze jména u commitu samotného nepoznáte, kdo jednal. |
 | Oddělení firem | Jedna firma odpovídá jedné Organizaci a hranici přístupů v GitHubu; jedno zařízení je však stále jedna doména důvěry. | Připojené jsou jen zamýšlené repozitáře. Kde firmy nemají sdílet hranici operačního systému, použijte oddělená zařízení nebo rovnocennou izolaci. |
 | Lokální pracovní prostředí | Práce vychází z lokálně stažených, verzovaných podkladů na zařízení uživatele. | Zabezpečení zařízení, šifrování disku, dohled nad koncovými zařízeními, zálohování a odebrání přístupů odpovídají interním pravidlům. |
 | Schválení výsledku | Výstup agenta je nejprve vratný návrh. Sloučení změny, nasazení, odeslání nebo jiné zveřejnění vyžaduje příslušné oprávnění. | Pravidla repozitářů, povinné kontroly a oprávnění k nasazení skutečně vynucují zamýšlený schvalovací postup. |

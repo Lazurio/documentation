@@ -4,12 +4,15 @@ description: "Kam se obrátit, když se něco zastaví, jak popsat problém a co
 stableId: lazurio-doc-guide-course-when-stuck
 locale: cs
 summary: "Kam se obrátit, když se něco zastaví, jak popsat problém a co nikdy neposílat."
-updatedAt: "2026-11-17"
+updatedAt: "2026-12-13"
 reviewedAt: "2026-11-01"
 reviewOwner: Anna Blazickova
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
+  - lazurio-github-identity
+  - lazurio-recovery-report
+  - lazurio-service-entry
   - lazurio-platform-launchpad-texts
   - lazurio-platform-folder-manual
   - lazurio-onboarding-decision-register
@@ -28,16 +31,26 @@ problém, aby vám někdo mohl pomoct.
 | Krok v Začínáme se zastavil | Přečtěte si, co krok říká. Když je připojené AI, otevře **Vyřešit v Chatu** nové vlákno s připraveným zadáním; přečtěte si ho a odešlete. Když krok říká, že Organizaci připravuje Admin Organizace, obraťte se na Admina Organizace. |
 | Aplikace modulu se neotevře | Proč, říká přehled modulu v Aplikacích. Požádejte agenta v Chatu, ať se na to podívá. |
 | Agent jako by se zasekl | Nejdřív zkontrolujte, jestli nečeká na vaši odpověď na otázku. Pak se ho zeptejte, co už ověřil, na co čeká a co mu chybí. |
-| Lazurio hlásí vlastní závadu | Nastavení → **Obnova** ukazuje kontroly samotného Lazuria. Když některá selže, nabídne připravený prompt pro opravného agenta a připravené issue. |
+| Lazurio hlásí vlastní závadu | Otevřete Nastavení → **Obnova**. Když kontrola selže, můžete získat zadání pro opravného agenta. Případný návrh hlášení před sdílením zkontrolujte. |
 
-Když agent narazí na problém, který teď nevyřeší, zapíše ho jako GitHub
-Issue do repozitáře, kterého se týká, dá vám odkaz a pokračuje ve zbytku
-práce.
+Pokud může agent závadu bezpečně nahlásit a má k tomu oprávnění, zapíše
+ji na GitHub jako issue a dá vám odkaz. Když hlášení nemůže odeslat, požádejte
+ho o popis, který můžete předat [Adminovi Organizace](/cs/guide/ask-the-admin/).
 
 Problém popište třemi věcmi: o co se pokoušíte, co se stalo a co vidíte,
 případně se screenshotem. Nejdřív z popisu odstraňte hesla, tokeny, kódy
 a data jiných lidí a nikdy je neposílejte do chatu. Když nevíte, co se
 děje, neklikejte dál naslepo.
+
+## Po servisním zásahu
+
+Ověřte si u Admina Organizace, co se změnilo a zda zásah skončil.
+Zkontrolujte výsledek původního úkolu, aniž byste ho odeslali nebo zveřejnili.
+V Pracovním Prostředí zkontrolujte připojený účet v části
+[Nastavení → Nástroje](/cs/environment-app-connections/). V Týmovém Prostředí
+neodpojujte sdílené účty ani nepřipojujte vlastní účet GitHubu.
+Pokud vidíte neznámý účet nebo nečekanou výzvu k přihlášení,
+přerušte práci a ověřte důvod s Adminem.
 
 ## Váš úkol
 
