@@ -4,12 +4,13 @@ description: "Which data an agent can use and how to test access restrictions."
 stableId: lazurio-doc-data-access-security
 locale: en
 summary: "Which data an agent can use and how to test access restrictions."
-updatedAt: "2026-12-02"
+updatedAt: "2026-12-13"
 reviewedAt: "2026-10-24"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
+  - lazurio-github-identity
   - lazurio-platform-vault
   - lazurio-buddy-gen4-folder
   - lazurio-user-roles-current
@@ -40,10 +41,15 @@ the same permissions from reading their contents.
 
 ### Identity and session
 
-A task agent works for the signed-in user and owns no separate rights. A
-prompt creates no repository or provider grant. At the same time, policy text
-cannot remove a capability already available to the process: a readable file,
-active session or exposed credential may be usable by the client.
+Giving an agent a task does not grant access. The agent must stay within
+your authority and instructions. It can use files it can read, active
+sessions and accounts connected in the Environment. A new thread does not
+isolate those accounts. Use a separate Environment if you need to keep an
+account out of reach of other agents.
+
+When removing access, check active sessions, tokens and SSH keys. Removing
+someone's access to one Environment does not revoke [separate permissions
+on GitHub](/en/github-baseline/).
 
 ### Machine and Organization
 

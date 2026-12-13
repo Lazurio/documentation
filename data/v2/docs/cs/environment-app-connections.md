@@ -4,12 +4,14 @@ description: "Jak vybrat propojení, schválit oprávnění a později přístup
 stableId: lazurio-doc-environment-app-connections
 locale: cs
 summary: "Jak vybrat propojení, schválit oprávnění a později přístup odvolat."
-updatedAt: "2026-12-12"
+updatedAt: "2026-12-13"
 reviewedAt: "2026-11-06"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
+  - lazurio-github-identity
+  - lazurio-github-ssh-removal
   - lazurio-platform-folder-manual
   - lazurio-decision-0162
   - lazurio-external-apps-0162
@@ -64,8 +66,8 @@ Prostředí a přihlaste v něm jiné účty.
 
 ## Kterou cestou aplikace jde
 
-Každá Integrace má právě jednu cestu. GitHub CLI `gh` je povinné v každém
-Prostředí.
+Každá Integrace má právě jednu cestu. Kde je GitHub CLI `gh` povinný nástroj,
+zůstává zapnutý. To samo neurčuje, čí účet máte použít.
 
 1. **Vlastní nástroj** z Nastavení → Nástroje, třeba `gh` pro GitHub nebo
    `wacli` pro WhatsApp.
@@ -178,9 +180,13 @@ z oficiálního zdroje nástroje; Composio se instaluje jako vlastní sestavení
 CLI od Lazuria. Nástroje, který už funguje, se nedotkne. API klíč nikdy
 nekopírujete a přihlášení můžete dokončit na libovolném zařízení:
 
-- **`gh`** ukáže jednorázový kód a stránku GitHubu pro přihlášení zařízení.
-  Otevřete stránku a kód zadejte. Lazurio pak propojí SSH klíč zařízení
-  s vaším účtem.
+- **GitHub.** V Týmovém Prostředí osobní účet GitHubu nikdy nepřipojujte.
+  V Pracovním Prostředí si před potvrzením jednorázového kódu na GitHubu
+  zkontrolujte účet. Mohou ho používat všichni agenti tohoto Prostředí
+  i při dalších úkolech a bězích bez dohledu. Jednají pod jménem účtu
+  a nemusíte ho vybírat před každým úkonem. Přihlášením nedáváte souhlas
+  k Publikaci. Po potvrzení kódu z `gh` Lazurio propojí SSH klíč zařízení
+  s tímto účtem.
 - **`composio`** ukáže odkaz. Otevřete ho a přihlaste se. Prostředí Organizace
   pak pracuje v organizaci Composia pojmenované po této Organizaci: Lazurio ji
   vybere samo, a když ještě neexistuje, ukáže jeden krok, kterým ji založíte.
@@ -191,9 +197,11 @@ nekopírujete a přihlášení můžete dokončit na libovolném zařízení:
 - **`wacli`** ukáže QR kód, který naskenujete ve WhatsAppu, nebo se místo toho
   spáruje přes vaše telefonní číslo.
 
-Odpojení `gh` nebo `composio` zapomene přihlášení jen na tomto zařízení. Má-li
-přístup skončit i u poskytovatele, zrušte ho i tam. Odpojení `wacli` zařízení
-od účtu odpojí. Každé přihlášení na zařízení jde ukončit samostatně.
+Odpojením `gh` nebo `composio` se odhlásíte na tomto zařízení. Ověřte, zda
+Lazurio odebralo z GitHubu i SSH klíč. Pokud klíč zůstal nebo se odebrání
+nepodařilo ověřit, zkontrolujte ve svém účtu GitHubu [SSH and GPG keys](https://github.com/settings/keys).
+Má-li přístup skončit, zrušte příslušná oprávnění i u poskytovatele.
+Odpojením `wacli` zrušíte spárování zařízení.
 
 Připravené postupy běží na Linuxu a macOS. Na Windows se odmítnou a místo nich
 se nabídne připravený prompt pro agenta.

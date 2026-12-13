@@ -4,12 +4,15 @@ description: "Co musí mít GitHub Organization, než v ní začne pracovat Lazu
 stableId: lazurio-doc-github-baseline
 locale: cs
 summary: "Nastavení GitHubu, které Vlastník Organizace připraví a ověří před prvním Přispěvatelem modulu: aplikace, výchozí oprávnění none, Team builders, infra jen pro Vlastníky Organizace, chráněná main a merge."
-updatedAt: "2026-12-02"
+updatedAt: "2026-12-13"
 reviewedAt: "2026-11-05"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
+  - lazurio-github-identity
+  - lazurio-entry-and-access
+  - lazurio-first-owner
   - lazurio-decision-register-access-0245-0247
   - lazurio-decision-register-gen4
   - lazurio-decision-register-admin-ai
@@ -45,17 +48,33 @@ přístupů. Než první Přispěvatel modulu nainstaluje Lazurio pro novou
 Organizaci, Vlastník Organizace nastaví základ popsaný níže a ověří ho proti
 manifestu Organizace (rozhodnutí 0150).
 
-Do Prostředí lidé vstupují Lazurio účtem a účet na GitHubu k tomu
-nepotřebují. O tom, co se s repozitáři smí dělat a co se smí publikovat, ale
-dál rozhoduje GitHub. U účtů propojených s GitHubem odpovídá členství
-v Organizaci v Lazuriu živému členství v GitHub Organization. Tento model
-vstupu je cílem rozhodnutí 0245; přechod na něj zatím není dokončený.
+**Přihlášení dnes (13. 12. 2026).** První Vlastník se přihlásí do Lazuria
+a dokončí založení Organizace. Lazurio ověří, že je Vlastníkem i na GitHubu.
+Členové se do Lazuria přihlašují přes GitHub. Při přidělení připraveného
+Pracovního Prostředí Lazurio ověří členství. Tato kontrola nevyžaduje
+propojený účet GitHubu, přihlášení ho ale zatím vyžaduje. U propojených účtů se dnes členství přebírá
+z GitHub Organization. [Jak se liší přihlášení a přidělení](https://github.com/Lazurio/LazurioPlatform/blob/34c9e96e6fede0f7330fd1ef58bf9a93db6999b1/docs/github-identity.md#L145-L158).
+
+**Schválená změna, která zatím není dostupná.** Podle [nových pravidel](https://github.com/Lazurio/LazurioPlatform/blob/5a091c3a2d5be6dbb2cd76cbf27cd520829e03ef/docs/decision-register.md#L1693-L1701)
+budou moci členové bez osobního účtu na GitHubu vstoupit do Pracovního
+i Týmového Prostředí, používat Chat a pracovat s agenty. Pro přímou práci
+se zdrojovým kódem budou dál potřebovat přístup na GitHub. Pracovní Prostředí
+bude moci použít vlastní strojový účet nebo účet, který si připojíte.
+
+V Osobním Prostředí v síti Conglomerate bude dál potřeba propojit vlastní
+účet GitHubu. Mimo tyto sítě se vstup do Osobního Prostředí jen s účtem
+Lazuria teprve plánuje.
 
 ## Základ
 
+Tento postup popisuje dnešní instalaci. Schválený model odděluje správu členství
+od přístupu k vybraným repozitářům. O tom, ke kterým repozitářům aplikace
+získá přístup, rozhoduje Vlastník Organizace. V tomto modelu může Admin zakládat
+moduly a udělovat přístup, i když na GitHubu nemá roli owner.
+
 | Položka | Požadovaný stav | Co ho vynucuje |
 | --- | --- | --- |
-| GitHub Organization | Jedna pro každou Organizaci v Lazuriu. Její Vlastníci Organizace mají v GitHubu roli owner. Správní úkony Admina Organizace (schvalování zařízení, zdroj AI, odpovědi na žádosti, role aplikací) dnes dělá aktivní Vlastník Organizace a vstup do žádného Prostředí jimi nezískává (rozhodnutí 0234). Pro GEN4 je Admin Organizace rozhodnutý jako role Lazuria, kterou Vlastník Organizace jmenuje v Deployment Repu Organizace a kterou drží Lazurio Auth (rozhodnutí 0245, zatím nenasazené). | Role owner v GitHubu pro Vlastníka Organizace; v GEN4 bude roli Admina Organizace držet Lazurio Auth (rozhodnutí 0245, zatím nenasazené) |
+| GitHub Organization | Jedna pro každou Organizaci v Lazuriu. Samotné vlastnictví nedává přístup do Prostředí. | Lazurio ověřuje roli owner na GitHubu. |
 | Kořenový repozitář | Kořenový repozitář Organizace na `main`, podle konvence `<login>/<login>_GEN3`, s manifestem `lazurio.organization.json`. | Lazurio ho čte, přístup řídí GitHub |
 | Lazurio for GitHub | Vlastník Organizace aplikaci nainstaluje s přístupem ke **All repositories**. „Only select repositories“ je podporovaná výjimka; musí zahrnout kořenový repozitář a každý repozitář, který Lazurio obsluhuje, a nikdy se nevydává za celou Organizaci. | Rozsah instalace v GitHubu |
 | Výchozí oprávnění k repozitářům | `none` (v API `default_repository_permission`). Samotné členství neotevře žádný soukromý repozitář. | GitHub |
@@ -122,7 +141,7 @@ identifikátor i nasazenou hodnotu, na kterou se mapuje, určuje rozhodnutí 023
 | Role | Co role dělá | Na GitHubu dnes |
 | --- | --- | --- |
 | Vlastník Organizace | Vlastní GitHub Organization a jmenuje a odvolává Adminy Organizace. Sám tím do Prostředí přístup nemá (rozhodnutí 0245). | Role owner |
-| Admin Organizace | Spravuje členy, Teamy, granty, omezené repozitáře a pravidla větví a také Prostředí, zařízení a zdroj AI Organizace. Správní úkony Admina Organizace (schvalování zařízení, zdroj AI, odpovědi na žádosti, role aplikací) dnes dělá aktivní Vlastník Organizace a vstup do žádného Prostředí mu nedávají (rozhodnutí 0234). Pro GEN4 je rozhodnutý jako role Lazuria, kterou Vlastník Organizace jmenuje v Deployment Repu Organizace a kterou drží Lazurio Auth, a role Vlastníka Organizace ji tam pro přístup nikdy nezastupuje (rozhodnutí 0245, zatím nenasazené). Svůj pull request smí mergnout, kde to GitHub dovolí (rozhodnutí 0095). | Správní úkony dnes dělá role owner v GitHubu; v GEN4 bude samotnou roli držet Lazurio Auth |
+| Admin Organizace | Spravuje Teamy, granty, omezené repozitáře, pravidla větví, Prostředí, zařízení a zdroje AI. Podle schváleného modelu Vlastník jmenuje Admina a přidává členy. Admin může změnu členství připravit a přístup hned omezit. Vlastní pull request smí sloučit, kde to pravidla dovolují (rozhodnutí 0095). Vlastní změnu schválit nesmí. | V dosavadním nastavení dělá správní úkony, například schvalování zařízení, aktivní Vlastník GitHub Organization. |
 | Člen Organizace | Každý další člověk v Organizaci. Co smí, plyne z jeho rolí v modulech a aplikacích; bez role v modulu nic neinstaluje a používá aplikace, které mu někdo zpřístupnil (rozhodnutí 0060 a 0231). Podle [rozhodnutí 0236](https://github.com/Lazurio/LazurioPlatform/blob/cfbd1b3cf2887f4f254f2fa63a20f5f90e8ef26f/docs/decision-register.md#0236--mission-control-is-every-members-each-organization-member-reads-it-and-proposes-through-issues) má každý Člen Organizace v jejím Mission Controlu mít aspoň roli Čtenář modulu a návrhy podávat jako issues (zatím nenasazené). | Členství v GitHub Organization |
 | Čtenář modulu | Čte zdrojový kód modulu a nic nemění. Sama tato role nedává žádnou roli v aplikaci. | `pull` |
 | Přispěvatel modulu | Staví modul a navrhuje změny a smí mergovat mladou `main`, která je zatím vědomě otevřená. | `push` tam, kde repozitář smí mít pravidla větví |
@@ -204,9 +223,16 @@ kontrola GitHubu.
 
 Týmové Prostředí, které sdílejí členové Teamu, pracuje na GitHubu přes
 aplikaci Lazurio for GitHub a token broker Organizace. Osobní účty GitHubu se
-v něm nepřihlašují a Lazurio takové přihlášení odmítne. V Osobním a Pracovním
-Prostředí se uživatel přihlásí na GitHub vlastním účtem a agenti jednají
-v živých právech tohoto účtu (rozhodnutí 0165).
+v něm nepřihlašují a Lazurio takové přihlášení odmítne.
+V Osobním Prostředí se na GitHub přihlašujete vlastním účtem. V Pracovním
+Prostředí mohou připojený účet používat všichni agenti i v dalších úkolech.
+Když agent otevře pull request nebo napíše posudek, GitHub u něj ukáže tento
+účet. Samotné jméno u commitu neříká, kdo účet použil. Při odebrání přístupu
+[ověřte také relace a přihlašovací údaje](/cs/data-access-security/).
+
+Podle schválených pravidel má GitHub rozlišit strojový účet každého Prostředí.
+Jeho veřejné jméno má být neutrální a nesmí prozradit údaje o zákazníkovi.
+Lazurio má uchovat záznam o tom, kdo změnu provedl.
 
 [Veřejný zdrojový kód brokeru](https://github.com/Lazurio/github-app/blob/56975c96615887520dddc20db60a4b647d4d344d/README.md),
 vydání 0.16.0 z 14. 11. 2026, vydává krátkodobý instalační token vždy pro

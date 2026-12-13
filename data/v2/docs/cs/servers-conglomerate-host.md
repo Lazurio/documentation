@@ -4,12 +4,14 @@ description: "Konvence pro Organizaci, která provozuje vlastní servery: jména
 stableId: lazurio-doc-servers-conglomerate-host
 locale: cs
 summary: "Jména serverů a Prostředí služeb, jeden IPv4 prefix na Conglomerate Host, správa Vlastníkem Organizace se jmenovitou identitou, přesnými granty a cestou obnovy a dva samostatné výsledky předání Prostředí na serveru."
-updatedAt: "2026-11-17"
+updatedAt: "2026-12-13"
 reviewedAt: "2026-11-02"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
+  - lazurio-github-identity
+  - lazurio-entry-and-access
   - lazurio-decision-register-access-0245-0247
   - lazurio-root-operator-machine-access
   - lazurio-root-conglomerate-owner-administration
@@ -74,15 +76,19 @@ Toto je cílový kontrakt předání Prostředí na serveru a jeho implementace 
 - opakovaná instalace zachová identitu a existující pracovní data;
 - záloha a obnova mají vlastní ověřený výsledek. Pokud pilot obnovu výslovně odloží, report to omezení uvede a obnovu za ověřenou neoznačí.
 
-**Uživatel je připravený pracovat** v individuálním Prostředí, které má jednoho přiděleného uživatele, když:
+**Při převzetí Pracovního Prostředí** se přihlaste ze svého zařízení
+a vyzkoušejte úkol, ke kterému máte oprávnění. Samotné přihlášení
+neověří, že modul funguje nebo že dokážete obnovit aplikaci.
 
-- má za sebou vstup ze svého zařízení a přihlášení vlastním účtem do GitHubu (`gh`);
-- má vybrané a nastavené Organizace, které potřebuje a ke kterým má přístup, každou jako samostatný checkout a hranici přístupu;
-- své checkouty najde bez změny konfigurace hostingu a moduly přitom zůstávají v hranici své Organizace a živých práv;
-- má nastavené vlastní nástroje, přihlášení a závislosti projektů;
-- má ověřenou skutečnou práci. Úspěšné přihlášení na web nedokazuje SSH, přístup do Gitu, funkci každého modulu ani obnovu aplikace.
+Pro práci se zdrojovým kódem zkontrolujte také, který [účet GitHubu](/cs/github-baseline/)
+Prostředí používá. Ověřte přístup k repozitářům správné Organizace,
+otevřete potřebné moduly a vyzkoušejte nástroje projektu. Každá Organizace
+má vlastní pracovní kopii a oprávnění. Soubory byste měli najít bez změny
+nastavení hostingu. Pokud používáte Git přes SSH, ověřte spojení zvlášť.
 
-**Sdílené Týmové Prostředí** osobního uživatele nemá, a proto pro něj neplatí pravidlo individuálního Prostředí, kde se uživatel přihlásí vlastním účtem a připojí kteroukoli svou Organizaci. Na GitHubu pracuje přes aplikaci Lazurio for GitHub Organizace s omezeným rozsahem Organizace a Teamu, nikdy s osobním tokenem toho, kdo se přihlásil naposledy (rozhodnutí 0147). Ani instalace Lazuria tam nepotřebuje checkout dat Organizace a nastavení obsahu Teamu je samostatný krok pod identitou Teamu.
+**V Týmovém Prostředí** nepřipojujte osobní účet GitHubu. Team používá
+aplikaci Lazurio for GitHub své Organizace v rozsahu udělených práv.
+Instalace Lazuria a příprava obsahu Teamu jsou dva samostatné kroky.
 
 Čekání na přihlášení člověka je `onboarding pending`, ne porucha zřizování; název popisuje stav, není to hodnota v žádném systému. Report nikdy nesloučí infrastrukturu, základní Lazurio a přijetí uživatelem do jednoho zeleného políčka.
 

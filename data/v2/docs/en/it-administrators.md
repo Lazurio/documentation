@@ -4,12 +4,13 @@ description: "What to verify before a Lazurio pilot and production deployment."
 stableId: lazurio-doc-it-administrators
 locale: en
 summary: "An IT checklist for access boundaries, provider terms and publication approval before deployment."
-updatedAt: "2026-11-21"
+updatedAt: "2026-12-13"
 reviewedAt: "2026-09-15"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
+  - lazurio-github-identity
   - lazurio-buddy-gen4-folder
   - lazurio-user-roles-current
   - lazurio-readme
@@ -69,7 +70,7 @@ source links and limits of these claims.
 
 | Area | Lazurio's operating model | What IT should verify |
 | --- | --- | --- |
-| Identity | The signed-in user supplies authority; a task agent has no independent rights. | The account, repository membership and machine owner are correct. |
+| Identity | Agents must stay within the user's authority. GitHub records the account that performed the action. | Check the actual account, repository permissions and device owner. A commit name alone does not establish who acted. |
 | Company boundary | One company maps to one Organization and GitHub access boundary. One machine remains one trust domain. | Only intended repositories are mounted; use separate machines or equivalent isolation when companies must not share an OS boundary. |
 | Working context | Work begins in checked-out source and explicitly enabled tools. | Endpoint protection, local data scope and provider terms meet policy. |
 | Publication | Agent output stays editable until an authorized merge, deployment, send or provider action. | Branch rules, reviews and provider permissions enforce the intended gate. |

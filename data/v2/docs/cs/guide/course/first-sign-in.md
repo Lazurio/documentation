@@ -4,12 +4,14 @@ description: "Co je Prostředí, v jakém druhu pracujete a jak se do něj dosta
 stableId: lazurio-doc-guide-course-first-sign-in
 locale: cs
 summary: "Co je Prostředí, v jakém druhu pracujete a jak se do něj dostanete."
-updatedAt: "2026-11-17"
+updatedAt: "2026-12-13"
 reviewedAt: "2026-11-01"
 reviewOwner: Anna Blazickova
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
+  - lazurio-github-identity
+  - lazurio-entry-and-access
   - lazurio-decision-register-access-0245-0247
   - lazurio-onboarding-decision-register
   - lazurio-platform-folder-manual
@@ -46,14 +48,15 @@ potřebuje jméno, jmenuje se Henry. Tento kurz počítá s Pracovním Prostřed
 
 ## Jak se dovnitř dostanete
 
-Schválený model přístupu Lazuria drží tři podmínky odděleně
-([rozhodnutí 0247](https://github.com/Lazurio/LazurioPlatform/blob/25c72bcf6428cdb321d26b8b8d792a526c97c20b/docs/decision-register.md#0247--entry-into-an-environment-and-its-record-normal-service-and-break-glass-entries-and-what-is-not-guaranteed)):
-síť, aktivní členství v Organizaci a přístup k Prostředí nebo k jedné jeho
-aplikaci. Členství a přístup vám zařídí Admin Organizace. Když je
-Prostředí dostupné jen v tailnetu Organizace, potřebuje vaše zařízení navíc
-Tailscale a schválení od Admina Organizace. Přechod na tento model ještě není
-dokončený, takže jak se zařízení schvaluje dnes, se může mezi Organizacemi
-lišit.
+Do Lazuria se dnes přihlašujete přes GitHub. Organizace vám může přidělit
+Pracovní Prostředí, pokud jste jejím členem. I po přidělení se musíte přihlásit.
+Pro práci s repozitáři se GitHub připojuje ještě přímo v Prostředí
+[v samostatném kroku](/cs/guide/course/getting-started/).
+
+S členstvím a přístupem vám pomůže Admin Organizace. Potřebujete přístup
+do sítě a oprávnění ke vstupu do Prostředí. Pokud máte přístup jen k jedné
+aplikaci, celé Prostředí se vám tím neotevře. V tailnetu Organizace
+potřebujete také Tailscale a [schválení zařízení](/cs/guide/device-approval/).
 
 Do Lazuria se přihlašujte ve svém vlastním prohlížeči. Prohlížeč v pravém
 panelu Prostředí patří Prostředí a jeho přihlášení sdílejí všichni agenti

@@ -4,12 +4,14 @@ description: "Choose a connection, approve its permissions and revoke access whe
 stableId: lazurio-doc-environment-app-connections
 locale: en
 summary: "Choose a connection, approve its permissions and revoke access when needed."
-updatedAt: "2026-12-12"
+updatedAt: "2026-12-13"
 reviewedAt: "2026-11-06"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
+  - lazurio-github-identity
+  - lazurio-github-ssh-removal
   - lazurio-platform-folder-manual
   - lazurio-decision-0162
   - lazurio-external-apps-0162
@@ -66,8 +68,8 @@ Environment and sign in other accounts there.
 
 ## Which path an app takes
 
-Every Integration has exactly one path. Every Environment requires GitHub CLI
-`gh`.
+Every Integration has exactly one path. Where GitHub CLI `gh` is a required
+tool, that tells you it stays enabled. It does not tell you whose account to use.
 
 1. **Its own tool** from Settings → Tools, such as `gh` for GitHub or `wacli`
    for WhatsApp.
@@ -186,8 +188,13 @@ the tool's official source; Composio comes as Lazurio's own build of its CLI. A
 tool that already works is left as it is. You never copy an API key, and you can
 finish the sign-in on any device:
 
-- **`gh`** shows a one-time code and the GitHub device page. Open the page and
-  enter the code. Lazurio then links the Machine's SSH key to your account.
+- **GitHub.** In a Team Environment, never connect a personal GitHub account.
+  In a Work Environment, check the account before confirming the one-time
+  code on GitHub. All agents here can use this account, even in later tasks
+  and unattended runs. They act under its name without asking you to choose
+  an account each time. Signing in does not authorize Publication.
+  When you confirm the code shown by `gh`, Lazurio links the device's SSH key
+  to that account.
 - **`composio`** shows a link. Open it and sign in. An Organization's Environment
   then works in the Composio organization named after that Organization: Lazurio
   selects it itself and, where it does not exist yet, shows the one step that
@@ -199,9 +206,11 @@ finish the sign-in on any device:
 - **`wacli`** shows a QR code to scan in WhatsApp, or pairs with your phone
   number instead.
 
-Disconnecting `gh` or `composio` forgets the sign-in on this Machine only. If
-the access must end at the provider too, revoke it there. Disconnecting `wacli`
-unlinks the device. Every sign-in on a Machine can be ended on its own.
+Disconnecting `gh` or `composio` signs you out on this device. Check whether
+Lazurio also removed the SSH key from GitHub. If the key remains or removal
+could not be verified, check [SSH and GPG keys](https://github.com/settings/keys)
+in your GitHub account. If access must end, revoke the relevant permissions
+at the provider too. Disconnecting `wacli` unlinks the device.
 
 The curated flows run on Linux and macOS. On Windows they are refused and the
 prepared agent prompt is offered instead.
