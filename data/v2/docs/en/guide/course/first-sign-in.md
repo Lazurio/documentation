@@ -4,12 +4,14 @@ description: "What an Environment is, which kind you work in and how you get in.
 stableId: lazurio-doc-guide-course-first-sign-in
 locale: en
 summary: "What an Environment is, which kind you work in and how you get in."
-updatedAt: "2026-11-17"
+updatedAt: "2026-12-13"
 reviewedAt: "2026-11-01"
 reviewOwner: Anna Blazickova
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
+  - lazurio-github-identity
+  - lazurio-entry-and-access
   - lazurio-decision-register-access-0245-0247
   - lazurio-onboarding-decision-register
   - lazurio-platform-folder-manual
@@ -45,14 +47,16 @@ where it needs a name. This course uses a Work Environment.
 
 ## How you get in
 
-Lazurio's approved access model keeps three conditions apart
-([decision 0247](https://github.com/Lazurio/LazurioPlatform/blob/25c72bcf6428cdb321d26b8b8d792a526c97c20b/docs/decision-register.md#0247--entry-into-an-environment-and-its-record-normal-service-and-break-glass-entries-and-what-is-not-guaranteed)):
-the network, active membership of the Organization and a grant to the
-Environment or to one of its apps. Your Organization Admin arranges the
-membership and the grant. Where the Environment is reachable only in the
-Organization's tailnet, your device also needs Tailscale and the Organization
-Admin's approval. The transition to this model is not complete, so how a device is
-approved today can still differ between Organizations.
+Lazurio currently uses GitHub for sign-in. Your Organization can assign
+you a Work Environment once you are a member. You still need to sign in.
+Connecting GitHub inside the Environment to work with repositories is a
+[separate step](/en/guide/course/getting-started/).
+
+Ask your Organization Admin for help with membership and access. You need
+access to the network and permission to enter the Environment. If you only
+have access to one app, that does not open the whole Environment. On your
+Organization's tailnet you also need Tailscale and
+[device approval](/en/guide/device-approval/).
 
 Sign in to Lazurio in your own browser. The browser in the right panel of an
 Environment belongs to the Environment, and every agent there shares its

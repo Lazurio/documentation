@@ -4,12 +4,13 @@ description: "Zkontrolujte, co agent uložil, řekněte si o úpravy a rozhodně
 stableId: lazurio-doc-guide-course-review
 locale: cs
 summary: "Zkontrolujte, co agent uložil, řekněte si o úpravy a rozhodněte, kdo změnu publikuje."
-updatedAt: "2026-11-01"
+updatedAt: "2026-12-13"
 reviewedAt: "2026-11-01"
 reviewOwner: Anna Blazickova
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
+  - lazurio-github-identity
   - lazurio-platform-folder-manual
   - lazurio-platform-folder-agent-rules
   - lazurio-onboarding-decision-register
@@ -24,8 +25,10 @@ audience:
 **Co se naučíte:** jak zkontrolovat, co agent uložil, a jak funguje
 Publikace.
 
-Otevřete odkaz z handoffu. Když se stránka neotevře, ověřte, že je
-v prohlížeči přihlášený účet GitHubu, který máte připojený v Začínáme.
+Otevřete odkaz z předání ve vlastním prohlížeči. Pokud se stránka neotevře,
+ověřte, že máte na GitHubu přihlášený vlastní účet s přístupem k repozitáři.
+Agent mohl pull request otevřít pod jiným účtem.
+
 Pull request má popis a na záložce **Files changed** přesnou změnu. Čtěte
 samotnou změnu, ne jen shrnutí od agenta, a ověřte, že:
 
@@ -49,8 +52,9 @@ zahodit. Agent publikuje, jen když mu to dovolíte: volbou **Publikovat vaším
 jménem** v jeho závěrečné otázce, slovem „publikuj“, nebo předem pro úkol či
 celé vlákno. Platí vaše poslední slovo.
 
-Jestli merge smí proběhnout, rozhodují vaše živá práva na GitHubu. Když
-mergovat nesmíte, nebo chcete, aby práci zkontroloval ještě někdo další,
+Účet, který změnu sloučí, k tomu musí mít na GitHubu oprávnění a splnit
+pravidla větve. Vlastní změnu schválit nesmíte. Pokud ji nemůžete sloučit
+nebo chcete, aby práci zkontroloval ještě někdo další,
 zvolte **Požádat jiného Kolegu**: agent tohoto Kolegu požádá o review,
 přiřadí mu pull request a zmíní ho na GitHubu. V Týmovém Prostředí se agent
 místo toho zeptá, komu má změnu předat.

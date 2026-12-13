@@ -4,12 +4,13 @@ description: "Která data může agent použít a jak otestovat skutečná omeze
 stableId: lazurio-doc-data-access-security
 locale: cs
 summary: "Která data může agent použít a jak otestovat skutečná omezení přístupu."
-updatedAt: "2026-12-02"
+updatedAt: "2026-12-13"
 reviewedAt: "2026-10-24"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
+  - lazurio-github-identity
   - lazurio-platform-vault
   - lazurio-buddy-gen4-folder
   - lazurio-user-roles-current
@@ -40,10 +41,14 @@ programu se stejnými právy číst jejich obsah.
 
 ### Uživatel a agent
 
-Task Agent pracuje jménem přihlášeného uživatele a nemá vlastní oprávnění.
-Prompt mu nevytvoří přístup k repozitáři ani ke službě. Text pravidel zároveň
-neodebere schopnost, kterou už proces klienta má: čitelný soubor, aktivní
-relace nebo zpřístupněný přihlašovací údaj mohou být pro klienta použitelné.
+Zadáním úkolu agent přístup nezíská. Musí se držet vašich oprávnění a pokynů.
+Může použít soubory, které smí číst, aktivní relace i účty připojené v Prostředí.
+Nové vlákno účty neoddělí. Pokud ostatní agenti nemají k účtu dosáhnout,
+použijte samostatné Prostředí.
+
+Při odebírání přístupu ověřte aktivní relace, tokeny a SSH klíče.
+Odebráním přístupu do jednoho Prostředí nezrušíte [samostatná oprávnění
+na GitHubu](/cs/github-baseline/).
 
 ### Organizace
 
