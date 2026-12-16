@@ -26,10 +26,10 @@ Pokud potřebujete místo v týmovém plánu, [požádejte Admina Organizace](/c
 
 ## Jak změnit účet
 
-V jednom Prostředí používejte vždy jen jeden účet AI. Nejdřív se u stávajícího poskytovatele odhlaste, potom se přihlaste jiným účtem. Před další prací zkontrolujte přihlášení a otevřete původní chat. Pokud nelze ověřit účet, obraťte se na Admina Organizace.
+V jednom Prostředí můžete být přihlášení ke Claude, Codexu i Antigravity současně. U každého poskytovatele můžete používat jeden účet. Když chcete například vyměnit účet v Codexu, odhlaste se pouze z Codexu a přihlaste se jiným účtem. Před další prací zkontrolujte přihlášení a otevřete původní chat. Pokud nelze ověřit účet, obraťte se na Admina Organizace.
 
 Pro [párování telefonu](/cs/guide/phone-and-computer/) musí být v telefonu a v Codexu stejný účet ChatGPT. Může to být váš osobní účet nebo pracovní účet přidělený přímo vám.
 
 ## Co se zavádí
 
-Lazurio postupně zavádí jednotné pravidlo jednoho přihlášeného účtu pro všechna Prostředí včetně těch s automatizacemi. Cílem je používat výhradně oficiální přihlášení Codexu, Claude Code nebo Antigravity. Nabídka závisí na instalované verzi a na tom, co Organizace povolila.
+Lazurio postupně zavádí pravidlo jednoho účtu u každého povoleného poskytovatele pro všechna Prostředí včetně těch s automatizacemi. Cílem je používat výhradně oficiální přihlášení Codexu, Claude Code nebo Antigravity. Nabídka závisí na instalované verzi a na tom, co Organizace povolila.
