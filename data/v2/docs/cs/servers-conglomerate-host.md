@@ -4,12 +4,13 @@ description: "Konvence pro Organizaci, která provozuje vlastní servery: jména
 stableId: lazurio-doc-servers-conglomerate-host
 locale: cs
 summary: "Jména serverů a Prostředí služeb, jeden IPv4 prefix na Conglomerate Host, správa Vlastníkem Organizace se jmenovitou identitou, přesnými granty a cestou obnovy a dva samostatné výsledky předání Prostředí na serveru."
-updatedAt: "2026-12-13"
+updatedAt: "2026-12-16"
 reviewedAt: "2026-11-02"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
+  - lazurio-direct-sign-in-2026-12-16
   - lazurio-github-identity
   - lazurio-entry-and-access
   - lazurio-decision-register-access-0245-0247
@@ -31,7 +32,7 @@ Kde je níže pravidlo jen konvence, nic ho nekontroluje: nic neuděluje a kvůl
 ## Jména
 
 - **Virtualizační host:** `<org>-proxmox-NN`, například `example-proxmox-01`. `<org>` je krátký štítek, který Vlastník Organizace zvolí jednou. Nemění se, když se změní GitHub login nebo DNS jméno Organizace, takže kdo spravuje víc Organizací, rozliší své hosty v konzoli poskytovatele, v SSH i v tailnetu. Číslování začíná `01` a smí přerůst dvě číslice. Je to konvence.
-- **Prostředí služeb:** každý server Organizace má právě jedno `services-NN` s číslem svého serveru (`<org>-proxmox-01` má `services-01`). Zobrazuje se jako Pracovní Prostředí a je jen pro Adminy Organizace (pro GEN4 to určuje rozhodnutí 0245, zatím nenasazené) a každá služba v něm běží ve vlastním kontejneru. Když mu nestačí výkon, zvětší se; druhé na tomtéž serveru nevzniká (rozhodnutí 0209, rozhodnuté, zatím nenasazené).
+- **Hostitelé služeb a aplikací** mají podle rozhodnutí 0209 a 0239 oddělené úlohy. Na prvním serveru Organizace je pro služby včetně databází určený `containers-01`, pro aplikace `apps-01`. Zavádění zatím není dokončené.
 - **Zařízení lidí v tailnetu:** `<login>-<zařízení>`, například `<login>-macbook`. `<login>` je štítek síťového uživatele člověka: u účtu propojeného s GitHubem jeho GitHub login malými písmeny, zmrazený, takže pozdější přejmenování na GitHubu síťového uživatele nepřejmenuje. `<zařízení>` je krátký štítek zvolený jednou a stejný ve všech tailnetech. Druhý, headless klient na tomtéž zařízení je `<login>-<zařízení>-cli` a Osobní Prostředí na serveru `<login>-personal-vm`. Jméno nastavuje majitel na zařízení samém. Jméno nic neuděluje.
 
 ## Rozsah adres tailnetu

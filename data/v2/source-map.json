@@ -1573,6 +1573,16 @@
       "reviewDueAt": "2026-12-17"
     },
     {
+      "id": "lazurio-direct-sign-in-2026-12-16",
+      "title": "Direct account sign-in, pairing and separate application and container hosts (0181, 0201, 0209, 0215, 0229, 0239). Approved target, rollout pending.",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/41ea11cc229d892568c9e3d4c48fc1203d6ebc19/docs/decision-register.md",
+      "reviewOwner": "Matej Suchanek",
+      "reviewedAt": "2026-12-16",
+      "reviewDueAt": "2027-01-15"
+    },
+    {
       "id": "lazurio-decision-register-admin-ai",
       "title": "Lazurio decision register (main of 2026-11-17): the AI source of a Work Environment (0229, amended by 0245 on 2026-11-14), ChatGPT pairing (0215, amended by 0240 on 2026-11-12) and the retired public-DNS mode that only the reference Organization still runs (0213); 0228 and 0192 are superseded by 0245 to 0247",
       "publisher": "Lazurio",

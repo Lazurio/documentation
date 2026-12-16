@@ -4,12 +4,13 @@ description: "Connect AI and GitHub and download your Organization, in this orde
 stableId: lazurio-doc-guide-course-getting-started
 locale: en
 summary: "Connect AI and GitHub and download your Organization, in this order."
-updatedAt: "2026-11-17"
+updatedAt: "2026-12-16"
 reviewedAt: "2026-11-01"
 reviewOwner: Anna Blazickova
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
+  - lazurio-direct-sign-in-2026-12-16
   - lazurio-onboarding-decision-register
   - lazurio-platform-getting-started
   - lazurio-platform-launchpad-texts
@@ -35,11 +36,9 @@ While a required step is missing, the header of the left column shows
 
 The required steps go in this order:
 
-1. **Connect AI.** Sign in with your ChatGPT or Claude account, or with both.
+1. **Connect AI.** [Sign in](/en/guide/ai-source/) with your ChatGPT or Claude account.
    On an Environment on a server, the sign-in page opens in the browser in the
-   right panel; passkeys and your computer's password manager do not work
-   there. If your Organization provides AI, the step says **Provided by your
-   Organization.**
+   right panel. Your computer’s passkeys and password manager do not work there.
 2. **GitHub.** **Connect** becomes available once AI is connected. Confirm the
    one-time code on github.com with the GitHub account that has access to your
    Organization.

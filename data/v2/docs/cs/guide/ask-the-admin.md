@@ -4,12 +4,13 @@ description: "Co ve vaší Organizaci dělá jen Admin Organizace, jak ho dnes p
 stableId: lazurio-doc-guide-ask-the-admin
 locale: cs
 summary: "Co ve vaší Organizaci dělá jen Admin Organizace, jak ho dnes požádat a co do žádosti patří a co nikdy."
-updatedAt: "2026-11-26"
+updatedAt: "2026-12-16"
 reviewedAt: "2026-11-05"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
+  - lazurio-direct-sign-in-2026-12-16
   - lazurio-decision-register-access-0245-0247
   - lazurio-decision-register-admin-ai
   - lazurio-decision-0230-request
@@ -27,8 +28,7 @@ Některé věci ve vaší Organizaci dělá jen Admin Organizace. Požádejte ho
 
 ## Co dělá jen Admin Organizace
 
-- Přesouvá vaše Prostředí mezi AI poolem Organizace a vaším vlastním účtem
-  ([Odkud bere vaše Prostředí AI](/cs/guide/ai-source/)).
+- Přiděluje místa v týmovém plánu AI. [K účtu se přihlásíte sami](/cs/guide/ai-source/).
 - Schvaluje a odebírá zařízení ([Schválení zařízení](/cs/guide/device-approval/)).
 - Zařizuje nové Prostředí nebo víc paměti či disku.
 - Zakládá v Organizaci nový modul podle vámi potvrzeného popisu
@@ -39,9 +39,9 @@ Některé věci ve vaší Organizaci dělá jen Admin Organizace. Požádejte ho
 - Připojuje Integraci pro celou Organizaci, třeba sdílenou schránku.
 - Mění server.
 
-Co zvládnete sami, najdete v Nastavení: například přihlášení AI mimo pool,
-vyzkoušení [experimentálního párování telefonu](/cs/guide/phone-and-computer/#telefon) tam, kde ho Připojení nabízí, nebo připojení vlastních
-Integrací.
+V Nastavení se můžete sami přihlásit k AI, vyzkoušet
+[experimentální párování telefonu](/cs/guide/phone-and-computer/#telefon) tam, kde ho Připojení nabízí, nebo připojit vlastní
+Integrace.
 
 ## Jak požádat dnes
 
@@ -98,7 +98,7 @@ zatím nenasazené). Názvy rolí určuje
 Podle rozhodnutí 0230 budete Admina Organizace žádat přímo v Lazuriu. Žádost podáte tam,
 kde se věc ukazuje, a dostane se ke všem Adminům Organizace v Přehledu
 Organizace. Uvidíte, v jakém je stavu, a dokud čeká, můžete ji stáhnout.
-Prvním případem je zdroj AI v Začínáme (rozhodnutí 0229). Dokud Lazurio
+Dokud Lazurio
 žádosti neumí, platí cesty popsané výš.
 
 ## Pro Admina Organizace

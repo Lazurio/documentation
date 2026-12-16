@@ -4,12 +4,13 @@ description: "How people, devices, Environments, Organizations, modules and outs
 stableId: lazurio-doc-architecture
 locale: en
 summary: "How people, devices, Environments, Organizations, modules and outside services fit together, what goes to GitHub and where a module keeps its data."
-updatedAt: "2026-11-29"
+updatedAt: "2026-12-16"
 reviewedAt: "2026-11-05"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
+  - lazurio-direct-sign-in-2026-12-16
   - lazurio-decision-register-access-0245-0247
   - lazurio-platform-module-standard
   - lazurio-platform-module-standard-v0-1-20
@@ -90,13 +91,8 @@ A module can have no app at all. An Organization's module is a private repositor
 - **The vault** holds secrets. Each Environment has its own vault identity, and
   values never go into chat, Git, logs or pull requests (decisions 0193, 0198
   and 0203).
-- **The AI provider** runs the models. [Where your AI comes
-  from](/en/guide/ai-source/) describes the two sources.
-- **Server services** run on one services Machine on each Organization server,
-  with one container per service. Only Organization Admins enter them; an
-  Organization Owner who is not also an Organization Admin does not (decisions
-  0209 and 0245). Their
-  status is decided, not yet deployed.
+- **The AI provider** runs the models. [Sign in directly](/en/guide/ai-source/) with your account.
+- **Server services** are moving to a dedicated container host. The approved design gives each service its own container and allows only Organization Admins to enter (decisions 0209 and 0245). Rollout is pending.
 
 ## One source, synchronized copies
 
