@@ -1987,7 +1987,7 @@
       "title": "Decision 0249 and its addenda on app versions and data access",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/7bfa810bebbb3ccc20689b9af81a68c36fb04727/docs/decision-register.md#L1536-L1547",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/46eec57e5b73fa2abd78780048215869fa0d5de6/docs/decision-register.md#L1624-L1628",
       "reviewOwner": "Matej Suchanek",
       "reviewedAt": "2026-12-17",
       "reviewDueAt": "2027-01-17"
@@ -1997,7 +1997,7 @@
       "title": "Decision 0248 on frames for shared and other people’s Environments",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/7bfa810bebbb3ccc20689b9af81a68c36fb04727/docs/decision-register.md#L1463-L1465",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/46eec57e5b73fa2abd78780048215869fa0d5de6/docs/decision-register.md#L1463-L1467",
       "reviewOwner": "Matej Suchanek",
       "reviewedAt": "2026-12-17",
       "reviewDueAt": "2027-01-17"
