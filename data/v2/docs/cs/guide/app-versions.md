@@ -13,6 +13,8 @@ sourceRefs:
   - lazurio-decision-0249-app-versions
   - lazurio-decision-0248-frame
   - lazurio-platform-version-frame
+  - lazurio-platform-version-toolbar
+  - lazurio-platform-version-guide
   - lazurio-platform-apps-tile
   - lazurio-platform-module-page
   - lazurio-platform-module-data-mounts
@@ -32,7 +34,8 @@ ověřte si u člověka, který vám náhled poslal, že používáte zkušební
 
 ## Jak poznám, kde jsem?
 
-Podívejte se na štítek nahoře uprostřed okna.
+Štítek hledejte u horního okraje aplikace. V panelu i v samostatném okně
+prohlížeče Prostředí může být také vedle adresy.
 
 - **STAGING** má plný rámeček. Můžete si tu vyzkoušet změny v aplikaci.
 - **DEV** má přerušovaný rámeček. Agent na změně ještě pracuje a některé
@@ -45,15 +48,18 @@ i kolegům. Pokud si nejste jistí, kde změnu uložit, vraťte se do **Apps**.
 Máte-li přístup k PROD, otevře ji dlaždice aplikace. Jinak si u správce
 aplikace ověřte, kterou verzi máte používat.
 
+## Co otevře otazník u verze?
+
+V liště prohlížeče Prostředí otevře **?** tuto stránku v nové záložce.
+Přímo v aplikaci se nejdřív zobrazí krátké vysvětlení, pokud je tam
+průvodce k dispozici. V posledním kroku najdete odkaz **Dokumentace**.
+Bez průvodce se rovnou otevře tato stránka.
+
 ## Co znamená barva rámečku?
 
 Červený rámeček se jménem člověka označuje jeho Prostředí. Modrý rámeček
 s názvem Týmového Prostředí uvidíte, když ho sdílíte s kolegy. Barva sama
 o sobě vám neřekne, kam se změny uloží.
-
-Pokud vedle STAGING nebo DEV vidíte **?**, otevře krátké vysvětlení. V posledním
-kroku najdete odkaz **Dokumentace**. Kde průvodce není k dispozici, otevře
-otazník rovnou tuto stránku v nové záložce.
 
 ## Když aplikaci stavíte
 

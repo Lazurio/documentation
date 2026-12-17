@@ -13,6 +13,8 @@ sourceRefs:
   - lazurio-decision-0249-app-versions
   - lazurio-decision-0248-frame
   - lazurio-platform-version-frame
+  - lazurio-platform-version-toolbar
+  - lazurio-platform-version-guide
   - lazurio-platform-apps-tile
   - lazurio-platform-module-page
   - lazurio-platform-module-data-mounts
@@ -32,7 +34,8 @@ who sent you the preview to confirm that you’re using test data.
 
 ## How can I tell which version I’m using?
 
-Look for a label at the top centre of the window.
+Look for a label at the top of the app. In the Environment browser, it may
+also appear next to the address, both in the panel and in a separate window.
 
 - **STAGING** has a solid frame. You can try out changes to the app here.
 - **DEV** has a dashed frame. An agent is still working on a change and
@@ -45,15 +48,18 @@ may see the new date too. If you’re unsure where to save a change, go back
 to **Apps**. The app’s tile opens PROD if you have access to it. Otherwise,
 ask the app’s administrator which version to use.
 
+## What does the question mark next to the version open?
+
+In the Environment browser toolbar, **?** opens this page in a new tab.
+In the app itself, you’ll see a short guide first if one is available.
+The last step has a **Documentation** link. Without the guide, the question
+mark opens this page directly.
+
 ## What does the frame colour mean?
 
 A red frame with someone’s name means you’re in that person’s Environment.
 A blue frame with a Team Environment’s name means you share it with
 colleagues. The colour alone can’t tell you where your changes will be saved.
-
-If you see a **?** next to STAGING or DEV, it opens a short guide. The last step
-has a **Documentation** link. If the guide is unavailable, the question
-mark opens this page directly in a new tab.
 
 ## If you build the app
 
