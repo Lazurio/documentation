@@ -2003,6 +2003,26 @@
       "reviewDueAt": "2027-01-17"
     },
     {
+      "id": "lazurio-platform-version-toolbar",
+      "title": "How the Environment browser links a visible version to the guide",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/6b3cd53ea673507cdb958de60424e0d4b42ad503/src/browser/people/client.ts",
+      "reviewOwner": "Matej Suchanek",
+      "reviewedAt": "2026-12-17",
+      "reviewDueAt": "2027-01-17"
+    },
+    {
+      "id": "lazurio-platform-version-guide",
+      "title": "How the app opens its guide or follows the documentation link",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/6b3cd53ea673507cdb958de60424e0d4b42ad503/src/shell/elements.ts",
+      "reviewOwner": "Matej Suchanek",
+      "reviewedAt": "2026-12-17",
+      "reviewDueAt": "2027-01-17"
+    },
+    {
       "id": "lazurio-platform-version-frame",
       "title": "How the shell labels DEV and STAGING and leaves PROD unframed",
       "publisher": "Lazurio",
