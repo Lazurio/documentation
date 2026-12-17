@@ -1,11 +1,11 @@
 ---
 title: "Verze aplikace: DEV, STAGING a PROD"
-description: "Co znamená rámeček se štítkem DEV nebo STAGING, čím se liší od Aplikace vaší Organizace a s jakými daty která verze pracuje."
+description: "Kterou verzi otevřít pro běžnou práci, jak poznat STAGING a DEV a kdy můžete změnit skutečná data."
 stableId: lazurio-doc-guide-app-versions
 locale: cs
-summary: "Co znamená rámeček se štítkem DEV nebo STAGING, čím se liší od Aplikace vaší Organizace a s jakými daty která verze pracuje."
-updatedAt: "2026-12-07"
-reviewedAt: "2026-12-07"
+summary: "Kterou verzi otevřít pro běžnou práci, jak poznat STAGING a DEV a kdy můžete změnit skutečná data."
+updatedAt: "2026-12-17"
+reviewedAt: "2026-12-17"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
 trustCritical: true
@@ -13,66 +13,55 @@ sourceRefs:
   - lazurio-decision-0249-app-versions
   - lazurio-decision-0248-frame
   - lazurio-platform-version-frame
+  - lazurio-platform-apps-tile
+  - lazurio-platform-module-page
+  - lazurio-platform-module-data-mounts
+  - lazurio-platform-preview-data
 audience:
   - builder
   - decision-maker
   - agent
 ---
 
-**Rámeček se štítkem DEV nebo STAGING říká, že nemáte před sebou Aplikaci,
-kterou používá vaše Organizace, ale verzi modulu z Prostředí.** Slouží těm,
-kdo modul staví, a jejich agentům, aby si změnu vyzkoušeli dřív, než ji
-dostanou ostatní.
+**Pro běžnou práci otevřete PROD, pokud ji máte k dispozici.** Když v ní
+něco uložíte, měníte skutečná data. **I ve STAGING a DEV můžete změnit
+skutečná data.** Chcete si něco jen vyzkoušet? Než změnu uložíte,
+ověřte si u člověka, který vám náhled poslal, že používáte zkušební data.
 
-## Tři verze jedné aplikace
+## Jak poznám, kde jsem?
 
-- **PROD – Aplikace vaší Organizace, bez rámečku.** Běží na její vlastní
-  adrese a patří Organizaci, ne žádnému Prostředí. Otevírají ji lidé, kterým
-  Admin Organizace dal přístup, svým účtem Lazurio a bez Prostředí.
-- **STAGING – plný modrý rámeček.** Běží ve vašem Prostředí. Je to poslední
-  schválená podoba modulu a patří tomu Prostředí, ve kterém běží. Otevře ji
-  dlaždice modulu v Aplikacích. Když už modul má Aplikaci, do které máte
-  přístup, dlaždice otevře Aplikaci a STAGING najdete v nabídce dlaždice jako
-  „Verze z tohoto Pracovního Prostředí“.
-- **DEV – čárkovaný modrý rámeček.** Rozpracovaná změna jednoho agenta, která
-  ještě není schválená. V Prostředí na serveru se otevře jen v prohlížeči
-  Prostředí, do kterého se díváte přes pohled, který vám pošle agent. Když
-  Lazurio běží na vašem počítači, otevře se v jeho prohlížeči.
+Podívejte se na štítek nahoře uprostřed okna.
 
-Otazník ve štítku otevře krátké vysvětlení přímo v Lazuriu a z jeho
-posledního kroku pokračujete sem.
+- **STAGING** má plný rámeček. Můžete si tu vyzkoušet změny v aplikaci.
+- **DEV** má přerušovaný rámeček. Agent na změně ještě pracuje a některé
+  části aplikace nemusí fungovat.
+- **PROD** nemá rámeček. Bez rámečku ale může být i jiná verze. Když
+  aplikace nemá PROD, rámeček STAGING se nezobrazuje.
 
-## S jakými daty která verze pracuje
+Třeba když v náhledu změníte termín zakázky, může se nový termín ukázat
+i kolegům. Pokud si nejste jistí, kde změnu uložit, vraťte se do **Apps**.
+Máte-li přístup k PROD, otevře ji dlaždice aplikace. Jinak si u správce
+aplikace ověřte, kterou verzi máte používat.
 
-To je pro každodenní práci nejdůležitější rozdíl.
+## Co znamená barva rámečku?
 
-- **PROD** pracuje s ostrými daty. Co v ní uložíte, vidí všichni, kdo
-  Aplikaci používají.
-- **STAGING a DEV v Prostředí** pracují dnes se skutečnými daty modulu,
-  stejně jako dosud. Co v nich změníte, je skutečná změna. U modulů, kde
-  změny dat čekají na publikaci, se projeví až po ní.
-- **Zkušební kopie dat se teprve staví** (prosinec 2026). Až ukládání ostrých
-  dat převezme Aplikace modulu, dostane STAGING ve vašem Prostředí vlastní
-  kopii dat. Co v ní zkusíte, do ostrých dat nepřejde a kolegové to
-  neuvidí. Do ostrých dat se změna dostane jen přes Aplikaci.
+Červený rámeček se jménem člověka označuje jeho Prostředí. Modrý rámeček
+s názvem Týmového Prostředí uvidíte, když ho sdílíte s kolegy. Barva sama
+o sobě vám neřekne, kam se změny uloží.
 
-## Kdy rámeček uvidíte
+Pokud vedle STAGING nebo DEV vidíte **?**, otevře krátké vysvětlení. V posledním
+kroku najdete odkaz **Dokumentace**. Kde průvodce není k dispozici, otevře
+otazník rovnou tuto stránku v nové záložce.
 
-- **Štítek STAGING** má smysl jen tam, kde se dvě verze dají splést.
-  Rozhodnuto je, že se ukáže až u modulu, jehož Aplikace už ukládá ostrá
-  data, a jen nad ověřenou zkušební kopií. Modul, který vznikl nedávno a
-  Aplikaci zatím nemá, ho mít nebude. **Tato změna se teprve staví;** do té
-  doby vidí štítek STAGING každá aplikace modulu otevřená v Prostředí.
-- **Štítek DEV** vidíte vždy, když agent ukazuje rozpracovanou změnu.
-- **Osobní modul** nemá PROD. Běží jen ve vašem Osobním Prostředí.
+## Když aplikaci stavíte
 
-## Červený a modrý rámeček podle Prostředí
+PROD je vydaná aplikace vaší Organizace. STAGING běží v konkrétním Prostředí
+z hlavní větve modulu. Pokud dlaždice otevírá PROD a verze z Prostředí je
+dostupná, najdete ji v nabídce dlaždice. V Pracovním Prostředí se volba
+jmenuje **Verze z tohoto Pracovního Prostředí**.
 
-Rámeček také říká, čí Prostředí máte otevřené, a to i bez štítku verze:
+DEV je náhled rozpracované změny. V Prostředí na serveru vám ho agent ukáže
+v prohlížeči Prostředí. Na vašem počítači ho otevře v místním prohlížeči.
+Před zkoušením zápisu ověřte, ke kterým datům je náhled připojený.
 
-- **Červený** rámeček se jménem: díváte se do Prostředí jiného člověka.
-- **Modrý** rámeček se jménem: díváte se do sdíleného Prostředí, třeba do
-  Týmového Prostředí.
-- **Bez rámečku:** jste ve svém vlastním Prostředí.
-
-Související: [Moduly](/cs/guide/modules/).
+Více o tom, jak aplikace vzniká, najdete na stránce [Moduly](/cs/guide/modules/).
