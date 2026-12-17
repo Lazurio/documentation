@@ -17,6 +17,8 @@ sourceRefs:
   - lazurio-platform-module-page
   - lazurio-platform-module-data-mounts
   - lazurio-platform-preview-data
+  - lazurio-module-kit-data-writer
+  - lazurio-platform-module-save
 audience:
   - builder
   - decision-maker
