@@ -4,13 +4,14 @@ description: "Devět krátkých lekcí od prvního přihlášení po první úko
 stableId: lazurio-doc-guide-course
 locale: cs
 summary: "Devět krátkých lekcí od prvního přihlášení po první úkol, který agent uloží a vy zkontrolujete."
-updatedAt: "2026-12-16"
+updatedAt: "2026-12-17"
 reviewedAt: "2026-11-01"
 reviewOwner: Anna Blazickova
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
   - lazurio-direct-sign-in-2026-12-16
+  - lazurio-ai-provider-rows-2026-12-17
   - lazurio-onboarding-decision-register
   - lazurio-platform-launchpad-texts
   - lazurio-platform-folder-agent-rules
@@ -34,7 +35,7 @@ Budete potřebovat:
 - **Tailscale na schváleném zařízení**, pokud jsou Prostředí vaší Organizace
   dostupná jen v jejím tailnetu. Tailnet je výchozí cesta; viz
   [Připojení k Prostředí přes Tailscale](/cs/guide/tailscale/).
-- **Účet ChatGPT nebo Claude**, osobní nebo přidělený v týmovém plánu.
+- Pokud vás **Začínáme** vyzve k přihlášení, připravte si **účet ChatGPT nebo Claude**, osobní nebo přidělený v týmovém plánu. Kde vidíte **Zajišťuje vaše Organizace.**, [přihlášení přeskočte](/cs/guide/ai-source/).
 - **Účet na GitHubu** s přístupem k repozitářům vaší Organizace.
 
 ## Lekce

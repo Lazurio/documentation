@@ -4,13 +4,14 @@ description: "Připojte AI a GitHub a stáhněte svou Organizaci, v tomto pořad
 stableId: lazurio-doc-guide-course-getting-started
 locale: cs
 summary: "Připojte AI a GitHub a stáhněte svou Organizaci, v tomto pořadí."
-updatedAt: "2026-12-16"
+updatedAt: "2026-12-17"
 reviewedAt: "2026-11-01"
 reviewOwner: Anna Blazickova
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
   - lazurio-direct-sign-in-2026-12-16
+  - lazurio-ai-provider-rows-2026-12-17
   - lazurio-onboarding-decision-register
   - lazurio-platform-getting-started
   - lazurio-platform-launchpad-texts
@@ -36,7 +37,7 @@ Dokud některý povinný krok chybí, ukazuje hlavička levého sloupce
 
 Povinné kroky jdou v tomto pořadí:
 
-1. **Připojit AI.** [Přihlaste se](/cs/guide/ai-source/) účtem ChatGPT nebo Claude.
+1. **Připojit AI.** Zkontrolujte řádek vybraného poskytovatele. Pokud vidíte **Zajišťuje vaše Organizace.**, přihlášení u něj přeskočte. Pokud se nabízí **Přihlásit ChatGPT** nebo **Přihlásit Claude**, [přihlaste se svým účtem](/cs/guide/ai-source/). Při nejasném stavu se nejprve obraťte na Admina.
    V Prostředí na serveru se přihlašovací stránka otevře v prohlížeči
    v pravém panelu. Přístupové klíče (passkeys) ani správce hesel vašeho
    počítače v něm nefungují.

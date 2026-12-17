@@ -4,13 +4,14 @@ description: "Jak do sebe zapadají lidé, zařízení, Prostředí, Organizace,
 stableId: lazurio-doc-architecture
 locale: cs
 summary: "Jak do sebe zapadají lidé, zařízení, Prostředí, Organizace, moduly a služby okolo, co jde na GitHub a kde má modul data."
-updatedAt: "2026-12-16"
+updatedAt: "2026-12-17"
 reviewedAt: "2026-11-05"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
   - lazurio-direct-sign-in-2026-12-16
+  - lazurio-ai-provider-rows-2026-12-17
   - lazurio-decision-register-access-0245-0247
   - lazurio-platform-module-standard
   - lazurio-platform-module-standard-v0-1-20
@@ -90,7 +91,7 @@ Modul nemusí mít aplikaci vůbec. Modul Organizace je soukromý repozitář
 - **Trezor** drží tajné údaje. Každé Prostředí má v trezoru vlastní identitu
   a hodnoty nikdy nejdou do chatu, Gitu, logů ani pull requestů (rozhodnutí
   0193, 0198 a 0203).
-- **Poskytovatel AI** provozuje modely. [Přihlaste se přímo](/cs/guide/ai-source/) svým účtem.
+- **Poskytovatel AI** provozuje modely. [Zjistěte, zda se máte přihlásit vlastním účtem](/cs/guide/ai-source/).
 - **Služby serveru** mají podle schváleného návrhu běžet na samostatném hostiteli kontejnerů. Každá služba má vlastní kontejner. Přístup mají jen Admini Organizace (rozhodnutí 0209 a 0245). Zavádění zatím není dokončeno.
 
 ## Jeden zdroj, synchronizované kopie

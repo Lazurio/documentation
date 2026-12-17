@@ -4,13 +4,14 @@ description: "Co ve vaší Organizaci dělá jen Admin Organizace, jak ho dnes p
 stableId: lazurio-doc-guide-ask-the-admin
 locale: cs
 summary: "Co ve vaší Organizaci dělá jen Admin Organizace, jak ho dnes požádat a co do žádosti patří a co nikdy."
-updatedAt: "2026-12-16"
+updatedAt: "2026-12-17"
 reviewedAt: "2026-11-05"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
   - lazurio-direct-sign-in-2026-12-16
+  - lazurio-ai-provider-rows-2026-12-17
   - lazurio-decision-register-access-0245-0247
   - lazurio-decision-register-admin-ai
   - lazurio-decision-0230-request
@@ -28,7 +29,7 @@ Některé věci ve vaší Organizaci dělá jen Admin Organizace. Požádejte ho
 
 ## Co dělá jen Admin Organizace
 
-- Přiděluje místa v týmovém plánu AI. [K účtu se přihlásíte sami](/cs/guide/ai-source/).
+- Přiděluje místa v týmovém plánu AI. Pokud u poskytovatele vidíte **Zajišťuje vaše Organizace.**, domluvte s Adminem, kdy můžete přejít na vlastní účet. Po jeho potvrzení zkontrolujte [stav přihlášení](/cs/guide/ai-source/).
 - Schvaluje a odebírá zařízení ([Schválení zařízení](/cs/guide/device-approval/)).
 - Zařizuje nové Prostředí nebo víc paměti či disku.
 - Zakládá v Organizaci nový modul podle vámi potvrzeného popisu
@@ -39,7 +40,7 @@ Některé věci ve vaší Organizaci dělá jen Admin Organizace. Požádejte ho
 - Připojuje Integraci pro celou Organizaci, třeba sdílenou schránku.
 - Mění server.
 
-V Nastavení se můžete sami přihlásit k AI, vyzkoušet
+V Nastavení se můžete sami přihlásit k AI, pokud to řádek poskytovatele nabízí. Můžete také vyzkoušet
 [experimentální párování telefonu](/cs/guide/phone-and-computer/#telefon) tam, kde ho Připojení nabízí, nebo připojit vlastní
 Integrace.
 

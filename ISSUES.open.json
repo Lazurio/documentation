@@ -2,6 +2,24 @@
   "schema": "workspace-issues.v1",
   "issues": [
     {
+      "id": "issue-2026-12-17-001",
+      "title": "Make manual sign-out available for each supported provider in Getting started",
+      "status": "open",
+      "severity": "medium",
+      "owner": "matejsuchanek",
+      "created_at": "2026-12-17",
+      "updated_at": "2026-12-17",
+      "question": "Which released versions let readers sign out of Codex or Claude and verify the result before changing accounts?",
+      "impact": "The current screen can offer Sign in another account without a separate sign-out step. Readers cannot confirm that the previous account is disconnected before a switch.",
+      "options": [
+        "Ship the provider-specific Sign out button from https://github.com/Lazurio/LazurioPlatform/pull/1627 and enable sign-in only after confirming sign-out. Verify both locales and confirm the other providers stay signed in.",
+        "Until rollout, keep the guide conditional on the visible provider row and direct readers to their Admin or Lazurio support when the control is missing."
+      ],
+      "decision_needed_for": [
+        "guide/ai-source in Czech and English before describing manual switching as generally available"
+      ]
+    },
+    {
       "id": "issue-2026-11-06-001",
       "title": "Test the Modules video on a real iPhone and Mac",
       "status": "open",
