@@ -1577,7 +1577,7 @@
       "title": "Direct account sign-in, pairing and separate application and container hosts (0181, 0201, 0209, 0215, 0229, 0239). Approved target, rollout pending.",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/41ea11cc229d892568c9e3d4c48fc1203d6ebc19/docs/decision-register.md",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/030e7ac4b2558644e142589ff26c1cee54124c90/docs/decision-register.md",
       "reviewOwner": "Matej Suchanek",
       "reviewedAt": "2026-12-16",
       "reviewDueAt": "2027-01-15"
