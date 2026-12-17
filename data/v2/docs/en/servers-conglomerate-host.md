@@ -4,12 +4,13 @@ description: "Conventions for an Organization that runs its own servers: names, 
 stableId: lazurio-doc-servers-conglomerate-host
 locale: en
 summary: "Server and services names, one IPv4 prefix per Conglomerate Host, the Organization Owner's administration path with named identities, exact grants and a recovery route, and the two separate outcomes of handing over a Remote Environment."
-updatedAt: "2026-12-13"
+updatedAt: "2026-12-16"
 reviewedAt: "2026-11-02"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
+  - lazurio-direct-sign-in-2026-12-16
   - lazurio-github-identity
   - lazurio-entry-and-access
   - lazurio-decision-register-access-0245-0247
@@ -31,7 +32,7 @@ Where a rule below is a convention, nothing checks it: it grants nothing, and ex
 ## Names
 
 - **Virtualization host:** `<org>-proxmox-NN`, for example `example-proxmox-01`. `<org>` is a short label the Organization Owner chooses once. It does not change when the Organization's GitHub login or DNS name changes, so whoever administers several Organizations can tell their hosts apart in the provider's console, in SSH and in the tailnet. Numbering starts at `01` and may grow past two digits. This is a convention.
-- **Services Environment:** each server of an Organization has exactly one `services-NN`, numbered after its server (`<org>-proxmox-01` has `services-01`). It appears as a Work Environment and is for Organization Admins only (decided for GEN4 in decision 0245, not yet deployed), and each service runs in its own container. When it runs short of capacity it grows; a second one on the same server is not created (decision 0209, decided, not yet deployed).
+- **Service and application hosts** have separate roles under decisions 0209 and 0239. On the Organization’s first server, the design assigns services including databases to `containers-01` and applications to `apps-01`. Rollout is pending.
 - **People's devices in the tailnet:** `<login>-<device>`, for example `<login>-macbook`. `<login>` is the label of the person's network user: for an account linked to GitHub, their GitHub login in lowercase, frozen, so a later rename on GitHub does not rename the network user. `<device>` is a short label chosen once and used in every tailnet. A second, headless client on the same device is `<login>-<device>-cli`, and a person's hosted Personal Environment is `<login>-personal-vm`. The owner sets the name on the device itself. The name grants nothing.
 
 ## The tailnet's address range

@@ -1573,6 +1573,36 @@
       "reviewDueAt": "2026-12-17"
     },
     {
+      "id": "lazurio-direct-sign-in-2026-12-16",
+      "title": "Direct account sign-in, pairing and separate application and container hosts (0181, 0201, 0209, 0215, 0229, 0239). Approved target, rollout pending.",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/030e7ac4b2558644e142589ff26c1cee54124c90/docs/decision-register.md",
+      "reviewOwner": "Matej Suchanek",
+      "reviewedAt": "2026-12-16",
+      "reviewDueAt": "2027-01-15"
+    },
+    {
+      "id": "lazurio-ai-provider-rows-2026-12-17",
+      "title": "Getting started shows the current access and sign-in options for each AI provider.",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/7bfa810bebbb3ccc20689b9af81a68c36fb04727/src/launchpad/start-view.ts#L217-L264",
+      "reviewOwner": "Matej Suchanek",
+      "reviewedAt": "2026-12-17",
+      "reviewDueAt": "2027-01-16"
+    },
+    {
+      "id": "lazurio-provider-sign-out-proposal",
+      "title": "Proposed sign-out control for Codex and Claude in Getting started. Rollout pending.",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/14d6cf8e81e2b3eb8d5c1b329ee2a1f2cb84a4ef/src/launchpad/start-view.ts#L220-L274",
+      "reviewOwner": "Matej Suchanek",
+      "reviewedAt": "2026-12-17",
+      "reviewDueAt": "2027-01-16"
+    },
+    {
       "id": "lazurio-decision-register-admin-ai",
       "title": "Lazurio decision register (main of 2026-11-17): the AI source of a Work Environment (0229, amended by 0245 on 2026-11-14), ChatGPT pairing (0215, amended by 0240 on 2026-11-12) and the retired public-DNS mode that only the reference Organization still runs (0213); 0228 and 0192 are superseded by 0245 to 0247",
       "publisher": "Lazurio",

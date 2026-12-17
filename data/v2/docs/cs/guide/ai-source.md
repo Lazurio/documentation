@@ -1,15 +1,18 @@
 ---
-title: "Odkud bere vaše Prostředí AI"
-description: "AI pool Organizace, nebo váš vlastní účet ChatGPT: kde uvidíte, který zdroj Prostředí používá, kdo ho přepíná a co přepnutí přeruší."
+title: "Jak se přihlásit k AI"
+description: "Kde ověříte přihlášení k AI, kdy můžete ručně změnit účet a kdy požádat o místo v týmovém plánu."
 stableId: lazurio-doc-guide-ai-source
 locale: cs
-summary: "AI pool Organizace, nebo váš vlastní účet ChatGPT: kde uvidíte, který zdroj Prostředí používá, kdo ho přepíná a co přepnutí přeruší."
-updatedAt: "2026-11-25"
+summary: "Kde ověříte přihlášení k AI, kdy můžete ručně změnit účet a kdy požádat o místo v týmovém plánu."
+updatedAt: "2026-12-17"
 reviewedAt: "2026-11-05"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
+  - lazurio-direct-sign-in-2026-12-16
+  - lazurio-ai-provider-rows-2026-12-17
+  - lazurio-provider-sign-out-proposal
   - lazurio-decision-register-admin-ai
   - lazurio-platform-launchpad-texts-pairing
 audience:
@@ -19,61 +22,30 @@ audience:
   - agent
 ---
 
-Agenti ve vašem Prostředí potřebují AI: Codex a podle vaší volby i Claude
-Code. Odkud ji Prostředí bere, ukazuje **Nastavení → Začínáme → Připojit AI**.
+Otevřete **Nastavení → Začínáme → Připojit AI**. Podívejte se na řádek poskytovatele, kterého chcete použít. Codex a Claude mohou mít v témže Prostředí různý stav.
 
-## Dva zdroje
+Když je stav nejasný nebo je přístup omezený, nastavení ponechte beze změny. Před přihlášením požádejte o pomoc Admina nebo podporu Lazuria.
 
-V Osobním Prostředí se vždy přihlašujete vlastním účtem.
+- **Zajišťuje vaše Organizace.** U tohoto poskytovatele přihlášení přeskočte. Pokud už máte přístup, můžete pokračovat v práci. Chcete-li používat vlastní účet, [domluvte se s Adminem Organizace](/cs/guide/ask-the-admin/) na změně. Předem si uložte práci, protože restart může přerušit otevřené chaty. Až Admin potvrdí dokončení změny, znovu zkontrolujte řádek poskytovatele.
+- **Přihlásit ChatGPT** nebo **Přihlásit Claude**. Pokud se tlačítko nabízí, vyberte ho a dokončete přihlášení u poskytovatele. Pro Codex použijte účet ChatGPT přidělený přímo vám nebo svůj osobní účet. Pro Claude Code použijte svůj účet Claude. Vraťte se do **Připojit AI** a zkontrolujte zobrazený účet.
+- **Připojeno**. Pokud vidíte požadovaný účet, můžete začít pracovat.
 
-Pracovní Prostředí na serveru, kde Organizace provozuje AI pool, bere AI
-z jednoho ze dvou zdrojů:
+Pokud máte povolené **Antigravity** a na jeho řádku vidíte **Otevřít Lazurio Chat**, vyberte toto tlačítko. V Chatu otevřete **Nastavení → Poskytovatelé → Antigravity**. Pokud volba chybí, požádejte o pomoc Admina nebo podporu Lazuria.
 
-| Zdroj | Co to znamená | Co ukazuje Připojit AI |
-| --- | --- | --- |
-| **AI pool Organizace** | Agenti používají předplatné, které Organizace přihlásila jednou za všechny. Sami nic nepřihlašujete. | **Zajišťuje vaše Organizace.** |
-| **Váš vlastní účet** | Přihlásíte se svým účtem ChatGPT, pracovním místem v ChatGPT Business vaší Organizace nebo osobním účtem, a pokud chcete, i účtem Claude. | **Připojeno:** s vaším účtem |
+Pokud potřebujete místo v týmovém plánu, [požádejte Admina Organizace](/cs/guide/ask-the-admin/). Heslo ani přihlašovací kód nikomu neposílejte.
 
-Organizace může oba zdroje kombinovat a lidi přesouvat po jednom, oběma
-směry ([rozhodnutí 0229](https://github.com/Lazurio/LazurioPlatform/blob/7db84856de0181645884f18893aa9579804c20eb/docs/decision-register.md#0229--the-organization-admin-sets-where-each-work-environment-takes-its-ai-from)).
+## Jak změnit účet v Codexu nebo Claude
 
-## Co uděláte sami
+K 17. prosinci 2026 je samostatné tlačítko **Odhlásit** v části [Začínáme](/cs/guide/course/getting-started/) zatím návrhem. Pokud chybí nebo vidíte jen **Přihlásit jiný účet**, ponechte stávající účet přihlášený. Požádejte Admina Organizace, aby ověřil, zda vaše verze umožňuje ruční výměnu účtu. V Osobním Prostředí se obraťte na podporu Lazuria.
 
-V Prostředí, které není na poolu, otevřete **Nastavení → Začínáme → Připojit
-AI** a zvolte **Přihlásit ChatGPT** nebo **Přihlásit Claude**. Krok je hotový,
-když ukazuje váš účet.
+Pokud používáte vlastní účet a vaše verze u poskytovatele nabízí **Odhlásit**, postupujte takto.
 
-Na poolu se vlastním účtem nepřihlašujte. Přepnutí zdroje je práce Admina
-Organizace.
+1. Uložte si práci. V **Nastavení → Začínáme → Připojit AI** zkontrolujte poskytovatele a účet. Na jeho řádku vyberte **Odhlásit**.
+2. Počkejte, až se na stejném řádku nabídne **Přihlásit ChatGPT** nebo **Přihlásit Claude**. Pokud se odhlášení nepotvrdí, zastavte se a požádejte o pomoc.
+3. Vyberte nabízené tlačítko, přihlaste se jiným účtem a zkontrolujte zobrazený účet. Než budete pokračovat v práci, otevřete původní chat.
 
-## Kdo zdroj přepíná
+Pro [párování telefonu](/cs/guide/phone-and-computer/) potřebujete v Codexu a v telefonu stejný vlastní účet ChatGPT. Pokud přístup ke Codexu zajišťuje Organizace, použijte prohlížeč telefonu.
 
-Mezi poolem a vlastním účtem Prostředí přesouvá jen Admin Organizace.
-Když chcete druhý zdroj, požádejte ho; postup je v části [Jak požádat
-Admina Organizace](/cs/guide/ask-the-admin/). Napište mu, jaký účet byste používali
-(místo v ChatGPT Business, nebo osobní účet), jestli používáte Claude Code
-a kdy se vám změna hodí.
+## Co se změní
 
-Po změně:
-
-- **S vlastním účtem** se přihlaste v Začínáme. Agenti budou znovu pracovat,
-  až se přihlásíte.
-- **Po návratu na pool** ukáže Začínáme **Zajišťuje vaše Organizace.**
-
-## Co přepnutí přeruší
-
-- Rozběhnuté chaty ve vašem Prostředí skončí. Potom začněte nová vlákna.
-- Na chvíli přijdou o rozběhnuté chaty i všichni ostatní na stejném poolu,
-  protože se pool restartuje. Admin Organizace s vámi proto domluví termín a ostatní
-  předem upozorní.
-- Claude Code odchází z poolu spolu s Codexem. Pokud ho používáte, přihlaste
-  i Claude.
-- Volba účtu ovlivňuje dostupnost experimentálního párování telefonu. Přístup z prohlížeče telefonu popisuje návod [Telefon a
-  počítač](/cs/guide/phone-and-computer/).
-
-## Co se teprve chystá
-
-Rozhodnutí 0229 je přijaté, ale zatím není nasazené. Až bude, nastaví Admin Organizace
-zdroj pro jednotlivá Prostředí v Přehledu Organizace. Vy o druhý zdroj
-požádáte přímo v Začínáme a tam také uvidíte, že změna probíhá. Do té doby
-Admin Organizace změnu provede reviewovanou úpravou serverového nastavení Organizace.
+Připravovaná aktualizace umožní používat u každého povoleného poskytovatele jeden účet. Tam, kde jsou povoleni všichni tři, budete moci používat Claude, Codex a Antigravity současně a měnit účet jen u jednoho z nich. Ostatní zůstanou přihlášení. Dostupnost závisí na instalované verzi a nastavení Prostředí.

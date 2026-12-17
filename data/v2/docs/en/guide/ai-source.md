@@ -1,15 +1,18 @@
 ---
-title: "Where your AI comes from"
-description: "The Organization's AI pool or your own ChatGPT account: where you see which one your Environment uses, who switches it and what a switch interrupts."
+title: "Sign in to your AI account"
+description: "Check your AI sign-in, see whether you can change accounts manually and find out when to ask for a team seat."
 stableId: lazurio-doc-guide-ai-source
 locale: en
-summary: "The Organization's AI pool or your own ChatGPT account: where you see which one your Environment uses, who switches it and what a switch interrupts."
-updatedAt: "2026-12-12"
+summary: "Check your AI sign-in, see whether you can change accounts manually and find out when to ask for a team seat."
+updatedAt: "2026-12-17"
 reviewedAt: "2026-11-05"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
+  - lazurio-direct-sign-in-2026-12-16
+  - lazurio-ai-provider-rows-2026-12-17
+  - lazurio-provider-sign-out-proposal
   - lazurio-decision-register-admin-ai
   - lazurio-platform-launchpad-texts-pairing
 audience:
@@ -19,64 +22,30 @@ audience:
   - agent
 ---
 
-The agents in your Environment need AI: Codex and, if you want it, Claude
-Code. **Settings → Getting started → Connect AI** shows where your
-Environment takes it from.
+Open **Settings → Getting started → Connect AI**. Check the row for the provider you want to use. Codex and Claude can show different states in the same Environment.
 
-## Two sources
+If the status is unclear or access is restricted, leave the settings as they are. Ask your Admin or Lazurio support before signing in.
 
-In a Personal Environment you always sign in with your own account.
+- **Provided by your Organization.** You can skip sign-in for that provider. If you already have access, continue working. To use your own account, [ask your Organization Admin](/en/guide/ask-the-admin/) to arrange the change. Save your work first because a restart can interrupt open chats. Wait for the Admin to confirm that the change is complete and check the row again.
+- **Sign in to ChatGPT** or **Sign in to Claude**. If the button is available, choose it and finish signing in with the provider. Use the ChatGPT account assigned to you or your personal account for Codex. For Claude Code, use your Claude account. Return to **Connect AI** and check the account shown.
+- **Connected**. If the account is the one you want, you are ready.
 
-A Work Environment on a server where your Organization runs an AI pool takes
-its AI from one of two sources:
+If Antigravity is allowed and its row offers **Open Lazurio Chat**, select it. In Chat, open **Settings → Providers → Antigravity**. If the option is missing, ask your Admin or Lazurio support for help.
 
-| Source | What it means | What Connect AI shows |
-| --- | --- | --- |
-| **The Organization's pool** | Agents use subscriptions the Organization signed in once for everyone. You sign in nothing. | **Provided by your Organization.** |
-| **Your own account** | You sign in with your own ChatGPT account, a work seat in your Organization's ChatGPT Business or a personal account, and with Claude if you want it. | **Connected:** with your account |
+If you need a seat on a team plan, [ask your Organization Admin](/en/guide/ask-the-admin/). Keep passwords and sign-in codes private.
 
-Your Organization may mix both and move people one by one, in either
-direction ([decision 0229](https://github.com/Lazurio/LazurioPlatform/blob/7db84856de0181645884f18893aa9579804c20eb/docs/decision-register.md#0229--the-organization-admin-sets-where-each-work-environment-takes-its-ai-from)).
+## Change a Codex or Claude account
 
-## What you do yourself
+As of 17 December 2026, a separate **Sign out** button in [Getting started](/en/guide/course/getting-started/) is a proposed update. If the button is missing or you see only **Sign in another account**, leave the current account connected. Ask your Organization Admin to check whether your version supports a manual switch. In a Personal Environment, ask Lazurio support.
 
-In an Environment that is not on the pool, open **Settings → Getting started
-→ Connect AI** and choose **Sign in to ChatGPT** or **Sign in to Claude**.
-The step is done when it shows your account.
+Where your version offers **Sign out** for the provider and you use your own account, follow these steps.
 
-On the pool, do not sign in with your own account. Switching sources is the
-Organization Admin's job.
+1. Save your work. In **Settings → Getting started → Connect AI**, check the provider and account before you choose **Sign out** on that row.
+2. Wait until that row offers **Sign in to ChatGPT** or **Sign in to Claude**. If sign-out is unconfirmed, stop and ask for help.
+3. Choose that button, sign in with the other account and check the account shown. Reopen your previous chat before continuing.
 
-## Who switches the source
+[Phone pairing](/en/guide/phone-and-computer/) requires your own ChatGPT account in Codex and the same account on your phone. If the Organization provides Codex access, use your phone’s browser instead.
 
-Only your Organization Admin moves an Environment between the pool and an
-own account. If you want the other source, ask them: see
-[How to ask the Organization Admin](/en/guide/ask-the-admin/). Tell them which account you
-would use, a seat in ChatGPT Business or a personal account, whether you use
-Claude Code, and a time that suits you.
+## What is changing
 
-Once the change is done:
-
-- **On your own account**, sign in at Getting started. Agents work again after
-  you sign in.
-- **Back on the pool**, Getting started shows **Provided by your
-  Organization.**
-
-## What a switch interrupts
-
-- Running chats in your Environment end. Start new threads afterwards.
-- Everyone else on the same pool loses their running chats briefly too,
-  because the pool restarts. The Organization Admin therefore agrees a time with you and
-  warns the others.
-- Claude Code leaves the pool together with Codex. If you use it, sign in to
-  Claude as well.
-- The account choice affects whether you can try experimental phone pairing. For browser access from your phone, see [Phone and
-  computer](/en/guide/phone-and-computer/).
-
-## What is still coming
-
-Decision 0229 is decided but not yet deployed. When it is, the Organization Admin will set
-the source per Environment in the Organization overview. You will ask for
-the other source right in Getting started, and you will see there when a
-change is under way. Until then the Organization Admin makes the change by a reviewed
-change to the Organization's server configuration.
+The planned update allows one account per permitted provider at a time. Where all three are allowed, you will be able to use Claude, Codex and Antigravity together and change one account without signing out of the others. Availability depends on your installed version and the settings of your Environment.

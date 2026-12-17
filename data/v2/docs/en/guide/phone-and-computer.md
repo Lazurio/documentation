@@ -4,12 +4,14 @@ description: "Open Lazurio in your phone’s browser, see when experimental Chat
 stableId: lazurio-doc-guide-phone-and-computer
 locale: en
 summary: "Open Lazurio in your phone’s browser, see when experimental ChatGPT pairing is available, or connect your computer."
-updatedAt: "2026-11-27"
+updatedAt: "2026-12-17"
 reviewedAt: "2026-11-05"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
+  - lazurio-direct-sign-in-2026-12-16
+  - lazurio-ai-provider-rows-2026-12-17
   - lazurio-decision-register-admin-ai
   - lazurio-platform-launchpad-texts-pairing
 audience:
@@ -29,7 +31,9 @@ If your Organization uses a private network (tailnet), turn on Tailscale on your
 
 ChatGPT phone pairing is experimental. It lets you control Codex chats from the ChatGPT app on your phone. Even if **Settings → Connections → Phone** shows **Pair a phone**, pairing may not complete.
 
-To try it, first open the Environment on a device that already has access. Sign in to ChatGPT on your phone with the same account that Codex uses in the Environment (ChatGPT Plus or higher). Lazurio offers pairing only where it detects remote control. Pairing is unavailable in Team Environments or when using the [Organization’s AI pool](/en/guide/ai-source/).
+If the Codex row under **Settings → Getting started → Connect AI** says **Provided by your Organization.**, pairing is unavailable. Use the phone’s browser as described above.
+
+Pairing is unavailable in Team Environments. In other Environments where you use your own account, start on a device that already has access. Use [the same account](/en/guide/ai-source/) in ChatGPT on your phone and in Codex in the Environment (ChatGPT Plus or higher). Use your personal account or a work account assigned to you. Pairing requires remote control support.
 
 1. In the Environment, choose **Pair a phone**.
 2. On the phone, open **Codex → Add computer** in ChatGPT and scan the QR code.

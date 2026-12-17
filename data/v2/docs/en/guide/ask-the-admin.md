@@ -4,12 +4,14 @@ description: "What only your Organization Admin does, how to ask them today and 
 stableId: lazurio-doc-guide-ask-the-admin
 locale: en
 summary: "What only your Organization Admin does, how to ask them today and what a request must and must never contain."
-updatedAt: "2026-12-12"
+updatedAt: "2026-12-17"
 reviewedAt: "2026-11-05"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
+  - lazurio-direct-sign-in-2026-12-16
+  - lazurio-ai-provider-rows-2026-12-17
   - lazurio-decision-register-access-0245-0247
   - lazurio-decision-register-admin-ai
   - lazurio-decision-0230-request
@@ -27,8 +29,7 @@ with a request they can act on without asking back.
 
 ## What only the Organization Admin does
 
-- Moves your Environment between the Organization's AI pool and your own
-  account ([Where your AI comes from](/en/guide/ai-source/)).
+- Assigns seats on an AI team plan. If the provider row says **Provided by your Organization.**, agree with your Admin on when to move to your own account. Once your Admin confirms the change, check your [sign-in status](/en/guide/ai-source/).
 - Approves or removes a device ([Device approval](/en/guide/device-approval/)).
 - Arranges a new Environment or more memory or disk.
 - Creates a new module in the Organization from a description you confirmed
@@ -39,8 +40,7 @@ with a request they can act on without asking back.
 - Connects an Integration for the whole Organization, such as a shared mailbox.
 - Changes a server.
 
-What you can do yourself is in Settings. Examples are signing in to AI off the
-pool, trying [experimental phone pairing](/en/guide/phone-and-computer/#phone) where Connections offers it and connecting your own
+In Settings you can sign in to AI if the provider row offers sign-in. You can also try [experimental phone pairing](/en/guide/phone-and-computer/#phone) where available and connect your own
 Integrations.
 
 ## How to ask today
@@ -102,7 +102,6 @@ The role names follow
 Under decision 0230 you will ask the Organization Admin right in Lazurio. You
 will file the request where the matter shows, and it reaches every
 Organization Admin in the Organization overview. You will see its state and may withdraw it while it waits.
-The first such request is the AI source in Getting started (decision 0229).
 Until Lazurio carries requests, the ways above apply.
 
 ## For the Organization Admin

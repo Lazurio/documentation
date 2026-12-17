@@ -4,12 +4,14 @@ description: "Jak otevřít Lazurio v prohlížeči telefonu, kdy lze vyzkoušet
 stableId: lazurio-doc-guide-phone-and-computer
 locale: cs
 summary: "Jak otevřít Lazurio v prohlížeči telefonu, kdy lze vyzkoušet experimentální párování s ChatGPT a jak připojit počítač."
-updatedAt: "2026-11-27"
+updatedAt: "2026-12-17"
 reviewedAt: "2026-11-05"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
+  - lazurio-direct-sign-in-2026-12-16
+  - lazurio-ai-provider-rows-2026-12-17
   - lazurio-decision-register-admin-ai
   - lazurio-platform-launchpad-texts-pairing
 audience:
@@ -29,7 +31,9 @@ Pokud vaše Organizace používá soukromou síť (tailnet), zapněte na telefon
 
 Párování přes ChatGPT je experimentální. Slouží k ovládání chatů Codexu z aplikace ChatGPT v telefonu. I když se v **Nastavení → Připojení → Telefon** objeví tlačítko **Spárovat telefon**, spojení se nemusí podařit dokončit.
 
-Pokud párování chcete vyzkoušet, nejdřív otevřete Prostředí na zařízení, ze kterého už máte přístup. V telefonu musíte být v aplikaci ChatGPT přihlášeni stejným účtem jako Codex v Prostředí (ChatGPT Plus nebo vyšší). Lazurio nabídne párování jen tam, kde rozpozná funkci vzdáleného ovládání. V Týmovém Prostředí ani při použití [AI poolu Organizace](/cs/guide/ai-source/) tuto možnost nemáte.
+Pokud v **Nastavení → Začínáme → Připojit AI** u Codexu vidíte **Zajišťuje vaše Organizace.**, párování není dostupné. Použijte prohlížeč telefonu podle návodu výše.
+
+V Týmovém Prostředí párování není dostupné. V ostatních Prostředích s vlastním účtem začněte na zařízení, ze kterého už máte přístup. V aplikaci ChatGPT v telefonu a v Codexu v Prostředí se přihlaste [stejným účtem](/cs/guide/ai-source/), osobním nebo pracovním přiděleným přímo vám (ChatGPT Plus nebo vyšší). Lazurio nabídne párování jen tam, kde rozpozná funkci vzdáleného ovládání.
 
 1. V Prostředí zvolte **Spárovat telefon**.
 2. V aplikaci ChatGPT v telefonu otevřete **Codex → Přidat počítač** a naskenujte zobrazený QR kód.
