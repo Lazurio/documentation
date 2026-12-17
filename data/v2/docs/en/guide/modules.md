@@ -4,7 +4,7 @@ description: "What a module is, where you find it, how it comes to be, who gets 
 stableId: lazurio-doc-guide-modules
 locale: en
 summary: "What a module is, where you find it, how it comes to be, who gets it and where its data lies."
-updatedAt: "2026-12-07"
+updatedAt: "2026-12-17"
 reviewedAt: "2026-11-05"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
@@ -26,6 +26,9 @@ sourceRefs:
   - lazurio-platform-register-modules
   - lazurio-platform-folder-manual
   - lazurio-decision-0234-role-names
+  - lazurio-platform-apps-tile
+  - lazurio-platform-module-data-mounts
+  - lazurio-platform-preview-data
 audience:
   - decision-maker
   - builder
@@ -75,13 +78,12 @@ data, and agents work with them.
 
 ## Where you find a module
 
-Open **Apps**. Under **Workspace** you see every module of your Organization
-that your Environment can reach, each once. A tile opens the module's app in
-your browser; the app itself runs in your Environment.
+Open **Apps**. Under **Workspace** you’ll find the modules your Environment
+can access. If you have access to your Organization’s released app (PROD),
+the tile opens it. Otherwise, it may open the app in your Environment.
 
-A coloured frame labelled STAGING or DEV around an app means you have a
-version from an Environment open, not the Organization's Application. The page
-[App versions: DEV, STAGING and PROD](/en/guide/app-versions/) explains it.
+You can change real data in STAGING and DEV too. To tell which version
+you’re using, see [App versions: DEV, STAGING and PROD](/en/guide/app-versions/).
 
 If a colleague mentions a module you do not see, you may not have access to it.
 Ask your Organization Admin.

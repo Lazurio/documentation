@@ -1964,33 +1964,73 @@
     },
     {
       "id": "lazurio-decision-0249-app-versions",
-      "title": "Decision 0249 in the register (main of 2026-12-07): Module and Application; the addendum of 2026-11-22 names DEV, STAGING and PROD, the Environment's own data branch and the marking of DEV and STAGING; status decided, not yet deployed",
+      "title": "Decision 0249 and its addenda on app versions and data access",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/503c3cc1099330f5964b836212e061d77810742b/docs/decision-register.md#0249--module-and-application-two-terms-for-people-every-module-with-an-app-becomes-an-application-and-its-development-version-stays-in-the-environment",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/7bfa810bebbb3ccc20689b9af81a68c36fb04727/docs/decision-register.md#L1536-L1547",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-12-07",
-      "reviewDueAt": "2027-01-07"
+      "reviewedAt": "2026-12-17",
+      "reviewDueAt": "2027-01-17"
     },
     {
       "id": "lazurio-decision-0248-frame",
-      "title": "Decision 0248 in the register (main of 2026-12-07): a frame shows whose Environment it is, red for another person's and blue for a shared one, none on the person's own; the version's frame",
+      "title": "Decision 0248 on frames for shared and other people’s Environments",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/503c3cc1099330f5964b836212e061d77810742b/docs/decision-register.md#0248--lazurio-app-in-two-generations-gen4-shows-the-web-lazurio-in-a-native-app-with-the-built-in-tailnet-and-the-devices-capabilities-gen5-is-the-native-app-on-t3-code",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/7bfa810bebbb3ccc20689b9af81a68c36fb04727/docs/decision-register.md#L1463-L1465",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-12-07",
-      "reviewDueAt": "2027-01-07"
+      "reviewedAt": "2026-12-17",
+      "reviewDueAt": "2027-01-17"
     },
     {
       "id": "lazurio-platform-version-frame",
-      "title": "Lazurio Platform at release v0.1.38: the version frame of a Module's app (solid STAGING, dashed DEV, none in PROD) and the frame of another person's or a shared Environment, as the shell draws them",
+      "title": "How the shell labels DEV and STAGING and leaves PROD unframed",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/503c3cc1099330f5964b836212e061d77810742b/src/shell/env-frame.ts",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/7bfa810bebbb3ccc20689b9af81a68c36fb04727/src/shell/env-frame.ts",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-12-07",
-      "reviewDueAt": "2027-01-07"
+      "reviewedAt": "2026-12-17",
+      "reviewDueAt": "2027-01-17"
+    },
+    {
+      "id": "lazurio-platform-apps-tile",
+      "title": "Which app a module tile opens and when the menu offers the Environment’s version",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/7bfa810bebbb3ccc20689b9af81a68c36fb04727/src/launchpad/apps-view.ts",
+      "reviewOwner": "Matej Suchanek",
+      "reviewedAt": "2026-12-17",
+      "reviewDueAt": "2027-01-17"
+    },
+    {
+      "id": "lazurio-platform-module-page",
+      "title": "How a module page is delivered while its Environment still writes real data",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/7bfa810bebbb3ccc20689b9af81a68c36fb04727/src/launchpad/module-page.ts",
+      "reviewOwner": "Matej Suchanek",
+      "reviewedAt": "2026-12-17",
+      "reviewDueAt": "2027-01-17"
+    },
+    {
+      "id": "lazurio-platform-module-data-mounts",
+      "title": "How a module uses existing data repositories in an Environment",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/7bfa810bebbb3ccc20689b9af81a68c36fb04727/src/modules/data-mounts.ts",
+      "reviewOwner": "Matej Suchanek",
+      "reviewedAt": "2026-12-17",
+      "reviewDueAt": "2027-01-17"
+    },
+    {
+      "id": "lazurio-platform-preview-data",
+      "title": "Development previews and data isolation",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/7bfa810bebbb3ccc20689b9af81a68c36fb04727/docs/development-previews.md",
+      "reviewOwner": "Matej Suchanek",
+      "reviewedAt": "2026-12-17",
+      "reviewDueAt": "2027-01-17"
     }
   ]
 }
