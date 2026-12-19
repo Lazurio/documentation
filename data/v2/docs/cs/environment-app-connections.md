@@ -314,10 +314,11 @@ Dnes je to pracovní pravidlo, které agenti dodržují. Lazurio zápis přes p�
 aplikaci neblokuje. Executor umí volání pozastavit ke schválení, ale znovu ho
 spustí sám agent, podle stejného pravidla. Zda vlastní filtry Composia platí na
 všech cestách, je [otevřená otázka](https://github.com/Lazurio/LazurioPlatform/issues/39).
-Firemní aplikace Microsoft 365 má jeden technický limit: nemá oprávnění
-`Mail.Send`, takže agent přes ni připraví koncept, ale poštu neodešle. Odesílání
-by Organizace musela vědomě přidat jako samostatné oprávnění se souhlasem správce;
-nastavení pro to je rozhodnuté, ale zatím nenasazené.
+Firemní aplikace Microsoft 365 odesílá poštu jen tam, kde Organizace odesílání
+zapne (`send_mail` v jejím nastavení Microsoftu 365, se souhlasem správce tenantu
+s oprávněním `Mail.Send`). I pak agent připraví e-mail jako koncept, ukáže vám ho
+a odešle právě tento koncept až po vašem souhlasu s odesláním. Kde odesílání
+zapnuté není, agent koncept připraví, ale neodešle.
 
 ## Co přijímáte před prvním připojením
 
@@ -327,8 +328,8 @@ Před připojením si projděte tyto podmínky a rizika:
   a obsah volání Composio, pokud Organizace neprovozuje vlastní instalaci.
   [Dokumentace Composia ke správě tokenů](https://docs.composio.dev/docs/security/token-custody)
   říká, že ve výchozím cloudovém nasazení má přihlašovací údaje v držení Composio.
-  Jako alternativy popisuje privátní VPC, vlastní hostování a klíče spravované
-  zákazníkem a uvádí, že i s vlastní OAuth aplikací Composio tokeny připojených
+  Jako alternativy popisuje nasazení ve vlastním cloudovém účtu (BYOC,
+  v Enterprise) a klíče spravované zákazníkem a uvádí, že i s vlastní OAuth aplikací Composio tokeny připojených
   účtů ukládá. Lazurio tyto možnosti, jejich podmínky ani cenu neověřilo.
 - **Composio si drží logy.** Jeho [stránka o uchování
   dat](https://docs.composio.dev/docs/security/data-retention), přečtená 17. 11.
@@ -370,7 +371,7 @@ Tabulka byla ověřena 17. 11. 2026 proti vydání
 | --- | --- | --- |
 | Katalog s úrovněmi a způsoby nastavení; `lazurio tools list`, `enable`, `disable`, `note` a `prompt`; nástroje v instrukcích Folderu | Vydáno od v0.1.7 (27. 9. 2026) | [Rozhodnutí F18](https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/decisions.md#f18--enabled-tools-of-the-environment), [vydání v0.1.7](https://github.com/Lazurio/LazurioPlatform/releases/tag/v0.1.7) |
 | Připravená instalace a přihlášení nástrojů `gh`, `composio` a `wacli` na Linuxu a macOS | Vydáno od v0.1.7 (27. 9. 2026) | [Rozhodnutí F19](https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/decisions.md#f19--curated-installation-and-login-of-catalog-tools), [nástroje Prostředí](https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/environment-tools.md) |
-| **Nastavení → Nástroje** s akcemi Připojit a Odpojit, přihlášení, které zapne přepínač **Používají agenti**, propojení SSH klíče zařízení přes `gh`, `gh` v Týmovém Prostředí přes Lazurio for GitHub | Poprvé v kandidátech v0.1.8 ([v0.1.8-rc.35](https://github.com/Lazurio/LazurioPlatform/releases/tag/v0.1.8-rc.35), 6. 10. 2026); ve v0.1.22 | [Sekce Nástroje](https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/launchpad-development.md#tools-section) |
+| **Nastavení → Nástroje** s akcemi Připojit a Odpojit, přihlášení, které zapne přepínač **Používají agenti**, propojení SSH klíče zařízení přes `gh`, `gh` v Týmovém Prostředí přes Lazurio for GitHub | Poprvé v kandidátech v0.1.8 (SSH klíč a `gh` v Týmovém Prostředí od [v0.1.8-rc.1](https://github.com/Lazurio/LazurioPlatform/releases/tag/v0.1.8-rc.1), 28. 9. 2026; Připojit, Odpojit a přepínač zapnutý přihlášením od [v0.1.8-rc.27](https://github.com/Lazurio/LazurioPlatform/releases/tag/v0.1.8-rc.27), 5. 10. 2026); ve v0.1.22 | [Sekce Nástroje](https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/launchpad-development.md#tools-section) |
 | **Povolit změny CI** u `gh`, jehož přihlášení nesmí posílat změny `.github/workflows`; přihlášení Composia čeká, dokud se Organizace do Prostředí nestáhne | Od v0.1.21 (13. 11. 2026) | [Nástroje Prostředí](https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/environment-tools.md), [Integrace](https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/integrations.md#the-composio-organization-of-an-environment) |
 | **Aplikace → Napojení**, Executor v Prostředí na serveru, sestavení Composia od Lazuria, nastavení Composia v Organizaci, dvě nastavení Codexu proti aplikacím ChatGPT v Prostředí na serveru, s výjimkami popsanými výše | Ve v0.1.22 | [Integrace](https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/integrations.md) |
 | Firemní aplikace Microsoft 365 (Outlook, OneDrive, SharePoint) bez `Mail.Send`, nastavená pull requestem s review | Podporováno od [v0.1.9](https://github.com/Lazurio/LazurioPlatform/releases/tag/v0.1.9) (19. 10. 2026), s [otevřenými kontrolami](/cs/microsoft-365/) | [Integrace](https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/integrations.md#the-microsoft-365-company-app) |

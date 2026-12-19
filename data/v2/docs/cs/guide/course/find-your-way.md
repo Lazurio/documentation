@@ -42,9 +42,10 @@ modul, který nevidíte, možná k němu nemáte přístup; zeptejte se Admina
 Organizace. Co modul drží, jak vzniká a kdo ho dostane, vysvětluje stránka
 [Moduly](/cs/guide/modules/).
 
-**Soubory** jsou složka Dokumenty tohoto Prostředí. Nahrajete do ní
-podklady pro agenty a stáhnete si z ní, co připravili, v případě potřeby
-i celou složku jako ZIP. **?** za nadpisem stránky vám stránku vysvětlí
+**Soubory** ukazují dvě složky tohoto Prostředí: Dokumenty a Stažené, kam
+ukládají prohlížeč a nástroje, co stáhnou. Do Dokumentů nahrajete podklady
+pro agenty a stáhnete si z nich, co připravili, v případě potřeby i celou
+složku jako ZIP. **?** za nadpisem stránky vám stránku vysvětlí
 přímo na místě.
 
 ## Váš úkol

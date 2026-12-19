@@ -27,8 +27,8 @@ with a request they can act on without asking back.
 
 ## What only the Organization Admin does
 
-- Moves your Environment between the Organization's AI pool and your own
-  account ([Where your AI comes from](/en/guide/ai-source/)).
+- Arranges a seat in the Organization's AI team plan, or an AI account for
+  Henry ([Where your AI comes from](/en/guide/ai-source/)).
 - Approves or removes a device ([Device approval](/en/guide/device-approval/)).
 - Arranges a new Environment or more memory or disk.
 - Creates a new module in the Organization from a description you confirmed
@@ -39,8 +39,7 @@ with a request they can act on without asking back.
 - Connects an Integration for the whole Organization, such as a shared mailbox.
 - Changes a server.
 
-What you can do yourself is in Settings. Examples are signing in to AI off the
-pool, trying [experimental phone pairing](/en/guide/phone-and-computer/#phone) where Connections offers it and connecting your own
+What you can do yourself is in Settings. Examples are signing in to AI, trying [experimental phone pairing](/en/guide/phone-and-computer/#phone) where Connections offers it and connecting your own
 Integrations.
 
 ## How to ask today
@@ -61,8 +60,8 @@ carry the same content (next section):
 Lazurio teaches agents to file such a request with the skill
 `admin-request`, included since release v0.1.21 of 13 November 2026
 ([LazurioPlatform#860](https://github.com/Lazurio/LazurioPlatform/pull/860)).
-Say for example "Ask the Organization Admin to move me to my own ChatGPT
-account". The agent then:
+Say for example "Ask the Organization Admin to approve my new
+laptop". The agent then:
 
 1. checks that the matter really is the Organization Admin's;
 2. collects what the Organization Admin needs;
@@ -87,9 +86,10 @@ request.
 
 ## Who the Organization Admin is
 
-Today an active Organization Owner (GitHub's owner role) answers your
-requests and performs the Organization Admin's other administrative acts;
-that gives the Owner no access to your Environment. For GEN4 the
+Only an appointed Organization Admin answers your requests and performs
+the other administrative acts. An Organization Owner does not stand in for
+the Admin; an Owner who wants to do this appoints themselves an Admin
+(since 18 November 2026). For GEN4 the
 Organization Admin is decided as a role of Lazurio that an Organization
 Owner appoints
 ([decision 0245](https://github.com/Lazurio/LazurioPlatform/blob/25c72bcf6428cdb321d26b8b8d792a526c97c20b/docs/decision-register.md#0245--who-is-who-in-an-organization-its-deployment-repo-holds-the-boundaries-of-trust-and-lazurio-auth-holds-their-use),
@@ -102,7 +102,6 @@ The role names follow
 Under decision 0230 you will ask the Organization Admin right in Lazurio. You
 will file the request where the matter shows, and it reaches every
 Organization Admin in the Organization overview. You will see its state and may withdraw it while it waits.
-The first such request is the AI source in Getting started (decision 0229).
 Until Lazurio carries requests, the ways above apply.
 
 ## For the Organization Admin

@@ -75,7 +75,7 @@ Admin can create Modules and grant access without owning the GitHub Organization
 | Item | Required state | What enforces it |
 | --- | --- | --- |
 | GitHub Organization | One per Lazurio Organization. Ownership alone gives no access to Environments. | Lazurio checks the owner role on GitHub. |
-| Root repository | The Organization's root repository on `main`, by convention `<login>/<login>_GEN3`, with the manifest `lazurio.organization.json`. | Lazurio reads it; GitHub controls access |
+| Root repository | The Organization's root repository on `main`, by convention `<login>/<login>_GEN4` or, before the Organization moves to it, `<login>/<login>_GEN3`, with the manifest `lazurio.organization.json`. Where both exist, the root is the one that declares itself the root; the suffix alone does not decide. | Lazurio reads it; GitHub controls access |
 | Lazurio for GitHub | An Organization Owner installs the app with access to **All repositories**. "Only select repositories" is a supported exception; it must include the root and every repository Lazurio serves, and it is never presented as the full Organization. | GitHub installation scope |
 | Base repository permission | `none` (API `default_repository_permission`). Membership alone opens no private repository. | GitHub |
 | Team `builders` | Exactly one Team gives the approved people their Write on the Organization's repositories. Its complete roster equals the approved list, and each is an active member of the GitHub Organization, not a pending invitation. | GitHub membership |
@@ -141,12 +141,12 @@ names, identifier and the deployed value it maps to are fixed by decision 0234.
 | Role | What the role does | On GitHub today |
 | --- | --- | --- |
 | Organization Owner | Owns the GitHub Organization and appoints and removes the Organization Admins. Gets no access to Environments by that alone (decision 0245). | GitHub's owner role |
-| Organization Admin | Manages Teams, grants, restricted repositories, branch rules, Environments, devices and AI sources. Under the approved model, the Owner appoints the Admin and adds members. The Admin can prepare a membership change and narrow access immediately. Admins may merge their own pull requests where allowed (decision 0095), but cannot approve their own changes. | In the current setup, an active GitHub Organization Owner handles administrative tasks such as device approvals. |
+| Organization Admin | Manages Teams, grants, restricted repositories, branch rules, Environments, devices and permitted AI providers. Under the approved model, the Owner appoints the Admin and adds members. The Admin can prepare a membership change and narrow access immediately. Admins may merge their own pull requests where allowed (decision 0095), but cannot approve their own changes. | No GitHub role of its own: an Organization Owner appoints the Admin. Since 18 November 2026 only an appointed Admin performs administrative acts such as device approvals; an Owner who wants to perform them appoints themselves an Admin (decision 0245). |
 | Organization Member | Everyone else in the Organization. What they may do follows from their Module and application roles; without a Module role they install nothing and use the applications made available to them (decisions 0060 and 0231). Under [decision 0236](https://github.com/Lazurio/LazurioPlatform/blob/cfbd1b3cf2887f4f254f2fa63a20f5f90e8ef26f/docs/decision-register.md#0236--mission-control-is-every-members-each-organization-member-reads-it-and-proposes-through-issues), every Organization Member will be at least a Module Reader of their Organization’s Mission Control and submit proposals as issues (not yet deployed). | Membership of the GitHub Organization |
-| Module Reader | Reads a Module's source and changes nothing. Gives no application role by itself. | `pull` |
+| Module Reader | Reads a Module's source and changes nothing. As decided (0249, not yet deployed), it also gives the Application User role unless the Organization Admin switched that automatic entry off. | `pull` |
 | Module Contributor | Builds the Module and proposes changes, and may merge a young `main` that is still deliberately open. | `push` where the repository can have branch rules |
 | Module Maintainer | May also merge the Module's protected `main` and typically releases it. | `maintain`, or `push` where the repository cannot have branch rules (decision 0232) |
-| Application Admin, Application User | The two roles in a Module's application. What they may do is the Organization's rule in the Module's code (decision 0231, not yet deployed). | None; Lazurio's module kit will report `appRole: "admin"` or `"user"` |
+| Application Admin, Application User | The two roles in a Module's application. What they may do is the Organization's rule in the Module's code, enforced on the server (decision 0231). | None; the application reads the person and their role through `appAccess` of `@lazurio/module-kit` 0.3.0 and newer (`appRole: "admin"` or `"user"`) |
 
 The Team slugs `builders` and `steward` are identifiers and keep their names;
 they no longer name roles. The install option takes `--role module-contributor`,
@@ -235,8 +235,8 @@ Under the approved model, GitHub must distinguish each Environment's machine
 account. Its public name must be neutral and reveal no customer information.
 Lazurio must keep a record of the person behind the change.
 
-The broker's [public source](https://github.com/Lazurio/github-app/blob/56975c96615887520dddc20db60a4b647d4d344d/README.md),
-release 0.16.0 of 14 November 2026, issues a short-lived installation token for
+The broker's [public source](https://github.com/Lazurio/github-app/blob/962a90046111f51f26a7f6939737341c097d79cc/README.md),
+release 0.17.0 of 23 November 2026, issues a short-lived installation token for
 one repository at a time. The Team's live grant on that repository chooses the
 permissions:
 
@@ -249,7 +249,10 @@ The Organization's broker policy can also cap the tokens of one Team
 Environment below its grant: with the `read` ceiling every grant gets the read
 set with each permission at `read`, and with the `contents` ceiling (since
 0.16.0) a token carries only `contents: write` or `contents: read` and no
-Actions, Checks, issue, membership, pull request or workflow permission. A
+Actions, issue, membership, pull request or workflow permission. It has no
+Checks permission either, unless the Workspace opts in with `checks_read: true`
+(since 0.17.0): then its Read and Triage grants also get `checks: read`, so an
+application host can verify a commit's check runs before it deploys it. A
 ceiling never adds a repository.
 
 The token never gets administration or membership changes. The app's private

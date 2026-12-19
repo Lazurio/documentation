@@ -177,8 +177,9 @@ Three things about the table:
   default app switched by a Module Maintainer or the user. A module keeps
   at most two generations.
 - **`v4` today.** No template exists, `lazurio module create` has no stack for
-  it, and how an app gets its connection without `.env` is an [open
-  question](https://github.com/Lazurio/LazurioPlatform/issues/818). The decided
+  it, and how an app gets its connection without `.env` is described by the
+  [module databases contract](https://github.com/Lazurio/LazurioPlatform/blob/53648f1c277efb43bac240d128ae64ca4e6e0eac/docs/module-databases.md)
+  ([#818](https://github.com/Lazurio/LazurioPlatform/issues/818)), whose Platform side is not built yet. The decided
   design is a primary on one server, a hot standby on a second server where
   there is one, and a copy of the whole database every 15 minutes to Google Cloud
   Storage in the Organization's own project in the EU. An Environment connects

@@ -79,8 +79,8 @@
       "kind": "public-source",
       "url": "https://docs.composio.dev/docs/authentication",
       "reviewOwner": "Anna Blazickova",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "mcp-local-servers",
@@ -89,98 +89,98 @@
       "kind": "public-source",
       "url": "https://modelcontextprotocol.io/docs/2026-07-28/develop/connect-local-servers",
       "reviewOwner": "Anna Blazickova",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "google-third-party-connections",
-      "title": "Manage third-party connections",
+      "title": "Manage links between your Google Account & apps from other developers",
       "publisher": "Google",
       "kind": "public-source",
       "url": "https://support.google.com/accounts/answer/13533235",
       "reviewOwner": "Anna Blazickova",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-readme",
-      "title": "Lazurio README",
+      "title": "Lazurio README at the historical revision 3c5bda5 of the older Lazurio root repository",
       "publisher": "Lazurio",
       "kind": "public-source",
       "url": "https://github.com/HumanAndMachines/Lazurio/blob/3c5bda5d54c5556a0e54f3c339d988aa911fda60/README.md",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-architecture",
-      "title": "Lazurio architecture",
+      "title": "Lazurio architecture at the historical revision 3c5bda5 of the older Lazurio root repository",
       "publisher": "Lazurio",
       "kind": "public-source",
       "url": "https://github.com/HumanAndMachines/Lazurio/blob/3c5bda5d54c5556a0e54f3c339d988aa911fda60/ARCHITECTURE.md",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-collaboration-model",
-      "title": "Lazurio collaboration and access model",
+      "title": "Lazurio collaboration and access model at the historical revision 3c5bda5 of the older Lazurio root repository",
       "publisher": "Lazurio",
       "kind": "public-source",
       "url": "https://github.com/HumanAndMachines/Lazurio/blob/3c5bda5d54c5556a0e54f3c339d988aa911fda60/AGENTS.md",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-external-apps",
       "title": "External application integration standard",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/HumanAndMachines/Lazurio/blob/3c5bda5d54c5556a0e54f3c339d988aa911fda60/manual/external-app-integrations.md",
+      "url": "https://github.com/HumanAndMachines/Lazurio/blob/15d61b991f11f9c8778848244e9c1b9e8d979093/manual/external-app-integrations.md",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-secret-custody",
       "title": "Local secret custody standard",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/HumanAndMachines/Lazurio/blob/3c5bda5d54c5556a0e54f3c339d988aa911fda60/manual/security/local-secret-custody.md",
+      "url": "https://github.com/HumanAndMachines/Lazurio/blob/15d61b991f11f9c8778848244e9c1b9e8d979093/manual/security/local-secret-custody.md",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-license",
       "title": "Lazurio license",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/HumanAndMachines/Lazurio/blob/3c5bda5d54c5556a0e54f3c339d988aa911fda60/LICENSE.md",
+      "url": "https://github.com/HumanAndMachines/Lazurio/blob/15d61b991f11f9c8778848244e9c1b9e8d979093/LICENSE.md",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-platform-license",
       "title": "Lazurio Platform license and scope",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/fe72f68721e3f9968e8e52cee390af106f4e319c/docs/licensing.md",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/53648f1c277efb43bac240d128ae64ca4e6e0eac/docs/licensing.md",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-platform-readme-release",
-      "title": "Lazurio Platform README at release v0.1.21 (published 2026-11-13, commit 8c11468): one-command installation of versioned releases, CLI and Launchpad in one program, lazurio update, Folder Factory and the generated Lazurio Folder; status still release candidates",
+      "title": "Lazurio Platform README on main (19 December 2026, latest release v0.1.39 of 9 December): one-command installation of versioned releases, CLI and Launchpad in one program, lazurio update, Folder Factory and the generated Lazurio Folder; status still release candidates",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/8c11468b8f7d90c91ea3a6c618af4b38563c3a56/README.md",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/53648f1c277efb43bac240d128ae64ca4e6e0eac/README.md",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "wispr-flow",
@@ -189,8 +189,8 @@
       "kind": "provider-documentation",
       "url": "https://wisprflow.ai/downloads",
       "reviewOwner": "Anna Blazickova",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "codexbar",
@@ -199,8 +199,8 @@
       "kind": "provider-documentation",
       "url": "https://codexbar.app/",
       "reviewOwner": "Anna Blazickova",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "amphetamine",
@@ -209,18 +209,18 @@
       "kind": "provider-documentation",
       "url": "https://apps.apple.com/app/amphetamine/id937984704",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "microsoft-copilot-architecture",
-      "title": "Microsoft Learn: What is Microsoft Copilot? (license tiers; Premium grounds in Microsoft Graph and Work IQ; Copilot Chat (Basic) and Microsoft 365 Copilot (Basic) in web data plus uploaded or open content and pay-as-you-go agents; app renamed from Microsoft 365 Copilot)",
+      "title": "Microsoft Learn: Microsoft Copilot overview (license tiers Copilot Chat (Basic), Microsoft 365 Copilot (Basic) and (Premium); Premium grounds in Microsoft Graph and Work IQ; Basic tiers use web data plus provided content and pay-as-you-go work-data agents; Anthropic subprocessors only in applicable licensed experiences)",
       "publisher": "Microsoft Learn",
       "kind": "provider-documentation",
       "url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-overview",
       "reviewOwner": "Pablo AI",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "microsoft-copilot-data-protection",
@@ -229,8 +229,8 @@
       "kind": "provider-documentation",
       "url": "https://learn.microsoft.com/en-us/copilot/plan/architecture-data-protection-auditing",
       "reviewOwner": "Pablo AI",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "microsoft-copilot-privacy",
@@ -239,18 +239,18 @@
       "kind": "provider-documentation",
       "url": "https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-privacy",
       "reviewOwner": "Pablo AI",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "microsoft-copilot-requirements",
-      "title": "Microsoft Learn: Microsoft Copilot requirements (prerequisite and Copilot licenses, Entra ID accounts, Exchange Online for mailbox grounding, *.cloud.microsoft, recommended SharePoint Advanced Management and Purview)",
+      "title": "Microsoft Learn: Microsoft Copilot requirements (Copilot license, purchasable without a qualifying Microsoft 365 subscription, plus licenses for the apps used; Entra ID accounts; Exchange Online for mailbox grounding; *.cloud.microsoft; recommended SharePoint Advanced Management and Purview)",
       "publisher": "Microsoft Learn",
       "kind": "provider-documentation",
       "url": "https://learn.microsoft.com/en-us/copilot/plan/microsoft-copilot-requirements",
       "reviewOwner": "Pablo AI",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "microsoft-copilot-extensibility",
@@ -259,8 +259,8 @@
       "kind": "provider-documentation",
       "url": "https://learn.microsoft.com/en-us/plugins/overview",
       "reviewOwner": "Pablo AI",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "wispr-context-privacy",
@@ -269,78 +269,78 @@
       "kind": "public-source",
       "url": "https://docs.wisprflow.ai/articles/4678293671-Context-Awareness",
       "reviewOwner": "Anna Blazickova",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "codexbar-permissions",
       "title": "CodexBar macOS permissions",
       "publisher": "CodexBar",
       "kind": "public-source",
-      "url": "https://github.com/steipete/CodexBar/blob/d34fbb47afe73f81dd591bae28a60f72c39a9fe4/README.md#macos-permissions-why-theyre-needed",
+      "url": "https://github.com/steipete/CodexBar/blob/1a9a8cba8b445d351b10a263bbe7317e8b0cd486/README.md#macos-permissions-why-theyre-needed",
       "reviewOwner": "Anna Blazickova",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-decision-0162",
-      "title": "Lazurio decision register on main (17 November 2026): decision 0162 with its addenda (Integrations, one path each), and decisions 0170, 0172 and 0175",
+      "title": "Lazurio decision register on main of 2026-12-19: decision 0162 with its addenda (Integrations, one path each, the harness exception proposed on 2026-12-05 and Application access for agents of 2026-12-17), and decisions 0170, 0172 and 0175",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/7db84856de0181645884f18893aa9579804c20eb/docs/decision-register.md#0162--integrations-applications-connected-to-an-environment-one-path-each",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/53648f1c277efb43bac240d128ae64ca4e6e0eac/docs/decision-register.md#0162--integrations-applications-connected-to-an-environment-one-path-each",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-external-apps-0162",
-      "title": "LazurioPlatform Integrations at release v0.1.22: one path per app, the path rule, whether Composio is allowed, ChatGPT apps and who allows them, and Executor's approvals",
+      "title": "LazurioPlatform Integrations on main of 2026-12-19: one path per app, the path rule, whether Composio is allowed, ChatGPT apps and who allows them, and Executor's approvals",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/integrations.md#the-path-rule",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/53648f1c277efb43bac240d128ae64ca4e6e0eac/docs/integrations.md#the-path-rule",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-composio-runbook",
-      "title": "LazurioPlatform Integrations at release v0.1.22: Composio, the Composio organization of an Environment, the sign-in that waits for the Organization, and the Team's account",
+      "title": "LazurioPlatform Integrations on main of 2026-12-19: Composio, the Composio organization of an Environment, the sign-in that waits for the Organization, and the Team's account",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/integrations.md#the-composio-organization-of-an-environment",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/53648f1c277efb43bac240d128ae64ca4e6e0eac/docs/integrations.md#the-composio-organization-of-an-environment",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-platform-tools-decisions",
-      "title": "LazurioPlatform decisions F17, F18 and F19 at release v0.1.22, with their addenda: the user's tools, enabled tools of the Environment, the curated sign-in and team accounts on a Team Environment",
+      "title": "LazurioPlatform decisions F17, F18 and F19 on main at 53648f1 (2026-12-19), with their addenda: the user's tools, enabled tools of the Environment, the curated sign-in and team accounts on a Team Environment",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/decisions.md#f18--enabled-tools-of-the-environment",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/53648f1c277efb43bac240d128ae64ca4e6e0eac/docs/decisions.md#f18--enabled-tools-of-the-environment",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-platform-decision-f19",
-      "title": "LazurioPlatform decision F19 at release v0.1.22, with its addenda: curated installation and login of catalog tools",
+      "title": "LazurioPlatform decision F19 on main at 53648f1 (2026-12-19), condensed 2026-11-30, with its addenda: curated installation and login of catalog tools",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/decisions.md#f19--curated-installation-and-login-of-catalog-tools",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/53648f1c277efb43bac240d128ae64ca4e6e0eac/docs/decisions.md#f19--curated-installation-and-login-of-catalog-tools",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-platform-environment-tools",
-      "title": "LazurioPlatform environment tools and user sign-ins at release v0.1.22: the catalog, where a tool is offered, what the Organization decides and gh's Allow CI changes",
+      "title": "LazurioPlatform environment tools and user sign-ins on main of 2026-12-19: the catalog, where a tool is offered, what the Organization decides and gh's Allow CI changes",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/environment-tools.md",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/53648f1c277efb43bac240d128ae64ca4e6e0eac/docs/environment-tools.md",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-platform-release-v0-1-7",
@@ -349,8 +349,8 @@
       "kind": "public-source",
       "url": "https://github.com/Lazurio/LazurioPlatform/releases/tag/v0.1.7",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-platform-release-v0-1-8-rc-35",
@@ -359,18 +359,18 @@
       "kind": "public-source",
       "url": "https://github.com/Lazurio/LazurioPlatform/releases/tag/v0.1.8-rc.35",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-platform-tools-screen-review",
-      "title": "LazurioPlatform Launchpad Settings, Tools section, at release v0.1.22",
+      "title": "LazurioPlatform Launchpad Settings, Tools section, on main of 2026-12-19",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/launchpad-development.md#tools-section",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/53648f1c277efb43bac240d128ae64ca4e6e0eac/docs/launchpad-development.md#tools-section",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-platform-composio-write-gate-question",
@@ -379,8 +379,8 @@
       "kind": "public-source",
       "url": "https://github.com/Lazurio/LazurioPlatform/issues/39",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-platform-composio-custody-question",
@@ -389,8 +389,8 @@
       "kind": "public-source",
       "url": "https://github.com/Lazurio/LazurioPlatform/issues/40",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-platform-composio-shared-connections-question",
@@ -399,8 +399,8 @@
       "kind": "public-source",
       "url": "https://github.com/Lazurio/LazurioPlatform/issues/45",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "composio-token-custody",
@@ -409,28 +409,28 @@
       "kind": "provider-documentation",
       "url": "https://docs.composio.dev/docs/security/token-custody",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-environment-network-decisions",
-      "title": "Lazurio decision register on main (17 November 2026): decision 0146 (names and entry of hosted Environments, in force) and decision 0213 (the public-DNS mode without a tailnet, retired by 0243; only the reference Organization runs it until its return to its tailnet); 0154 and 0192, which this source cited at v0.1.20, are superseded by 0245 to 0247",
+      "title": "Lazurio decision register on main of 2026-12-19: decision 0146 (names and entry of hosted Environments, in force, amended 2026-12-08) and decision 0213 (the public-DNS mode without a tailnet, superseded by 0243, 0246 and 0247); 0154 and 0192, which this source cited at v0.1.20, are superseded by 0245 to 0247",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/7db84856de0181645884f18893aa9579804c20eb/docs/decision-register.md#0213--network-for-people-the-public-dns-mode-without-a-tailnet-retired-by-0243",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/53648f1c277efb43bac240d128ae64ca4e6e0eac/docs/decision-register.md#0213--network-for-people-the-public-dns-mode-without-a-tailnet-retired-by-0243",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-environment-access-model",
-      "title": "LazurioPlatform Environment access model on main (17 November 2026), the public authority since 2026-11-01: decisions 0245 to 0247 in force as the target model with the transition not complete; the three conditions of entry, the Organization Admin's approval of each device per Organization, removing one's own lost device, self-approval in Lazurio's personal tailnet, and the retired public-DNS mode that only the reference Organization runs until its return to its tailnet",
+      "title": "LazurioPlatform Environment access model on main (19 December 2026), the public authority since 2026-11-01: decisions 0245 to 0247 in force as the target model with the transition not complete; the three conditions of entry, the Organization Admin's approval of each device per Organization, removing one's own lost device and self-approval in Lazurio's personal tailnet; entry without a tailnet is retired and its record lives only in the git history",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/7db84856de0181645884f18893aa9579804c20eb/docs/environment-access.md",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/53648f1c277efb43bac240d128ae64ca4e6e0eac/docs/environment-access.md",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-decision-register-entry-without-tailnet",
@@ -444,13 +444,13 @@
     },
     {
       "id": "lazurio-platform-decision-f41",
-      "title": "LazurioPlatform decision F41 with its addenda of 2026-10-09 and 2026-10-12, at release v0.1.22 (unchanged on main): the offline guide on an Environment's addresses, its formal Czech copy, and why its service worker is always updatable",
+      "title": "LazurioPlatform decision F41 with its addenda of 2026-10-09 and 2026-10-12 (unchanged from v0.1.22 to main of 2026-12-19): the offline guide on an Environment's addresses, its formal Czech copy, and why its service worker is always updatable",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/decisions.md#f41--the-offline-guide-a-service-worker-on-the-shells-origins-shows-how-to-reach-the-environment-and-is-always-updatable",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/53648f1c277efb43bac240d128ae64ca4e6e0eac/docs/decisions.md#f41--the-offline-guide-a-service-worker-on-the-shells-origins-shows-how-to-reach-the-environment-and-is-always-updatable",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "headscale-project",
@@ -459,8 +459,8 @@
       "kind": "public-source",
       "url": "https://github.com/juanfont/headscale",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "tailscale-fast-user-switching",
@@ -469,8 +469,8 @@
       "kind": "provider-documentation",
       "url": "https://tailscale.com/docs/features/client/fast-user-switching",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "tailscale-install-windows",
@@ -479,8 +479,8 @@
       "kind": "provider-documentation",
       "url": "https://tailscale.com/docs/install/windows",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "google-chrome-secure-dns",
@@ -489,8 +489,8 @@
       "kind": "provider-documentation",
       "url": "https://support.google.com/chrome/answer/10468685",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "tailscale-android-private-dns-request",
@@ -499,8 +499,8 @@
       "kind": "public-source",
       "url": "https://github.com/tailscale/tailscale/issues/17655",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "webkit-storage-cap",
@@ -509,8 +509,8 @@
       "kind": "provider-documentation",
       "url": "https://webkit.org/blog/10218/full-third-party-cookie-blocking-and-more/",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-platform-release-v0-1-8-rc-41",
@@ -519,8 +519,8 @@
       "kind": "public-source",
       "url": "https://github.com/Lazurio/LazurioPlatform/releases/tag/v0.1.8-rc.41",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "composio-data-retention",
@@ -529,8 +529,8 @@
       "kind": "provider-documentation",
       "url": "https://docs.composio.dev/docs/security/data-retention",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "composio-zero-data-retention",
@@ -539,8 +539,8 @@
       "kind": "provider-documentation",
       "url": "https://docs.composio.dev/docs/security/zero-data-retention",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "composio-pricing",
@@ -549,8 +549,8 @@
       "kind": "provider-documentation",
       "url": "https://composio.dev/pricing/platform",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "composio-pricing-for-you",
@@ -559,8 +559,8 @@
       "kind": "provider-documentation",
       "url": "https://composio.dev/pricing/for-you",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-platform-release-v0-1-22",
@@ -569,58 +569,58 @@
       "kind": "public-source",
       "url": "https://github.com/Lazurio/LazurioPlatform/releases/tag/v0.1.22",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-product-vocabulary",
       "title": "Lazurio product vocabulary: decisions 0170, 0175, 0179, 0185 and 0207 with their addenda",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/f9af2b7c8e6962d12986e369e6d09cf1d0fed2d1/docs/decision-register.md",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/53648f1c277efb43bac240d128ae64ca4e6e0eac/docs/decision-register.md",
       "reviewOwner": "Anna Blazickova",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-microsoft-365-company-app",
-      "title": "GEN3 record (Czech, status of 2026-10-14) of the Microsoft 365 company app runbook: single-tenant public client with delegated Graph permissions, the IT procedure, Conditional Access and revocation",
+      "title": "GEN3 record (Czech, status of 2026-12-10) of the Microsoft 365 company app runbook: single-tenant public client with delegated Graph permissions, optional send_mail and write_sites, read-only Teams, the IT procedure, Conditional Access and revocation",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/HumanAndMachines/Lazurio/blob/66e437f7e563574ea35b79dd1bdd193fd0f6b4b6/manual/integrations/microsoft-365.md",
+      "url": "https://github.com/HumanAndMachines/Lazurio/blob/15d61b991f11f9c8778848244e9c1b9e8d979093/manual/integrations/microsoft-365.md",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-microsoft-365-for-it",
-      "title": "Microsoft 365 page for an Organization's IT (Czech): permissions, data path, Conditional Access, revocation and audit",
+      "title": "Microsoft 365 page for an Organization's IT (Czech): permissions including optional Mail.Send and Sites.ReadWrite.All and read-only Teams, data path, Conditional Access, revocation and audit",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/HumanAndMachines/Lazurio/blob/66e437f7e563574ea35b79dd1bdd193fd0f6b4b6/manual/integrations/microsoft-365-for-it.md",
+      "url": "https://github.com/HumanAndMachines/Lazurio/blob/15d61b991f11f9c8778848244e9c1b9e8d979093/manual/integrations/microsoft-365-for-it.md",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-platform-microsoft-365-company-app",
-      "title": "LazurioPlatform Integrations at release v0.1.21: the Microsoft 365 company app, its pinned specs and scopes, where the user signs in, Executor's approvals and the consent of the tenant's admin",
+      "title": "LazurioPlatform Integrations on main (19 December 2026): the Microsoft 365 company app, its pinned specs and scopes, the optional send_mail and write_sites, Teams read only (microsoft_teams), where the user signs in, Executor's approvals and the consent of the tenant's admin",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/8c11468b8f7d90c91ea3a6c618af4b38563c3a56/docs/integrations.md#the-microsoft-365-company-app",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/53648f1c277efb43bac240d128ae64ca4e6e0eac/docs/integrations.md#the-microsoft-365-company-app",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-platform-decision-f45",
       "title": "LazurioPlatform decision F45: Organization settings reach the Environment through its relay or from Git and are recorded in the Folder",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/a2927744b5a87113425f93f5e1517ac97b2f6c06/docs/decisions.md#f45--organization-settings-reach-the-environment-asked-through-its-relay-recorded-in-the-folder-reported-back",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/53648f1c277efb43bac240d128ae64ca4e6e0eac/docs/decisions.md#f45--organization-settings-reach-the-environment-asked-through-its-relay-recorded-in-the-folder-reported-back",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-platform-release-v0-1-9",
@@ -629,18 +629,18 @@
       "kind": "public-source",
       "url": "https://github.com/Lazurio/LazurioPlatform/releases/tag/v0.1.9",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-platform-decision-f42-m365-test",
       "title": "LazurioPlatform decision F42 at release v0.1.21, addendum (c) of 2026-10-14, point 10 (addendum of 2026-10-22): the Microsoft 365 company app verified on the reference Organization's test tenant (security defaults, no Conditional Access), including MFA at the code redemption",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/8c11468b8f7d90c91ea3a6c618af4b38563c3a56/docs/decisions.md#f42--integrace-one-catalog-for-the-environment-one-path-per-app-executors-api-behind-the-launchpad",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/53648f1c277efb43bac240d128ae64ca4e6e0eac/docs/decisions.md#f42--integrace-one-catalog-for-the-environment-one-path-per-app-executors-api-behind-the-launchpad",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-platform-m365-test-exchange",
@@ -649,8 +649,8 @@
       "kind": "public-source",
       "url": "https://github.com/Lazurio/LazurioPlatform/issues/596#issuecomment-6344936802",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-platform-m365-refresh-question",
@@ -659,158 +659,158 @@
       "kind": "public-source",
       "url": "https://github.com/Lazurio/LazurioPlatform/issues/598",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-manifest-family-settings",
-      "title": "LazurioPlatform Organization contract at release v0.1.21: the closed settings section with settings.integrations.microsoft365, and readers first",
+      "title": "LazurioPlatform Organization contract on main (19 December 2026): the closed settings section with settings.integrations.microsoft365, and readers first",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/8c11468b8f7d90c91ea3a6c618af4b38563c3a56/docs/organization-contract.md#organization-settings",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/53648f1c277efb43bac240d128ae64ca4e6e0eac/docs/organization-contract.md#organization-settings",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-decision-register-gen4",
-      "title": "Lazurio decision register for GEN3 and GEN4 in LazurioPlatform (main of 2026-11-17): the decisions cited by the IT and Admin pages",
+      "title": "Lazurio decision register for GEN3 and GEN4 in LazurioPlatform (main of 2026-12-19): the decisions cited by the IT and Admin pages",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/fe72f68721e3f9968e8e52cee390af106f4e319c/docs/decision-register.md",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/53648f1c277efb43bac240d128ae64ca4e6e0eac/docs/decision-register.md",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-first-organization-rollout",
       "title": "First Organization rollout runbook (Czech): the GitHub access baseline and its read-back before the first Builder",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/HumanAndMachines/Lazurio/blob/31028d51893b2f7caa4a723dbe0081b4f17fbada/manual/first-client-organization-rollout.md#L293-L434",
+      "url": "https://github.com/HumanAndMachines/Lazurio/blob/15d61b991f11f9c8778848244e9c1b9e8d979093/manual/first-client-organization-rollout.md#L293-L434",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-organization-install",
-      "title": "Organization install runbook (Czech): Lazurio for GitHub with All repositories, the access baseline, Read on Design Systems and the role-scoped installation with --role module-contributor",
+      "title": "Organization install runbook (Czech): Lazurio for GitHub with All repositories, the access baseline, Read on Design Systems, the root `<login>/<login>_GEN4` or `<login>/<login>_GEN3` and the role-scoped installation with --role module-contributor",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/HumanAndMachines/Lazurio/blob/31028d51893b2f7caa4a723dbe0081b4f17fbada/manual/organization-install.md#L131-L275",
+      "url": "https://github.com/HumanAndMachines/Lazurio/blob/15d61b991f11f9c8778848244e9c1b9e8d979093/manual/organization-install.md#L157-L305",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-root-agent-rules",
       "title": "GEN3 Lazurio Root rules for agents (Czech): Publication, Release, issues and Design System access",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/HumanAndMachines/Lazurio/blob/31028d51893b2f7caa4a723dbe0081b4f17fbada/AGENTS.md",
+      "url": "https://github.com/HumanAndMachines/Lazurio/blob/3c5bda5d54c5556a0e54f3c339d988aa911fda60/AGENTS.md",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-platform-folder-release",
-      "title": "LazurioPlatform Folder manual at release v0.1.21: a Release is not a Publication; only whoever GitHub allows triggers it, on the user's explicit instruction or a standing mandate",
+      "title": "LazurioPlatform Folder manual on main (19 December 2026): a Release is not a Publication; only whoever GitHub allows triggers it, on the user's explicit instruction or a standing mandate",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/8c11468b8f7d90c91ea3a6c618af4b38563c3a56/src/folder/manual.ts#L691-L694",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/53648f1c277efb43bac240d128ae64ca4e6e0eac/src/folder/manual.ts#L1115-L1118",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-platform-folder-roles",
-      "title": "LazurioPlatform Folder manual (main of 2026-11-17): the access roles of decision 0234, the Organization Owner and Admin of decision 0245, and the --role values of lazurio organization install",
+      "title": "LazurioPlatform Folder manual on main (19 December 2026): the access roles of decision 0234, the Organization Owner and Admin of decisions 0245 and 0254, and the --role values of lazurio organization install",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/fe72f68721e3f9968e8e52cee390af106f4e319c/src/folder/manual.ts#L1095-L1206",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/53648f1c277efb43bac240d128ae64ca4e6e0eac/src/folder/manual.ts#L1484-L1595",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-platform-decision-f31",
       "title": "LazurioPlatform decision F31 with its addendum of 2026-10-05: a named person publishes from a Team Environment",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/a2927744b5a87113425f93f5e1517ac97b2f6c06/docs/decisions.md#f31--a-team-environment-publishes-under-the-teams-identity",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/53648f1c277efb43bac240d128ae64ca4e6e0eac/docs/decisions.md#f31--a-team-environment-publishes-under-the-teams-identity",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-platform-team-github",
       "title": "LazurioPlatform environment tools: gh on a Team Environment works through Lazurio for GitHub and refuses personal sign-ins",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/a2927744b5a87113425f93f5e1517ac97b2f6c06/docs/environment-tools.md#gh-on-a-team-environment",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/53648f1c277efb43bac240d128ae64ca4e6e0eac/docs/environment-tools.md#gh-on-a-team-environment",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-github-app-broker",
-      "title": "Lazurio for GitHub broker 0.16.0: one-repository installation tokens, permission tiers chosen by the Team's live grant, optional read and contents ceilings, and the public-issue limitation",
+      "title": "Lazurio for GitHub broker 0.17.0: one-repository installation tokens, permission tiers chosen by the Team's live grant, optional read and contents ceilings with the checks_read opt-in, and the public-issue limitation",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/github-app/blob/56975c96615887520dddc20db60a4b647d4d344d/README.md",
+      "url": "https://github.com/Lazurio/github-app/blob/962a90046111f51f26a7f6939737341c097d79cc/README.md",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-github-app-public-issues",
-      "title": "Lazurio for GitHub issue 23: any installation token can open issues in public repositories, whatever permissions it asks for (observed 2026-10-17)",
+      "title": "Lazurio for GitHub issue 23: any installation token can open issues in public repositories, whatever permissions it asks for (observed 2026-10-17; also without the Issues permission, 2026-12-10)",
       "publisher": "Lazurio",
       "kind": "public-source",
       "url": "https://github.com/Lazurio/github-app/issues/23",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-external-apps-org-steps",
       "title": "External application standard (Czech), revision of 2026-11-01: order of routes, organization-side admin steps and the live standard",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/HumanAndMachines/Lazurio/blob/66e437f7e563574ea35b79dd1bdd193fd0f6b4b6/manual/external-app-integrations.md",
+      "url": "https://github.com/HumanAndMachines/Lazurio/blob/15d61b991f11f9c8778848244e9c1b9e8d979093/manual/external-app-integrations.md",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-provider-runbooks",
       "title": "Lazurio provider runbooks (Czech): Google Workspace (2026-08-07), Slack, Atlassian and Canva (2026-09-02), LinkedIn (2026-07-24) and Composio (2026-10-09 with addenda)",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/HumanAndMachines/Lazurio/tree/66e437f7e563574ea35b79dd1bdd193fd0f6b4b6/manual/integrations",
+      "url": "https://github.com/HumanAndMachines/Lazurio/tree/15d61b991f11f9c8778848244e9c1b9e8d979093/manual/integrations",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-platform-integrations-catalog",
-      "title": "LazurioPlatform integrations catalog at release v0.1.21: LinkedIn is connected through Composio",
+      "title": "LazurioPlatform integrations catalog on main (19 December 2026): LinkedIn is connected through Composio",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/8c11468b8f7d90c91ea3a6c618af4b38563c3a56/src/integrations/catalog.json#L713-L726",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/53648f1c277efb43bac240d128ae64ca4e6e0eac/src/integrations/catalog.json#L713-L726",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "composio-create-organization-request",
-      "title": "Composio issue 4949: create and rename an organization from the CLI (opened 2026-10-17, open on 2026-11-17)",
+      "title": "Composio issue 4949: create and rename an organization from the CLI (opened 2026-10-17, still open on 2026-12-19)",
       "publisher": "Composio public issue tracker",
       "kind": "public-source",
       "url": "https://github.com/ComposioHQ/composio/issues/4949",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "microsoft-entra-permissions-consent",
@@ -819,8 +819,8 @@
       "kind": "provider-documentation",
       "url": "https://learn.microsoft.com/en-us/entra/identity-platform/permissions-consent-overview",
       "reviewOwner": "Pablo AI",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "microsoft-graph-permissions-reference",
@@ -829,8 +829,8 @@
       "kind": "provider-documentation",
       "url": "https://learn.microsoft.com/en-us/graph/permissions-reference",
       "reviewOwner": "Pablo AI",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "microsoft-entra-app-consent-policies",
@@ -839,8 +839,8 @@
       "kind": "provider-documentation",
       "url": "https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/manage-app-consent-policies",
       "reviewOwner": "Pablo AI",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "microsoft-entra-grant-admin-consent",
@@ -849,8 +849,8 @@
       "kind": "provider-documentation",
       "url": "https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/grant-admin-consent",
       "reviewOwner": "Pablo AI",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "microsoft-entra-assign-users-groups",
@@ -859,8 +859,8 @@
       "kind": "provider-documentation",
       "url": "https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/assign-user-or-group-access-portal",
       "reviewOwner": "Pablo AI",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "microsoft-entra-delegate-app-roles",
@@ -869,8 +869,8 @@
       "kind": "provider-documentation",
       "url": "https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/delegate-app-roles",
       "reviewOwner": "Pablo AI",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "microsoft-entra-register-app",
@@ -879,8 +879,8 @@
       "kind": "provider-documentation",
       "url": "https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-register-app",
       "reviewOwner": "Pablo AI",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "microsoft-entra-add-redirect-uri",
@@ -889,8 +889,8 @@
       "kind": "provider-documentation",
       "url": "https://learn.microsoft.com/en-us/entra/identity-platform/how-to-add-redirect-uri",
       "reviewOwner": "Pablo AI",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "microsoft-entra-enterprise-app-properties",
@@ -899,8 +899,8 @@
       "kind": "provider-documentation",
       "url": "https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/application-properties",
       "reviewOwner": "Pablo AI",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "microsoft-entra-redirect-uri",
@@ -909,8 +909,8 @@
       "kind": "provider-documentation",
       "url": "https://learn.microsoft.com/en-us/entra/identity-platform/reply-url",
       "reviewOwner": "Pablo AI",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "microsoft-entra-desktop-app-configuration",
@@ -919,8 +919,8 @@
       "kind": "provider-documentation",
       "url": "https://learn.microsoft.com/en-us/entra/identity-platform/scenario-desktop-app-configuration",
       "reviewOwner": "Pablo AI",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "microsoft-entra-auth-code-flow",
@@ -929,8 +929,8 @@
       "kind": "provider-documentation",
       "url": "https://learn.microsoft.com/en-us/entra/identity-platform/v2-oauth2-auth-code-flow",
       "reviewOwner": "Pablo AI",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "microsoft-entra-access-tokens",
@@ -939,8 +939,8 @@
       "kind": "provider-documentation",
       "url": "https://learn.microsoft.com/en-us/entra/identity-platform/access-tokens",
       "reviewOwner": "Pablo AI",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "microsoft-entra-refresh-tokens",
@@ -949,8 +949,8 @@
       "kind": "provider-documentation",
       "url": "https://learn.microsoft.com/en-us/entra/identity-platform/refresh-tokens",
       "reviewOwner": "Pablo AI",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "microsoft-entra-revoke-user-access",
@@ -959,8 +959,8 @@
       "kind": "provider-documentation",
       "url": "https://learn.microsoft.com/en-us/entra/identity/users/users-revoke-access",
       "reviewOwner": "Pablo AI",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "microsoft-graph-revoke-sign-in-sessions",
@@ -969,8 +969,8 @@
       "kind": "provider-documentation",
       "url": "https://learn.microsoft.com/en-us/graph/api/user-revokesigninsessions",
       "reviewOwner": "Pablo AI",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "microsoft-entra-session-lifetime",
@@ -979,8 +979,8 @@
       "kind": "provider-documentation",
       "url": "https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-session-lifetime",
       "reviewOwner": "Pablo AI",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "microsoft-entra-error-codes",
@@ -989,8 +989,8 @@
       "kind": "provider-documentation",
       "url": "https://learn.microsoft.com/en-us/entra/identity-platform/reference-error-codes",
       "reviewOwner": "Pablo AI",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "microsoft-entra-noninteractive-sign-ins",
@@ -999,8 +999,8 @@
       "kind": "provider-documentation",
       "url": "https://learn.microsoft.com/en-us/entra/identity/monitoring-health/concept-noninteractive-sign-ins",
       "reviewOwner": "Pablo AI",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "microsoft-purview-audit",
@@ -1009,8 +1009,8 @@
       "kind": "provider-documentation",
       "url": "https://learn.microsoft.com/en-us/purview/audit-solutions-overview",
       "reviewOwner": "Pablo AI",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "microsoft-entra-publisher-verification",
@@ -1019,8 +1019,8 @@
       "kind": "provider-documentation",
       "url": "https://learn.microsoft.com/en-us/entra/identity-platform/publisher-verification-overview",
       "reviewOwner": "Pablo AI",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "microsoft-graph-create-event",
@@ -1029,8 +1029,8 @@
       "kind": "provider-documentation",
       "url": "https://learn.microsoft.com/en-us/graph/api/user-post-events",
       "reviewOwner": "Pablo AI",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "microsoft-graph-event-cancel",
@@ -1039,8 +1039,8 @@
       "kind": "provider-documentation",
       "url": "https://learn.microsoft.com/en-us/graph/api/event-cancel",
       "reviewOwner": "Pablo AI",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "microsoft-graph-driveitem-createlink",
@@ -1049,8 +1049,8 @@
       "kind": "provider-documentation",
       "url": "https://learn.microsoft.com/en-us/graph/api/driveitem-createlink",
       "reviewOwner": "Pablo AI",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "microsoft-graph-driveitem-invite",
@@ -1059,8 +1059,8 @@
       "kind": "provider-documentation",
       "url": "https://learn.microsoft.com/en-us/graph/api/driveitem-invite",
       "reviewOwner": "Pablo AI",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "microsoft-work-iq-permissions",
@@ -1069,8 +1069,8 @@
       "kind": "provider-documentation",
       "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/work-iq/permissions",
       "reviewOwner": "Pablo AI",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "microsoft-work-iq-overview",
@@ -1079,8 +1079,8 @@
       "kind": "provider-documentation",
       "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/work-iq/",
       "reviewOwner": "Pablo AI",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "github-organization-roles",
@@ -1089,8 +1089,8 @@
       "kind": "provider-documentation",
       "url": "https://docs.github.com/en/organizations/managing-peoples-access-to-your-organization-with-roles/roles-in-an-organization",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "github-base-permissions",
@@ -1099,8 +1099,8 @@
       "kind": "provider-documentation",
       "url": "https://docs.github.com/en/organizations/managing-user-access-to-your-organizations-repositories/managing-repository-roles/setting-base-permissions-for-an-organization",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "github-install-app",
@@ -1109,8 +1109,8 @@
       "kind": "provider-documentation",
       "url": "https://docs.github.com/en/apps/using-github-apps/installing-a-github-app-from-a-third-party",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "github-protected-branches",
@@ -1119,8 +1119,8 @@
       "kind": "provider-documentation",
       "url": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "github-rulesets",
@@ -1129,8 +1129,8 @@
       "kind": "provider-documentation",
       "url": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "github-code-owners",
@@ -1139,8 +1139,8 @@
       "kind": "provider-documentation",
       "url": "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "github-repository-collaborators",
@@ -1149,8 +1149,8 @@
       "kind": "provider-documentation",
       "url": "https://docs.github.com/en/rest/collaborators/collaborators",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "github-rest-pull-requests",
@@ -1159,8 +1159,8 @@
       "kind": "provider-documentation",
       "url": "https://docs.github.com/en/rest/pulls/pulls",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "google-oauth-audience",
@@ -1169,8 +1169,8 @@
       "kind": "provider-documentation",
       "url": "https://support.google.com/cloud/answer/15549945",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "google-oauth2-refresh-token-expiration",
@@ -1179,18 +1179,18 @@
       "kind": "provider-documentation",
       "url": "https://developers.google.com/identity/protocols/oauth2#expiration",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "google-workspace-mcp-servers",
-      "title": "Configure the Google Workspace MCP servers (Developer Preview)",
+      "title": "Configure the Google Workspace MCP servers (generally available; Classroom and Universal Search in Developer Preview)",
       "publisher": "Google",
       "kind": "provider-documentation",
       "url": "https://developers.google.com/workspace/guides/configure-mcp-servers",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "slack-mcp-server",
@@ -1199,8 +1199,8 @@
       "kind": "provider-documentation",
       "url": "https://docs.slack.dev/ai/slack-mcp-server/",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "atlassian-mcp-get-started",
@@ -1209,8 +1209,8 @@
       "kind": "provider-documentation",
       "url": "https://support.atlassian.com/atlassian-ai-gateway/docs/get-started-with-the-atlassian-remote-mcp-server/",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "atlassian-mcp-settings",
@@ -1219,8 +1219,8 @@
       "kind": "provider-documentation",
       "url": "https://support.atlassian.com/security-and-access-policies/docs/control-atlassian-mcp-server-settings/",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "canva-mcp-access",
@@ -1229,8 +1229,8 @@
       "kind": "provider-documentation",
       "url": "https://www.canva.dev/docs/apps/mcp/access/",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "canva-mcp-tools",
@@ -1239,8 +1239,8 @@
       "kind": "provider-documentation",
       "url": "https://www.canva.dev/docs/apps/mcp/tools/",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "linkedin-api-access",
@@ -1249,8 +1249,8 @@
       "kind": "provider-documentation",
       "url": "https://learn.microsoft.com/en-us/linkedin/shared/authentication/getting-access",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "linkedin-authorization-code-flow",
@@ -1259,8 +1259,8 @@
       "kind": "provider-documentation",
       "url": "https://learn.microsoft.com/en-us/linkedin/shared/authentication/authorization-code-flow",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "linkedin-share-api",
@@ -1269,8 +1269,8 @@
       "kind": "provider-documentation",
       "url": "https://learn.microsoft.com/en-us/linkedin/consumer/integrations/self-serve/share-on-linkedin",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "linkedin-user-agreement",
@@ -1279,88 +1279,88 @@
       "kind": "provider-documentation",
       "url": "https://www.linkedin.com/legal/user-agreement",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-onboarding-decision-register",
-      "title": "Lazurio decision register (main of 2026-11-17): decisions 0062, 0089, 0103, 0162, 0169, 0170, 0172, 0175, 0179, 0185, 0188, 0189, 0201, 0207 and 0211, 0231 and 0234 (roles name their level; no Module role gives an application role), and 0245 to 0247, which supersede 0192 (roles, Buddy, pull requests and Publication, Integrations, Henry, vocabulary, full access, the shell, the first start, entry and questions)",
+      "title": "Lazurio decision register (main of 2026-12-19): decisions 0062, 0089, 0103, 0162, 0169, 0170, 0172, 0175, 0179, 0185, 0188, 0189, 0201, 0207 and 0211, 0231 and 0234 as amended by 0249 (a Module role gives an application role; publication separate from merge), and 0245 to 0247, which supersede 0192; the Owner's transitional administrative acts ended on 2026-11-18",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/fe72f68721e3f9968e8e52cee390af106f4e319c/docs/decision-register.md",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/53648f1c277efb43bac240d128ae64ca4e6e0eac/docs/decision-register.md",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-platform-folder-agent-rules",
-      "title": "LazurioPlatform Folder generator at release v0.1.21: the agent instructions (AGENTS.md) on worktrees, Draft pull requests, Publication only with the user's consent, the question tool, Files links and Integrations",
+      "title": "LazurioPlatform Folder generator on main (19 December 2026): the agent instructions (AGENTS.md) on worktrees, Draft pull requests, Publication only with the user's consent, the question tool, Files links and Integrations",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/8c11468b8f7d90c91ea3a6c618af4b38563c3a56/src/folder/render.ts",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/53648f1c277efb43bac240d128ae64ca4e6e0eac/src/folder/render.ts",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-platform-folder-manual",
-      "title": "LazurioPlatform Folder generator at release v0.1.21: the agents' manual (glossary, roles, the handoff, Publication, where knowledge belongs, work-only Work Environments, content synchronization and removal of a module copy when access ends)",
+      "title": "LazurioPlatform Folder generator on main (19 December 2026): the agents' manual (glossary, roles, the handoff, Publication, where knowledge belongs, work-only Work Environments, content synchronization and removal of a module copy when access ends, Integrations including Microsoft 365 sending where the Organization turns it on)",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/8c11468b8f7d90c91ea3a6c618af4b38563c3a56/src/folder/manual.ts",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/53648f1c277efb43bac240d128ae64ca4e6e0eac/src/folder/manual.ts",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-platform-launchpad-texts",
-      "title": "LazurioPlatform Apps and Settings texts in English and Czech at release v0.1.21: Getting started, the tour, Apps (Aplikace), Files, Integrations (Napojení), Vault (Správce hesel) and Recovery",
+      "title": "LazurioPlatform Apps and Settings texts in English and Czech on main of 2026-12-19: Getting started, the tour, Apps (Aplikace), Files with Documents and Downloads, Integrations (Napojení), Vault (Správce hesel) and Recovery",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/8c11468b8f7d90c91ea3a6c618af4b38563c3a56/src/launchpad/messages.ts",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/53648f1c277efb43bac240d128ae64ca4e6e0eac/src/launchpad/messages.ts",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-platform-getting-started",
-      "title": "LazurioPlatform Getting started at release v0.1.21: the steps checked from the Environment's own state, AI before GitHub, the Organization's download after GitHub",
+      "title": "LazurioPlatform Getting started on main of 2026-12-19: the steps checked from the Environment's own state, AI before GitHub, the Organization's download after GitHub",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/8c11468b8f7d90c91ea3a6c618af4b38563c3a56/src/launchpad/start-view.ts",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/53648f1c277efb43bac240d128ae64ca4e6e0eac/src/launchpad/start-view.ts",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-platform-shell-column-head",
-      "title": "LazurioPlatform shell at release v0.1.21: the header of the left column with the Environment named by its person and its kind, its Settings gear, the Chat, Apps and Automate switch and the setup prompt",
+      "title": "LazurioPlatform shell on main of 2026-12-19: the header of the left column with the Environment named by its person and its kind, its Settings gear, the Chat, Apps and Automate switch and the setup prompt",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/8c11468b8f7d90c91ea3a6c618af4b38563c3a56/src/shell/view.ts",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/53648f1c277efb43bac240d128ae64ca4e6e0eac/src/shell/view.ts",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-platform-shell-texts",
-      "title": "LazurioPlatform shell texts in English and Czech at release v0.1.21: the switch Chat · Apps · Automate (in Czech Chat · Aplikace · Automatizace), the Settings of each kind of Environment and Finish setting up",
+      "title": "LazurioPlatform shell texts in English and Czech on main of 2026-12-19: the switch Chat · Apps · Automate (in Czech Chat · Aplikace · Automatizace), the Settings of each kind of Environment and Finish setting up",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/8c11468b8f7d90c91ea3a6c618af4b38563c3a56/src/shell/messages.ts",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/53648f1c277efb43bac240d128ae64ca4e6e0eac/src/shell/messages.ts",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-platform-onboarding-decisions",
       "title": "LazurioPlatform decisions F24, F35, F36 (with its addendum of 2026-11-06 on the Czech names), F42, F51 and F56: Organization applications as Modules, Files, the shell, Integrations, Chat starting in the Folder and the page guide",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/fe72f68721e3f9968e8e52cee390af106f4e319c/docs/decisions.md",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/53648f1c277efb43bac240d128ae64ca4e6e0eac/docs/decisions.md",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "github-about-pull-requests",
@@ -1387,50 +1387,50 @@
       "title": "Lazurio Root GEN3 record, access between one person's Machines (Czech): conventions for device and server names, one services Machine per server and IPv4 ranges per Conglomerate Host; its rules of access, formerly decision 0155, are superseded by decisions 0245 and 0246",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/HumanAndMachines/Lazurio/blob/31028d51893b2f7caa4a723dbe0081b4f17fbada/manual/operator-machine-access.md",
+      "url": "https://github.com/HumanAndMachines/Lazurio/blob/15d61b991f11f9c8778848244e9c1b9e8d979093/manual/operator-machine-access.md",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-root-conglomerate-owner-administration",
       "title": "Lazurio Root GEN3 record, administration of a Conglomerate Host by the Organization Owners (Czech): the standard for named identities, exact grants, revocation and recovery; decisions 0245 to 0247 apply where it differs",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/HumanAndMachines/Lazurio/blob/31028d51893b2f7caa4a723dbe0081b4f17fbada/manual/conglomerate-owner-administration.md",
+      "url": "https://github.com/HumanAndMachines/Lazurio/blob/15d61b991f11f9c8778848244e9c1b9e8d979093/manual/conglomerate-owner-administration.md",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-root-hosted-machine-handover",
       "title": "Lazurio Root GEN3 record, handover of a hosted Machine and the user's onboarding (Czech): the two separate outcomes of a target contract",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/HumanAndMachines/Lazurio/blob/31028d51893b2f7caa4a723dbe0081b4f17fbada/manual/hosted-machine-handover.md",
+      "url": "https://github.com/HumanAndMachines/Lazurio/blob/15d61b991f11f9c8778848244e9c1b9e8d979093/manual/hosted-machine-handover.md",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-environment-access-model-device-approval",
       "title": "Lazurio Root GEN3 record (Czech), Environment access model: device approval by the Organization Admin through a service on the Conglomerate Host, the reviewed fallback and no access before approval (addendum of 2026-11-01 to decision 0192, which the public register supersedes by decisions 0245 to 0247)",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/HumanAndMachines/Lazurio/blob/31028d51893b2f7caa4a723dbe0081b4f17fbada/manual/environment-access-model.md",
+      "url": "https://github.com/HumanAndMachines/Lazurio/blob/15d61b991f11f9c8778848244e9c1b9e8d979093/manual/environment-access-model.md",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-device-node-names",
-      "title": "Lazurio Platform v0.1.22 agent manual, Adding a computer to a tailnet, steps 1 to 5 (unchanged on main): the login from Lazurio or the tailnet's administrator, never from the OS account; a new computer named <login>-<device> with --hostname at its first sign-in; a wrong name fixed with tailscale set --hostname while the device is not approved; never renamed on the Conglomerate Host; a -1 suffix is not success; an approved device is not renamed for convention",
+      "title": "Lazurio Platform agent manual on main of 2026-12-19 (unchanged since v0.1.22), Adding a computer to a tailnet, steps 1 to 5: the login from Lazurio or the tailnet's administrator, never from the OS account; a new computer named <login>-<device> with --hostname at its first sign-in; a wrong name fixed with tailscale set --hostname while the device is not approved; never renamed on the Conglomerate Host; a -1 suffix is not success; an approved device is not renamed for convention",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/src/folder/manual.ts#L2882-L2898",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/53648f1c277efb43bac240d128ae64ca4e6e0eac/src/folder/manual.ts#L3391-L3407",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "headscale-connect-apple",
@@ -1439,8 +1439,8 @@
       "kind": "provider-documentation",
       "url": "https://headscale.net/stable/usage/connect/apple/",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "headscale-connect-android",
@@ -1449,8 +1449,8 @@
       "kind": "provider-documentation",
       "url": "https://headscale.net/stable/usage/connect/android/",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "tailscale-custom-control-server",
@@ -1459,8 +1459,8 @@
       "kind": "provider-documentation",
       "url": "https://tailscale.com/docs/how-to/set-up-custom-coordination-server",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "tailscale-machine-names",
@@ -1469,8 +1469,8 @@
       "kind": "provider-documentation",
       "url": "https://tailscale.com/docs/concepts/machine-names",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "tailscale-install-ios",
@@ -1479,8 +1479,8 @@
       "kind": "provider-documentation",
       "url": "https://tailscale.com/docs/install/ios",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "tailscale-install-android",
@@ -1489,8 +1489,8 @@
       "kind": "provider-documentation",
       "url": "https://tailscale.com/docs/install/android",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "tailscale-install-macos",
@@ -1499,8 +1499,8 @@
       "kind": "provider-documentation",
       "url": "https://tailscale.com/docs/install/mac",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "tailscale-system-policies",
@@ -1509,8 +1509,8 @@
       "kind": "provider-documentation",
       "url": "https://tailscale.com/docs/features/tailscale-system-policies",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "tailscale-android-package",
@@ -1519,8 +1519,8 @@
       "kind": "provider-documentation",
       "url": "https://pkgs.tailscale.com/stable/#android",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "tailscale-install-windows-msi",
@@ -1529,8 +1529,8 @@
       "kind": "provider-documentation",
       "url": "https://tailscale.com/docs/install/windows/msi",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "tailscale-cli-login-output",
@@ -1539,8 +1539,8 @@
       "kind": "public-source",
       "url": "https://github.com/tailscale/tailscale/blob/v1.104.5/cmd/tailscale/cli/up.go",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "microsoft-powershell-call-operator",
@@ -1549,8 +1549,8 @@
       "kind": "provider-documentation",
       "url": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_operators",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "microsoft-windows-terminal-interaction",
@@ -1559,58 +1559,58 @@
       "kind": "provider-documentation",
       "url": "https://learn.microsoft.com/en-us/windows/terminal/customize-settings/interaction",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-agent-manual-device-enrollment",
-      "title": "Lazurio Platform v0.1.22 agent manual, Adding a computer to a tailnet, step 6 (unchanged on main): tailnet registration grants no access yet; the Organization Admin approves the exact device through the network administrator's managed procedure; do not assume a device list in the Organization overview",
+      "title": "Lazurio Platform agent manual on main of 2026-12-19 (unchanged since v0.1.22), Adding a computer to a tailnet, step 6: tailnet registration grants no access yet; the Organization Admin approves the exact device through the network administrator's managed procedure; do not assume a device list in the Organization overview",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/src/folder/manual.ts#L2902",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/53648f1c277efb43bac240d128ae64ca4e6e0eac/src/folder/manual.ts#L3411",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-decision-register-admin-ai",
-      "title": "Lazurio decision register (main of 2026-11-17): the AI source of a Work Environment (0229, amended by 0245 on 2026-11-14), ChatGPT pairing (0215, amended by 0240 on 2026-11-12) and the retired public-DNS mode that only the reference Organization still runs (0213); 0228 and 0192 are superseded by 0245 to 0247",
+      "title": "Lazurio decision register on main of 2026-12-19: the AI source of a Work Environment (0229, amended on 2026-12-16 to direct provider sign-in, implementation pending), ChatGPT pairing (0215, amended by 0240 and on 2026-12-16), the public-DNS mode (0213, superseded by 0243, 0246 and 0247); 0228 and 0192 are superseded by 0245 to 0247",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/7db84856de0181645884f18893aa9579804c20eb/docs/decision-register.md",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/53648f1c277efb43bac240d128ae64ca4e6e0eac/docs/decision-register.md",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-platform-launchpad-texts-pairing",
-      "title": "Launchpad message catalog at release v0.1.22 of 17 November 2026: Getting started's AI step and Settings → Connections (phone pairing, computer)",
+      "title": "Launchpad message catalog on main of 2026-12-19: Getting started's AI step and Settings → Connections (phone pairing, computer)",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/src/launchpad/messages.ts",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/53648f1c277efb43bac240d128ae64ca4e6e0eac/src/launchpad/messages.ts",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-decision-0230-request",
-      "title": "Decision 0230 in the register (main of 2026-11-17): people ask the Organization Admin through Lazurio, a new module among the kinds of request, the interim request as an issue in the root repository, and until the Admin role is deployed an active Organization Owner answers requests without access to Environments",
+      "title": "Decision 0230 in the register (main of 2026-12-19, amended 2026-12-06 and 2026-12-16): people ask the Organization Admin through Lazurio, a new module among the kinds of request, the interim request as an issue in the root repository, and until the Admin role is deployed an active Organization Owner answers requests without access to Environments",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/7db84856de0181645884f18893aa9579804c20eb/docs/decision-register.md#0230--people-ask-the-organization-admin-through-lazurio-with-one-kind-of-request-for-everything-the-admin-does",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/53648f1c277efb43bac240d128ae64ca4e6e0eac/docs/decision-register.md#0230--people-ask-the-organization-admin-through-lazurio-with-one-kind-of-request-for-everything-the-admin-does",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-platform-folder-admin-request",
-      "title": "LazurioPlatform Folder skill admin-request at release v0.1.22 (in releases since v0.1.21): the agent checks that a matter is the Organization Admin's, collects what the Admin needs, files the request as an issue and gives the link, or a text to send without access",
+      "title": "LazurioPlatform Folder skill admin-request on main of 2026-12-19: the agent checks that a matter is the Organization Admin's, collects what the Admin needs, files the request as an issue and gives the link, or a text to send without access",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/src/folder/skill-admin-request.ts",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/53648f1c277efb43bac240d128ae64ca4e6e0eac/src/folder/skill-admin-request.ts",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-platform-module-standard-v0-1-20",
@@ -1619,88 +1619,88 @@
       "kind": "public-source",
       "url": "https://github.com/Lazurio/LazurioPlatform/blob/5edbc2b7ebf53aec4e116663db60021d24593dbe/docs/module-standard.md",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-platform-module-standard",
-      "title": "Lazurio Module Standard at release v0.1.22: a Module is one Git repository, where Organization and personal Modules live, a Module without an App, the Organization Admin creates an Organization's Module (an active Organization Owner until that role is deployed) once the user confirms the plan, generations name the data layer (app/v1 content in the App, app/v2 in data/v2/, app/v3 repository-db in <owner>/<module>-data, app/v4 Dolt, decided), at most two generations, an existing Module keeps its directory until a planned transition",
+      "title": "Lazurio Module Standard on main of 2026-12-19: a Module is one Git repository, where Organization and personal Modules live, a Module without an App, the Organization Admin creates an Organization's Module (an active Organization Owner until that role is deployed) once the user confirms the plan, generations V0 to V4 name the data layer, at most two generations, an existing Module keeps its directory until a planned transition",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/module-standard.md",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/53648f1c277efb43bac240d128ae64ca4e6e0eac/docs/module-standard.md",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-platform-stack-profiles",
-      "title": "LazurioPlatform stack profiles at release v0.1.22: the data layer of each generation, app-data and app-database, no scaffold or template for app/v4 before #818",
+      "title": "LazurioPlatform stack profiles on main of 2026-12-19 (release 2027.06): the data layer of each generation, app-data and app-database, the module databases contract and no template for app/v4 before it is accepted and implemented",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/stack-profiles.md",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/53648f1c277efb43bac240d128ae64ca4e6e0eac/docs/stack-profiles.md",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-platform-module-parts-f14",
-      "title": "LazurioPlatform decision F14 at release v0.1.22, second addendum of 2026-11-05: a module is one area of your work that keeps together the process agents follow (AGENTS.md and skills), the data and the app, with a repository on GitHub under them; the ladder of generations; the skill new-module",
+      "title": "LazurioPlatform decision F14 on main at 53648f1 (2026-12-19), condensed 2026-11-30: a module is one area of your work that keeps together the process agents follow (AGENTS.md and skills), the data and the app, with a repository on GitHub under them; the ladder of generations; the skill new-module",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/decisions.md#f14--agent-manuals-live-in-the-lazurio-folder",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/53648f1c277efb43bac240d128ae64ca4e6e0eac/docs/decisions.md#f14--agent-manuals-live-in-the-lazurio-folder",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-platform-decision-f52",
-      "title": "LazurioPlatform decision F52: one module generator, a person's own modules in their Personalspace",
+      "title": "LazurioPlatform decision F52 on main of 2026-12-19: one module generator, a person's own modules in their Personalspace (with the target amendment of 2026-12-17 by 0254 point 10)",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/5edbc2b7ebf53aec4e116663db60021d24593dbe/docs/decisions.md#f52--one-module-generator-in-the-platform-a-persons-own-modules-in-their-personalspace",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/53648f1c277efb43bac240d128ae64ca4e6e0eac/docs/decisions.md#f52--one-module-generator-in-the-platform-a-persons-own-modules-in-their-personalspace",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-platform-content-sync",
-      "title": "LazurioPlatform content synchronization at release v0.1.22: at start and every hour, and at once on Check access, an attempt that a blocked root or a denied or failed operation stops, an absent declared module cloned once it is readable, not a restricted slot and not on a Team Environment, and a copy whose access proved to have ended deleted on a Work Environment assigned to a person (F72), kept elsewhere",
+      "title": "LazurioPlatform content synchronization on main at 53648f1 (2026-12-19): at start and every hour, and at once on Check access, an attempt that a blocked root or a denied or failed operation stops, an absent declared module cloned once it is readable, not a restricted slot and not on a Team Environment, and a copy whose access proved to have ended deleted on a Work Environment assigned to a person (F72), kept elsewhere",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/content-sync.md",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/53648f1c277efb43bac240d128ae64ca4e6e0eac/docs/content-sync.md",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-platform-new-module-tile",
-      "title": "LazurioPlatform Apps at release v0.1.22: who is offered New module (an Organization Owner on GitHub founds the module, an active Organization Member gets the tile muted with a lock and asks the Organization Admin, the holder of a personal space founds one there), and the tile opens the New module dialog",
+      "title": "LazurioPlatform Apps on main of 2026-12-19: who is offered New module (an Organization Owner on GitHub founds the module, an active Organization Member gets the tile muted with a lock and asks the Organization Admin, the holder of a personal space founds one there), and the tile opens the New module dialog",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/src/launchpad/catalog-panel.ts#L904-L939",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/53648f1c277efb43bac240d128ae64ca4e6e0eac/src/launchpad/catalog-panel.ts#L963-L998",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-platform-module-texts",
-      "title": "LazurioPlatform Apps texts in English and Czech at release v0.1.22: Apps (Aplikace), New module with Create with an agent or, for an Organization Member, The Organization Admin creates it (Zakládá Admin Organizace), the New module dialog (What should the module do?, Open in Chat, Request to the Organization Admin), Check access (Zkontrolovat přístupy), Marketplace, App templates, Add to Organization and Ask the Organization Admin (Požádat Admina Organizace)",
+      "title": "LazurioPlatform Apps texts in English and Czech on main of 2026-12-19: Apps (Aplikace), New module with Create with an agent or, for an Organization Member, The Organization Admin creates it (Zakládá Admin Organizace), the New module dialog (What should the module do?, Open in Chat, Request to the Organization Admin), Check access (Zkontrolovat přístupy), Marketplace, App templates, Add to Organization and Ask the Organization Admin (Požádat Admina Organizace)",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/src/launchpad/messages.ts",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/53648f1c277efb43bac240d128ae64ca4e6e0eac/src/launchpad/messages.ts",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-platform-prompt-handoff",
-      "title": "LazurioPlatform Launchpad development at release v0.1.22: the New module dialog opens Chat in a new thread with the prepared brief, not sent; an Organization Member's brief asks the agent for a request to the Organization Admin; never on a Team Environment; the Environment browser in the right panel",
+      "title": "LazurioPlatform Launchpad development on main of 2026-12-19: the New module dialog opens Chat in a new thread with the prepared brief, not sent; an Organization Member's brief asks the agent for a request to the Organization Admin; never on a Team Environment; the Environment browser in the right panel",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/launchpad-development.md#prompt-hand-off-to-chat",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/53648f1c277efb43bac240d128ae64ca4e6e0eac/docs/launchpad-development.md#prompt-hand-off-to-chat",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-platform-release-v0-1-20",
@@ -1709,8 +1709,8 @@
       "kind": "public-source",
       "url": "https://github.com/Lazurio/LazurioPlatform/releases/tag/v0.1.20",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-platform-release-v0-1-21",
@@ -1719,48 +1719,48 @@
       "kind": "public-source",
       "url": "https://github.com/Lazurio/LazurioPlatform/releases/tag/v0.1.21",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-platform-marketplace",
-      "title": "LazurioPlatform Marketplace at release v0.1.22: the entry at the bottom of Apps, offers read from the registry Lazurio/marketplace without a Lazurio release, what Add to Organization does, and Ask the Organization Admin for an Organization Member",
+      "title": "LazurioPlatform Marketplace on main of 2026-12-19: the entry at the bottom of Apps, offers read from the registry Lazurio/marketplace without a Lazurio release, what Add to Organization does, Ask the Organization Admin for an Organization Member, and the personal space as a target",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/marketplace.md",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/53648f1c277efb43bac240d128ae64ca4e6e0eac/docs/marketplace.md",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-marketplace-registry",
-      "title": "Lazurio Marketplace registry at a43cf16 (12 November 2026): one record per template, a curator's merge is the listing and a new template needs no Lazurio release (seven released templates at that commit); a listing grants no access, installs nothing and is no consent to publish",
+      "title": "Lazurio Marketplace registry at 1bdcb24 (8 December 2026): one record per template, a curator's merge is the listing and a new template needs no Lazurio release (eight released templates at that commit); a listing grants no access, installs nothing and is no consent to publish",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/marketplace/blob/a43cf16a1c0a2616d62e6b8b0b44c3924fc530fa/README.md",
+      "url": "https://github.com/Lazurio/marketplace/blob/1bdcb242ddff11e4f647f577ff6f2989ca74ea45/README.md",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-template-adoption",
-      "title": "Mission Control template 4.1.2, adoption: the agent shows a plan, an active Owner creates the Module, otherwise the agent prepares a request",
+      "title": "Mission Control template 4.6.2, adoption into an Organization or a personal space: the agent shows a plan, an active Owner creates the Organization's Module, otherwise the agent prepares a request",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/LazurioTemplates/mission-control/blob/42141bbd3d59f05e1de950530f68119eecd6736e/docs/adoption.md",
+      "url": "https://github.com/LazurioTemplates/mission-control/blob/86e2c373210908cf7386d1caaced783b2158afca/docs/adoption.md",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-platform-register-modules",
-      "title": "Lazurio decision register on main (17 November 2026): decisions 0162, 0171, 0172, 0186, 0193, 0196, 0198, 0203, 0209 (with its amendment of 2026-11-11), 0213 (public-DNS mode retired), 0232 and 0239",
+      "title": "Lazurio decision register on main of 2026-12-19: decisions 0162, 0171, 0172, 0186, 0193, 0196, 0198, 0203, 0209 (Server services and the separate application host, amended 2026-12-16), 0213 (superseded by 0243, 0246 and 0247), 0232 and 0239",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/7db84856de0181645884f18893aa9579804c20eb/docs/decision-register.md",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/53648f1c277efb43bac240d128ae64ca4e6e0eac/docs/decision-register.md",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-platform-app-database-connection-question",
@@ -1769,28 +1769,28 @@
       "kind": "public-source",
       "url": "https://github.com/Lazurio/LazurioPlatform/issues/818",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-decision-0234-role-names",
-      "title": "Decision 0234 in the register (main of 2026-11-17): the names of access roles in Czech and English, their identifiers and deployed values; amended on 2026-11-13 (until the Organization Admin role is deployed, an active Organization Owner performs its administrative acts without access to Environments), on 2026-11-15 (one Organization Owner; setting up the Organization in Lazurio) and on 2026-11-17 (no Module role gives an application role; Organization Module and Organization Application)",
+      "title": "Decision 0234 in the register (main of 2026-12-19): the names of access roles in Czech and English, their identifiers and deployed values; amended on 2026-11-13, 2026-11-15, 2026-11-17 (by 0249: a Module role gives an application role; Module and Application), 2026-11-18 (only an appointed Organization Admin performs the Admin's acts; integrator and server operator) and 2026-12-17 (Module Maintainer and publication)",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/7db84856de0181645884f18893aa9579804c20eb/docs/decision-register.md#0234--the-names-of-access-roles-one-vocabulary-for-every-text-screen-and-agent",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/53648f1c277efb43bac240d128ae64ca4e6e0eac/docs/decision-register.md#0234--the-names-of-access-roles-one-vocabulary-for-every-text-screen-and-agent",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-decision-register-network-0246",
-      "title": "Decision 0246 in the register (main of 2026-11-17): the network, one Headscale user per person in each tailnet whose name grants nothing, and a Personal Environment, which is not a device; with 0245, the frozen lowercase login is only a network and DNS slug; 0245 and 0246 supersede decision 0155; in force as the target model, the transition is not complete",
+      "title": "Decision 0246 in the register (main of 2026-12-19): the network, one Headscale user per person in each tailnet whose name grants nothing, and a Personal Environment, which is not a device; with 0245, the frozen lowercase login is only a network and DNS slug; 0245 and 0246 supersede decision 0155; in force as the target model, the transition is not complete",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/7db84856de0181645884f18893aa9579804c20eb/docs/decision-register.md#0246--the-network-every-environment-in-one-tailnet-conglomerates-lazurios-personal-tailnet-and-one-way-edges",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/53648f1c277efb43bac240d128ae64ca4e6e0eac/docs/decision-register.md#0246--the-network-every-environment-in-one-tailnet-conglomerates-lazurios-personal-tailnet-and-one-way-edges",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-decision-0236-mission-control-readers",
@@ -1807,30 +1807,30 @@
       "title": "Lazurio documentation README: app generation app/v2 and data generation data/v2 in one repository",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/documentation/blob/5a7c2884c64757e26dc9330625231b30c5fb235f/README.md",
+      "url": "https://github.com/Lazurio/documentation/blob/a2a2288ed87578b995b84c1eb14080ba509fbc26/README.md",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-decision-register-access-0245-0247",
-      "title": "Lazurio decision register on main at 0eb2e3a (2026-11-18): decisions 0245 (who is who in an Organization: its Deployment Repo holds the boundaries of trust and Lazurio Auth their use), 0246 (the network: every Environment only through a tailnet, Conglomerates and Lazurio's personal tailnet) and 0247 (entry into an Environment and its record), with their amendments of 2026-11-17; in force as the target model, the transition is not complete; they consolidate decisions 0192, 0202, 0224, 0228, 0243 and 0244; and decision 0234's interim rule (until the Organization Admin role is deployed, an active Organization Owner performs the Admin's administrative acts and gets no access to Environments by them). 0246's 'What runs today' sentence that no tailnet uses the sign-in with the Lazurio account yet is out of date: per the owner's answer of 2026-11-18 people sign in to Organization tailnets with their Lazurio account today, as the guides say (LazurioPlatform#1086)",
+      "title": "Lazurio decision register on main at 53648f1 (2026-12-19): decisions 0245 (who is who in an Organization), 0246 (the network) and 0247 (entry into an Environment and its record), with amendments to 2026-12-16; in force as the target model, the transition is not complete. Decision 0234's interim rule ended on 2026-11-18 (0245 amendment on the integrator and the server operator): only an appointed Organization Admin performs the Admin's administrative acts. 0246's 'What runs today' sentence that no tailnet uses the sign-in with the Lazurio account yet is out of date per the owner's answer of 2026-11-18 (LazurioPlatform#1086)",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/0eb2e3aea1e89d4ad8ddf0a0ff9414711b12f9fc/docs/decision-register.md#0245--who-is-who-in-an-organization-its-deployment-repo-holds-the-boundaries-of-trust-and-lazurio-auth-holds-their-use",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/53648f1c277efb43bac240d128ae64ca4e6e0eac/docs/decision-register.md#0245--who-is-who-in-an-organization-its-deployment-repo-holds-the-boundaries-of-trust-and-lazurio-auth-holds-their-use",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-18",
-      "reviewDueAt": "2026-12-18"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-user-roles-current",
       "title": "User and agent terminology: F30 with the 20 and 21 October addenda",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/4681f49720fa7a6a7ceaac6ec07f8bd05d4e2193/docs/decisions.md#f30--the-operator-replaces-the-principal",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/53648f1c277efb43bac240d128ae64ca4e6e0eac/docs/decisions.md#f30--the-operator-replaces-the-principal",
       "reviewOwner": "Anna Blazickova",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "tailscale-winget-package",
@@ -1839,8 +1839,8 @@
       "kind": "public-source",
       "url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/t/Tailscale/Tailscale",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "tailscale-cli-reference",
@@ -1849,8 +1849,8 @@
       "kind": "provider-documentation",
       "url": "https://tailscale.com/docs/reference/tailscale-cli",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "tailscale-status-auth-url",
@@ -1859,8 +1859,8 @@
       "kind": "public-source",
       "url": "https://github.com/tailscale/tailscale/blob/v1.104.5/ipn/ipnstate/ipnstate.go#L43-L48",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "tailscale-macos-sysext",
@@ -1869,8 +1869,8 @@
       "kind": "provider-documentation",
       "url": "https://tailscale.com/docs/concepts/macos-sysext",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "headscale-auth-success-page",
@@ -1879,8 +1879,8 @@
       "kind": "public-source",
       "url": "https://github.com/juanfont/headscale/blob/v0.29.4/hscontrol/oidc.go#L1031-L1044",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "tailscale-macos-bundle-ids",
@@ -1889,8 +1889,8 @@
       "kind": "public-source",
       "url": "https://github.com/tailscale/tailscale/blob/v1.104.5/version/prop.go#L26-L29",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-17",
-      "reviewDueAt": "2026-12-17"
+      "reviewedAt": "2026-12-19",
+      "reviewDueAt": "2027-01-19"
     },
     {
       "id": "lazurio-buddy-gen4-sign",

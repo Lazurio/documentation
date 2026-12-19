@@ -77,7 +77,8 @@ its runbook names as the most frequent one.
   Environment's sign-in is its own grant, so many sign-ins of one account
   through the same client count toward that limit.
 - **Official MCP servers.** Google's Workspace MCP servers for Gmail, Drive,
-  Docs, Sheets, Slides, Calendar, Chat and Classroom are a Developer Preview.
+  Docs, Sheets, Slides, Calendar, Chat, Tasks and the People API are generally
+  available; the Classroom server is still a Developer Preview.
   They need the APIs and MCP services enabled in your own Google Cloud
   project, an OAuth consent screen and your own OAuth client ID and secret, with the
   option "Use this client for an AI-powered agent" selected on that client.
@@ -155,19 +156,22 @@ Lazurio recorded these on 24 July 2026.
 
 ## GitHub
 
-Lazurio recorded this on 17 October 2026 while building the broker of the
+Lazurio recorded this on 17 October 2026, and extended it on 10 December 2026, while building the broker of the
 Lazurio for GitHub app, with the evidence in
 [issue 23 of its public repository](https://github.com/Lazurio/github-app/issues/23).
 
-- For an installation that accepted the Issues permission, every installation
-  token Lazurio tested could open an issue in a public repository, whatever
-  permissions the token asked for and whatever repository it was limited to,
-  including a public repository of an unrelated owner. GitHub named
-  `issues=write` as the accepted permission but did not enforce it.
+- Every installation token Lazurio tested could open an issue in a public
+  repository, whatever permissions the token asked for and whatever repository
+  it was limited to, including a public repository of an unrelated owner.
+  GitHub named `issues=write` as the accepted permission but did not enforce it.
   Commenting was refused for every such token, and editing, closing and
-  reopening were refused for a read-only token. An installation without the
-  Issues permission was not tested. A read-only token therefore does not stop
-  someone with access to it from opening issues in public repositories.
+  reopening were refused for a read-only token.
+- On 9 December 2026 the same held for a test app without the Issues
+  permission at all, installed on one public repository: its tokens opened
+  issues there and in another public repository of the same organization.
+  Neither removing the Issues permission nor narrowing the installation stops
+  this, so a read-only token does not stop someone with access to it from
+  opening issues in public repositories.
 
 ## Composio
 

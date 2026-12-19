@@ -41,13 +41,15 @@ Každá role říká, na jaké úrovni platí (rozhodnutí 0234):
 - **Organizace:** **Vlastník Organizace** vlastní její GitHub Organization,
   **Admin Organizace** spravuje členy, Teamy, přístupy a Prostředí Organizace
   a každý další je **Člen Organizace**. Správní úkony Admina Organizace, třeba
-  schvalování zařízení a odpovědi na žádosti, dnes dělá aktivní Vlastník
-  Organizace a vstup do žádného Prostředí jimi nezískává. Pro GEN4 je Admin
-  Organizace rozhodnutý jako role Lazuria, kterou jmenuje Vlastník Organizace
-  (rozhodnutí 0245, zatím nenasazené).
+  schvalování zařízení a odpovědi na žádosti, dělá jen jmenovaný Admin
+  Organizace; Vlastník Organizace, který je chce dělat, jmenuje Adminem sám
+  sebe (rozhodnutí 0245). Pro GEN4 je Admin Organizace rozhodnutý jako role
+  Lazuria, kterou jmenuje Vlastník Organizace (role v Lazurio Auth zatím
+  nenasazená).
 - **Modul:** **Čtenář modulu** ho čte a nic nemění, **Přispěvatel modulu**
   ho staví a navrhuje změny a **Správce modulu** navíc smí mergovat jeho
-  chráněnou `main` a vydat ho.
+  chráněnou `main` podle pravidel repozitáře; publikace potřebuje samostatné
+  oprávnění (rozhodnutí 0249).
 - **Aplikace:** **Admin aplikace** a **Uživatel aplikace** smějí to, co
   dovolí pravidlo Organizace v modulu. Tyto role v aplikaci jsou rozhodnuté,
   ale zatím nenasazené (rozhodnutí 0231).

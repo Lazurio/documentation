@@ -170,8 +170,9 @@ K tabulce tři poznámky:
   vedle staré, převod dat a nakonec přepnutí výchozí aplikace, o kterém rozhoduje
   Správce modulu nebo uživatel. Modul drží nejvýš dvě generace.
 - **`v4` dnes.** Šablona neexistuje, `lazurio module create` pro ni nemá stack
-  a jak aplikace dostane připojení bez `.env`, je [otevřená
-  otázka](https://github.com/Lazurio/LazurioPlatform/issues/818). Rozhodnutý
+  a jak aplikace dostane připojení bez `.env`, popisuje
+  [smlouva o databázích modulů](https://github.com/Lazurio/LazurioPlatform/blob/53648f1c277efb43bac240d128ae64ca4e6e0eac/docs/module-databases.md)
+  ([#818](https://github.com/Lazurio/LazurioPlatform/issues/818)); strana Platformy zatím postavená není. Rozhodnutý
   návrh počítá s primární databází na jednom serveru, horkou zálohou na druhém
   serveru, pokud ho Organizace má, a s kopií celé databáze každých 15 minut do
   Google Cloud Storage ve vlastním projektu Organizace v EU. Prostředí se

@@ -75,8 +75,9 @@ Once the change is done:
 
 ## What is still coming
 
-Decision 0229 is decided but not yet deployed. When it is, the Organization Admin will set
-the source per Environment in the Organization overview. You will ask for
-the other source right in Getting started, and you will see there when a
-change is under way. Until then the Organization Admin makes the change by a reviewed
-change to the Organization's server configuration.
+Decision 0229 was amended on 16 December 2026 and is not yet deployed. As the
+target, you sign in to AI directly with each provider's official sign-in, and
+the Organization Admin decides which providers your Organization's
+Environments may use. Where no permitted provider is left, Lazurio says why AI
+is unavailable. The pool and the switching described above are not part of
+that target.
