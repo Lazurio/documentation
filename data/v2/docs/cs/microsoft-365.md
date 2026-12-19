@@ -99,7 +99,8 @@ Všechna oprávnění jsou delegovaná. Microsoft uvádí, že s delegovaným
 oprávněním aplikace nedosáhne na nic, k čemu nemá přístup přihlášený uživatel.
 Aplikace nežádá nic k adresáři, uživatelům, skupinám ani nastavení tenantu.
 Připojený účet administrátora proto dosáhne jen na poštu, kalendáře, soubory a weby,
-tam ale na všechno, k čemu má přístup tento účet.
+s Teams i na chaty, zprávy v kanálech a přepisy schůzek, tam ale na všechno,
+k čemu má přístup tento účet.
 
 | Oprávnění | Popis Microsoftu | Co to znamená pro agenty |
 | --- | --- | --- |
@@ -179,7 +180,10 @@ administrátora.
    pro přihlášení kódem zařízení. Platformu Web ani Single-page application
    nepřidávejte.
 4. **API permissions.** Přidejte devět delegovaných oprávnění Microsoft Graph
-   z tabulky a zvolte „Grant admin consent for &lt;tenant&gt;“.
+   z tabulky. Přidejte i oprávnění částí a přepínačů, které Organizace zvolila:
+   šest oprávnění Teams pro `microsoft_teams`, `Mail.Send` pro `send_mail`
+   a `Sites.ReadWrite.All` pro `write_sites`. Pak zvolte „Grant admin consent
+   for &lt;tenant&gt;“.
 5. **Certificates & secrets.** Nic nepřidávejte. Microsoft uvádí, že veřejný
    klient při výměně autorizačního kódu tajný klíč ani certifikát používat
    nesmí.

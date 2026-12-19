@@ -100,8 +100,8 @@ All permissions are delegated. Microsoft states that with a delegated
 permission the app can't access anything the signed-in user couldn't access.
 The app asks for nothing about the directory, users, groups or tenant settings.
 An administrator account connected through it therefore reaches only mail,
-calendars, files and sites, but everything there that the account itself can
-access.
+calendars, files and sites, and with Teams also chats, channel messages and
+meeting transcripts, but everything there that the account itself can access.
 
 | Permission | Microsoft's description | What it means for agents |
 | --- | --- | --- |
@@ -181,7 +181,10 @@ administrator account.
    off: Microsoft uses it for flows without a redirect URI, such as the device
    code flow. Add no Web or single-page application platform.
 4. **API permissions.** Add the nine delegated Microsoft Graph permissions from
-   the table, then select "Grant admin consent for &lt;tenant&gt;".
+   the table. Add also the permissions of the parts and switches the
+   Organization chose: the six Teams permissions for `microsoft_teams`,
+   `Mail.Send` for `send_mail` and `Sites.ReadWrite.All` for `write_sites`.
+   Then select "Grant admin consent for &lt;tenant&gt;".
 5. **Certificates & secrets.** Add nothing. Microsoft states that public clients
    must not use secrets or certificates when they redeem an authorization code.
 6. **Limit who may connect.** This step is required. In Enterprise apps → the
