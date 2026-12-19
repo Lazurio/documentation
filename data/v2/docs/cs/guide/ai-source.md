@@ -73,7 +73,8 @@ Po změně:
 
 ## Co se teprve chystá
 
-Rozhodnutí 0229 je přijaté, ale zatím není nasazené. Až bude, nastaví Admin Organizace
-zdroj pro jednotlivá Prostředí v Přehledu Organizace. Vy o druhý zdroj
-požádáte přímo v Začínáme a tam také uvidíte, že změna probíhá. Do té doby
-Admin Organizace změnu provede reviewovanou úpravou serverového nastavení Organizace.
+Rozhodnutí 0229 bylo 16. prosince 2026 změněno a zatím není nasazené. Cílově
+se k AI přihlašujete přímo oficiálním přihlášením každého poskytovatele
+a Admin Organizace určuje, které poskytovatele smějí Prostředí Organizace
+používat. Kde žádný povolený poskytovatel nezbývá, Lazurio řekne, proč AI
+není k dispozici. Pool a přepínání popsané výše do tohoto cíle nepatří.

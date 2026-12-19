@@ -180,9 +180,9 @@ do Prostředí přístup nemá.
 
 **Admin Organizace** Spravuje členy, Teamy, přístupy a Prostředí Organizace;
 tím ale nezískává přístup do cizího Personalspace ani do ničího Osobního
-Prostředí. Správní úkony Admina Organizace, třeba schvalování zařízení
-a odpovědi na žádosti, dnes dělá aktivní Vlastník Organizace a vstup do
-žádného Prostředí jimi nezískává. Pro GEN4 je rozhodnutý jako role Lazuria,
+Prostředí. Správní úkony, třeba schvalování zařízení a odpovědi na
+žádosti, dělá jen jmenovaný Admin Organizace; Vlastník Organizace ho
+nezastupuje (od 18. 11. 2026). Pro GEN4 je rozhodnutý jako role Lazuria,
 kterou jmenuje Vlastník Organizace (zatím nenasazená).
 
 **Člen Organizace** Každý další člověk v Organizaci. Co smí, plyne z jeho
@@ -191,12 +191,14 @@ na GitHubu nepotřebuje; zatím rozhoduje živé členství v GitHub Organizatio
 Podle [rozhodnutí 0236](https://github.com/Lazurio/LazurioPlatform/blob/cfbd1b3cf2887f4f254f2fa63a20f5f90e8ef26f/docs/decision-register.md#0236--mission-control-is-every-members-each-organization-member-reads-it-and-proposes-through-issues) má každý Člen Organizace v jejím Mission Controlu mít aspoň roli Čtenář modulu a návrhy podávat jako issues (zatím nenasazené).
 
 **Čtenář modulu** Čte zdrojový kód modulu a nic nemění. Na GitHubu oprávnění
-`pull`. Sama tato role nedává žádnou roli v aplikaci modulu.
+`pull`. Podle rozhodnutí 0249 (zatím nenasazeného) z člověka dělá i Uživatele
+aplikace, pokud Admin Organizace tento automatický vstup nevypnul.
 
 **Přispěvatel modulu** Staví modul a navrhuje změny. Na GitHubu oprávnění
 `push` v repozitáři, který smí mít pravidla větví.
 
-**Správce modulu** Navíc smí mergovat chráněnou `main` modulu a vydat ho. Na
+**Správce modulu** Navíc smí mergovat do chráněné `main` modulu podle
+pravidel repozitáře; publikace potřebuje samostatné oprávnění (rozhodnutí 0249). Na
 GitHubu oprávnění `maintain`, nebo `push` tam, kde repozitář pravidla větví
 mít nemůže. Slovem Správce označuje Lazurio jen tuto roli.
 
@@ -204,9 +206,10 @@ mít nemůže. Slovem Správce označuje Lazurio jen tuto roli.
 Samo roli neoznačuje. Kdo žádnou roli v modulu nemá, k modulu přístup nemá.
 
 **Admin aplikace** Role v aplikaci modulu, rozhodnutá a zatím nenasazená
-(rozhodnutí 0231). Co smí, určuje pravidlo Organizace v kódu modulu. Bez dalšího nastavení je Adminem aplikace Admin Organizace a ten, kdo má celé
-Prostředí, kde aplikace běží. Role v modulu žádnou roli v jeho aplikaci
-nedává.
+(rozhodnutí 0231). Co smí, určuje pravidlo Organizace v kódu modulu. Bez dalšího nastavení je Adminem aplikace Admin Organizace a ve vývojové verzi
+ten, kdo má celé Prostředí, kde běží. Adminem aplikace je i Přispěvatel modulu
+a Správce modulu, pokud Admin Organizace tento automatický vstup nevypnul
+(rozhodnutí 0249).
 
 **Uživatel aplikace** Druhá role v aplikaci modulu, také zatím nenasazená. Co
 smí, určuje také pravidlo Organizace v kódu modulu.

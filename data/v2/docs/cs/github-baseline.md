@@ -75,7 +75,7 @@ moduly a udělovat přístup, i když na GitHubu nemá roli owner.
 | Položka | Požadovaný stav | Co ho vynucuje |
 | --- | --- | --- |
 | GitHub Organization | Jedna pro každou Organizaci v Lazuriu. Samotné vlastnictví nedává přístup do Prostředí. | Lazurio ověřuje roli owner na GitHubu. |
-| Kořenový repozitář | Kořenový repozitář Organizace na `main`, podle konvence `<login>/<login>_GEN3`, s manifestem `lazurio.organization.json`. | Lazurio ho čte, přístup řídí GitHub |
+| Kořenový repozitář | Kořenový repozitář Organizace na `main`, podle konvence `<login>/<login>_GEN4`, před převodem Organizace `<login>/<login>_GEN3`, s manifestem `lazurio.organization.json`. Když existují oba, kořenem je ten, který se jako kořen deklaruje; přípona sama nerozhoduje. | Lazurio ho čte, přístup řídí GitHub |
 | Lazurio for GitHub | Vlastník Organizace aplikaci nainstaluje s přístupem ke **All repositories**. „Only select repositories“ je podporovaná výjimka; musí zahrnout kořenový repozitář a každý repozitář, který Lazurio obsluhuje, a nikdy se nevydává za celou Organizaci. | Rozsah instalace v GitHubu |
 | Výchozí oprávnění k repozitářům | `none` (v API `default_repository_permission`). Samotné členství neotevře žádný soukromý repozitář. | GitHub |
 | Team `builders` | Zápis do repozitářů Organizace dává schváleným lidem právě jeden Team. Jeho úplný seznam členů se rovná schválenému seznamu a každý je aktivním členem GitHub Organization, ne čekající pozvánkou. | Členství v GitHubu |
@@ -141,12 +141,12 @@ identifikátor i nasazenou hodnotu, na kterou se mapuje, určuje rozhodnutí 023
 | Role | Co role dělá | Na GitHubu dnes |
 | --- | --- | --- |
 | Vlastník Organizace | Vlastní GitHub Organization a jmenuje a odvolává Adminy Organizace. Sám tím do Prostředí přístup nemá (rozhodnutí 0245). | Role owner |
-| Admin Organizace | Spravuje Teamy, granty, omezené repozitáře, pravidla větví, Prostředí, zařízení a zdroje AI. Podle schváleného modelu Vlastník jmenuje Admina a přidává členy. Admin může změnu členství připravit a přístup hned omezit. Vlastní pull request smí sloučit, kde to pravidla dovolují (rozhodnutí 0095). Vlastní změnu schválit nesmí. | V dosavadním nastavení dělá správní úkony, například schvalování zařízení, aktivní Vlastník GitHub Organization. |
+| Admin Organizace | Spravuje Teamy, granty, omezené repozitáře, pravidla větví, Prostředí, zařízení a povolené poskytovatele AI. Podle schváleného modelu Vlastník jmenuje Admina a přidává členy. Admin může změnu členství připravit a přístup hned omezit. Vlastní pull request smí sloučit, kde to pravidla dovolují (rozhodnutí 0095). Vlastní změnu schválit nesmí. | Vlastní roli na GitHubu nemá: Admina jmenuje Vlastník Organizace. Od 18. 11. 2026 dělá správní úkony, například schvalování zařízení, jen jmenovaný Admin; Vlastník, který je chce dělat, jmenuje Adminem sám sebe (rozhodnutí 0245). |
 | Člen Organizace | Každý další člověk v Organizaci. Co smí, plyne z jeho rolí v modulech a aplikacích; bez role v modulu nic neinstaluje a používá aplikace, které mu někdo zpřístupnil (rozhodnutí 0060 a 0231). Podle [rozhodnutí 0236](https://github.com/Lazurio/LazurioPlatform/blob/cfbd1b3cf2887f4f254f2fa63a20f5f90e8ef26f/docs/decision-register.md#0236--mission-control-is-every-members-each-organization-member-reads-it-and-proposes-through-issues) má každý Člen Organizace v jejím Mission Controlu mít aspoň roli Čtenář modulu a návrhy podávat jako issues (zatím nenasazené). | Členství v GitHub Organization |
-| Čtenář modulu | Čte zdrojový kód modulu a nic nemění. Sama tato role nedává žádnou roli v aplikaci. | `pull` |
+| Čtenář modulu | Čte zdrojový kód modulu a nic nemění. Podle rozhodnutí 0249 (zatím nenasazeného) dává i roli Uživatel aplikace, pokud Admin Organizace tento automatický vstup nevypnul. | `pull` |
 | Přispěvatel modulu | Staví modul a navrhuje změny a smí mergovat mladou `main`, která je zatím vědomě otevřená. | `push` tam, kde repozitář smí mít pravidla větví |
 | Správce modulu | Navíc smí mergovat chráněnou `main` modulu a typicky ho vydává. | `maintain`, nebo `push` tam, kde repozitář pravidla větví mít nemůže (rozhodnutí 0232) |
-| Admin aplikace, Uživatel aplikace | Dvě role v aplikaci modulu. Co smějí, určuje pravidlo Organizace v kódu modulu (rozhodnutí 0231, zatím nenasazené). | Žádná; modulový kit Lazuria bude hlásit `appRole: "admin"` nebo `"user"` |
+| Admin aplikace, Uživatel aplikace | Dvě role v aplikaci modulu. Co smějí, určuje pravidlo Organizace v kódu modulu a vynucuje ho server (rozhodnutí 0231). | Žádná; aplikace zjistí člověka a jeho roli přes `appAccess` z `@lazurio/module-kit` 0.3.0 a novějšího (`appRole: "admin"` nebo `"user"`) |
 
 Slugy Teamů `builders` a `steward` jsou identifikátory a jména si nechávají;
 role už neoznačují. Volba instalace bere `--role module-contributor`,
@@ -234,8 +234,8 @@ Podle schválených pravidel má GitHub rozlišit strojový účet každého Pro
 Jeho veřejné jméno má být neutrální a nesmí prozradit údaje o zákazníkovi.
 Lazurio má uchovat záznam o tom, kdo změnu provedl.
 
-[Veřejný zdrojový kód brokeru](https://github.com/Lazurio/github-app/blob/56975c96615887520dddc20db60a4b647d4d344d/README.md),
-vydání 0.16.0 z 14. 11. 2026, vydává krátkodobý instalační token vždy pro
+[Veřejný zdrojový kód brokeru](https://github.com/Lazurio/github-app/blob/962a90046111f51f26a7f6939737341c097d79cc/README.md),
+vydání 0.17.0 z 23. 11. 2026, vydává krátkodobý instalační token vždy pro
 jeden repozitář. Oprávnění tokenu určuje živý grant Teamu k tomuto
 repozitáři:
 
@@ -248,7 +248,10 @@ Politika brokeru Organizace může tokeny jednoho Týmového Prostředí omezit 
 úroveň jeho grantu: se stropem `read` dostane každý grant sadu pro čtení se
 všemi oprávněními na `read` a se stropem `contents` (od vydání 0.16.0) nese
 token jen `contents: write` nebo `contents: read`, bez oprávnění k Actions,
-Checks, issues, členství, pull requestům a workflow. Strop nikdy nepřidá další
+issues, členství, pull requestům a workflow. Bez oprávnění ke Checks je také,
+pokud se Workspace nepřihlásí přes `checks_read: true` (od vydání 0.17.0): pak
+jeho granty Read a Triage dostanou i `checks: read`, aby hostitel aplikací mohl
+před nasazením ověřit výsledky kontrol commitu. Strop nikdy nepřidá další
 repozitář.
 
 Token nikdy nedostane správu repozitáře ani změny členství. Soukromý klíč

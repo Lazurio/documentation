@@ -78,8 +78,8 @@ uvádí jako nejčastější opakovaný problém.
   Prostředí je samostatný grant, takže se do limitu počítá každé přihlášení
   téhož účtu přes stejného klienta.
 - **Oficiální MCP servery.** MCP servery Googlu pro Gmail, Disk, Dokumenty,
-  Tabulky, Prezentace, Kalendář, Chat a Classroom jsou ve stavu Developer
-  Preview. Potřebují zapnutá API a služby MCP ve vašem vlastním projektu
+  Tabulky, Prezentace, Kalendář, Chat, Úkoly a People API jsou obecně
+  dostupné; server pro Classroom je stále ve stavu Developer Preview. Potřebují zapnutá API a služby MCP ve vašem vlastním projektu
   Google Cloudu, obrazovku souhlasu OAuth a vlastní ID a tajný klíč klienta OAuth, který má
   zapnutou volbu „Use this client for an AI-powered agent“. Google Meet mezi
   nimi není.
@@ -154,17 +154,20 @@ Lazurio tyto poznatky zapsalo 24. 7. 2026.
 
 ## GitHub
 
-Lazurio tento poznatek zapsalo 17. 10. 2026 při stavbě brokeru aplikace
+Lazurio tento poznatek zapsalo 17. 10. 2026 a doplnilo 10. 12. 2026 při stavbě brokeru aplikace
 Lazurio for GitHub; doklady jsou v
 [issue 23 jeho veřejného repozitáře](https://github.com/Lazurio/github-app/issues/23).
 
-- U instalace, která přijala oprávnění Issues, mohl každý testovaný instalační
-  token otevřít issue ve veřejném repozitáři bez ohledu na to, o jaká
-  oprávnění žádal a na který repozitář byl omezený, a to i ve veřejném
-  repozitáři úplně jiného vlastníka. GitHub uvedl jako přijaté oprávnění
-  `issues=write`, ale nevynutil ho. Komentování GitHub odmítl u všech
-  takových tokenů a úpravu, zavření a znovuotevření u tokenu jen pro čtení.
-  Instalace bez oprávnění Issues testovaná nebyla. Token jen pro čtení proto
+- Každý testovaný instalační token mohl otevřít issue ve veřejném repozitáři
+  bez ohledu na to, o jaká oprávnění žádal a na který repozitář byl omezený,
+  a to i ve veřejném repozitáři úplně jiného vlastníka. GitHub uvedl jako
+  přijaté oprávnění `issues=write`, ale nevynutil ho. Komentování GitHub
+  odmítl u všech takových tokenů a úpravu, zavření a znovuotevření u tokenu
+  jen pro čtení.
+- 9. 12. 2026 platilo totéž i pro testovací aplikaci úplně bez oprávnění
+  Issues, nainstalovanou na jeden veřejný repozitář: její tokeny otevřely issue
+  v něm i v jiném veřejném repozitáři téže organizace. Nezabrání tomu ani
+  odebrání oprávnění Issues, ani zúžení instalace, takže token jen pro čtení
   nezabrání tomu, kdo ho má, otevírat issues ve veřejných repozitářích.
 
 ## Composio

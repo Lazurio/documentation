@@ -100,26 +100,36 @@ All permissions are delegated. Microsoft states that with a delegated
 permission the app can't access anything the signed-in user couldn't access.
 The app asks for nothing about the directory, users, groups or tenant settings.
 An administrator account connected through it therefore reaches only mail,
-calendars, files and sites, but everything there that the account itself can
-access.
+calendars, files and sites, and with Teams also chats, channel messages and
+meeting transcripts, but everything there that the account itself can access.
 
 | Permission | Microsoft's description | What it means for agents |
 | --- | --- | --- |
 | `openid`, `profile`, `email`, `User.Read` | Sign in and read the signed-in user's profile | The account's name and address identify the connection. |
 | `offline_access` | Keep access to data the user gave access to; adds no permissions | Executor renews access without a new sign-in. |
-| `Mail.ReadWrite` | Create, read, update and delete email in user mailboxes; does not include permission to send mail | Agents read, sort, move and delete mail and create drafts. They cannot send. |
+| `Mail.ReadWrite` | Create, read, update and delete email in user mailboxes; does not include permission to send mail | Agents read, sort, move and delete mail and create drafts. They cannot send unless the Organization turns on sending mail; then they send only a draft already in the signed-in user's own mailbox. |
 | `Calendars.ReadWrite` | Create, read, update and delete events in user calendars | When an agent creates an event with attendees, Microsoft sends the invitations; this cannot be turned off. An organizer's cancellation sends a cancellation message. |
 | `Files.ReadWrite.All` | Read, create, update and delete all files the signed-in user can access | Covers OneDrive and SharePoint libraries, including sharing links and inviting people to a file. |
 | `Sites.Read.All` | Read documents and list items in all site collections for the signed-in user | Agents find sites, their libraries and lists. |
 
-The app does not have `Mail.Send`: sending mail stays off until the
-Organization deliberately adds it as a separate permission with admin consent.
-It also does not request `MailboxSettings.ReadWrite`, shared-mailbox
-permissions (`.Shared`) or any Teams permission; Teams is planned for a second
-phase, for reading and drafts.
+By default the app does not have `Mail.Send`: sending mail stays off until the
+Organization turns on `send_mail` and adds `Mail.Send` with admin consent; an
+agent then sends only a draft already in the signed-in user's own mailbox.
+The app does not request `MailboxSettings.ReadWrite` or shared-mailbox
+permissions (`.Shared`). Lazurio's runbook (since 10 December 2026) adds
+Teams for reading only: teams, channels, chats and their messages and meeting
+transcripts (`Team.ReadBasic.All`, `Channel.ReadBasic.All`,
+`ChannelMessage.Read.All`, `Chat.Read`, `OnlineMeetings.Read`,
+`OnlineMeetingTranscript.Read.All`); agents cannot send, edit or delete a
+Teams message. With `write_sites`, `Sites.ReadWrite.All` replaces
+`Sites.Read.All` so agents can add and change items of existing SharePoint
+lists. Teams and `write_sites` work only from the first Lazurio Platform
+release that knows them; release v0.1.39 does not yet.
 
 The setting's `apps` list chooses the parts Lazurio uses: `outlook` (mail and
-calendar), `one_drive` (files) and `share_point` (files and sites). A sign-in
+calendar), `one_drive` (files), `share_point` (files and sites) and, from the
+release that knows it, `microsoft_teams` (reading Teams). The optional switches
+`send_mail` and `write_sites` are off when missing. A sign-in
 asks only for the permissions of the chosen parts plus the sign-in permissions.
 If a Lazurio release asks for a permission your tenant has not consented to, the
 sign-in reports that administrator approval is required (`AADSTS65001` or
@@ -171,7 +181,10 @@ administrator account.
    off: Microsoft uses it for flows without a redirect URI, such as the device
    code flow. Add no Web or single-page application platform.
 4. **API permissions.** Add the nine delegated Microsoft Graph permissions from
-   the table, then select "Grant admin consent for &lt;tenant&gt;".
+   the table. Add also the permissions of the parts and switches the
+   Organization chose: the six Teams permissions for `microsoft_teams`,
+   `Mail.Send` for `send_mail` and `Sites.ReadWrite.All` for `write_sites`.
+   Then select "Grant admin consent for &lt;tenant&gt;".
 5. **Certificates & secrets.** Add nothing. Microsoft states that public clients
    must not use secrets or certificates when they redeem an authorization code.
 6. **Limit who may connect.** This step is required. In Enterprise apps → the
@@ -187,14 +200,15 @@ administrator account.
 8. **Read it back.** Check that the account type is `AzureADMyOrg`, that the
    redirect URIs are exactly the intended ones, that no Web platform exists,
    that there are no secrets or certificates, that consent is granted for all
-   nine permissions and that "Assignment required" is Yes with the intended
+   permissions from step 4 (the nine base ones and those the chosen parts and
+   switches add) and that "Assignment required" is Yes with the intended
    people assigned. The first real connection is the proof that it works.
 9. **Record the setting.** The Organization Admin approves a pull request that
    adds `settings.integrations.microsoft365` to the Organization's
    `lazurio.organization.json`: `tenant_id`, `client_id`, `apps` and
    `callbacks`, the last being exactly the registered Environment callbacks
-   without the `localhost` one. The setting accepts no other key, so it cannot
-   hold a secret. Before the first setting, confirm that every Environment of
+   without the `localhost` one, and optionally `send_mail` and `write_sites`.
+   The setting accepts no other key, so it cannot hold a secret. Before the first setting, confirm that every Environment of
    the Organization runs a Lazurio release that reads it: an older reader
    rejects the whole `settings` section. Each Environment of the Organization
    then applies the setting itself and shows one "Microsoft 365" card in

@@ -325,10 +325,11 @@ Today this is a working rule that agents follow. Lazurio does not block a write
 through a connected app. Executor can pause a call for approval, but the agent
 itself resumes it, under the same rule. Whether Composio's own filters hold on
 every path is an [open question](https://github.com/Lazurio/LazurioPlatform/issues/39).
-The Microsoft 365 company app has one technical limit: it has no `Mail.Send`
-permission, so an agent can prepare a draft through it but cannot send mail. An
-Organization would have to add sending deliberately, as a separate permission
-with admin consent; the setting for that is decided, not yet deployed.
+The Microsoft 365 company app sends mail only where the Organization turns
+sending on (`send_mail` in its Microsoft 365 setting, with the tenant admin's
+consent to `Mail.Send`). Even then the agent prepares the mail as a draft, shows
+it to you and sends exactly that draft only after your consent to send. Where
+sending is off, the agent can prepare a draft but cannot send it.
 
 ## What you accept before the first connection
 
@@ -339,8 +340,8 @@ Review these conditions and risks before connecting:
   installation. Composio's
   [token custody documentation](https://docs.composio.dev/docs/security/token-custody)
   says that Composio has custody of the credentials in its default cloud
-  deployment. It describes private VPC, self-hosted and customer-managed-key
-  deployments as alternatives, and says that with your own OAuth app Composio
+  deployment. It describes a deployment in your own cloud account (BYOC,
+  on Enterprise) and customer-managed keys as alternatives, and says that with your own OAuth app Composio
   still stores the connected-account tokens. Lazurio has not verified these
   options, their terms or their price.
 - **Composio keeps logs.** Its [data retention
@@ -386,7 +387,7 @@ This table was checked on 17 November 2026 against
 | --- | --- | --- |
 | Catalog with tiers and setup modes; `lazurio tools list`, `enable`, `disable`, `note` and `prompt`; tools in the Folder instructions | Released since v0.1.7 (2026-09-27) | [Decision F18](https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/decisions.md#f18--enabled-tools-of-the-environment), [release v0.1.7](https://github.com/Lazurio/LazurioPlatform/releases/tag/v0.1.7) |
 | Curated installation and sign-in of `gh`, `composio` and `wacli` on Linux and macOS | Released since v0.1.7 (2026-09-27) | [Decision F19](https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/decisions.md#f19--curated-installation-and-login-of-catalog-tools), [environment tools](https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/environment-tools.md) |
-| **Settings → Tools** with Connect and Disconnect, a sign-in that turns **Used by agents** on, `gh` linking the Machine's SSH key, `gh` on a Team Environment through Lazurio for GitHub | First in v0.1.8 release candidates ([v0.1.8-rc.35](https://github.com/Lazurio/LazurioPlatform/releases/tag/v0.1.8-rc.35), 2026-10-06); in v0.1.22 | [Tools section](https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/launchpad-development.md#tools-section) |
+| **Settings → Tools** with Connect and Disconnect, a sign-in that turns **Used by agents** on, `gh` linking the Machine's SSH key, `gh` on a Team Environment through Lazurio for GitHub | First in v0.1.8 release candidates (SSH key and Team `gh` from [v0.1.8-rc.1](https://github.com/Lazurio/LazurioPlatform/releases/tag/v0.1.8-rc.1), 2026-09-28; Connect, Disconnect and the switch turned on by a sign-in from [v0.1.8-rc.27](https://github.com/Lazurio/LazurioPlatform/releases/tag/v0.1.8-rc.27), 2026-10-05); in v0.1.22 | [Tools section](https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/launchpad-development.md#tools-section) |
 | `gh`'s **Allow CI changes** where its sign-in cannot push changes to `.github/workflows`; Composio's sign-in waiting until the Organization is downloaded in the Environment | Since v0.1.21 (2026-11-13) | [Environment tools](https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/environment-tools.md), [Integrations](https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/integrations.md#the-composio-organization-of-an-environment) |
 | **Apps → Integrations**, Executor in a Remote Environment, Lazurio's build of Composio, the Organization's setting for Composio, the two Codex settings against ChatGPT apps in a Remote Environment, with the exceptions above | In v0.1.22 | [Integrations](https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/integrations.md) |
 | The Microsoft 365 company app (Outlook, OneDrive, SharePoint) without `Mail.Send`, set by a reviewed pull request | Supported since [v0.1.9](https://github.com/Lazurio/LazurioPlatform/releases/tag/v0.1.9) (2026-10-19), with [open checks](/en/microsoft-365/) | [Integrations](https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/integrations.md#the-microsoft-365-company-app) |

@@ -43,7 +43,7 @@ You can find paired devices under **Paired phones**. If you lose your phone, cho
 
 If **Settings → Connections → Computer** offers **Connect a computer**, the
 page gives you a prompt: copy it, open ChatGPT Desktop, paste it to the agent
-and click **Add to Codex**. If the page does not offer it, work in the web
+and add the project. If the page does not offer it, work in the web
 interface in your browser.
 
 **SSH from your devices** on the same page is an advanced option. It is

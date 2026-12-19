@@ -99,25 +99,36 @@ Všechna oprávnění jsou delegovaná. Microsoft uvádí, že s delegovaným
 oprávněním aplikace nedosáhne na nic, k čemu nemá přístup přihlášený uživatel.
 Aplikace nežádá nic k adresáři, uživatelům, skupinám ani nastavení tenantu.
 Připojený účet administrátora proto dosáhne jen na poštu, kalendáře, soubory a weby,
-tam ale na všechno, k čemu má přístup tento účet.
+s Teams i na chaty, zprávy v kanálech a přepisy schůzek, tam ale na všechno,
+k čemu má přístup tento účet.
 
 | Oprávnění | Popis Microsoftu | Co to znamená pro agenty |
 | --- | --- | --- |
 | `openid`, `profile`, `email`, `User.Read` | Přihlášení a čtení profilu přihlášeného uživatele | Jméno a adresa účtu označují připojení. |
 | `offline_access` | Zachovat přístup k datům, ke kterým ho uživatel udělil; žádná další oprávnění nepřidává | Executor obnovuje přístup bez nového přihlášení. |
-| `Mail.ReadWrite` | Vytvářet, číst, upravovat a mazat poštu v poštovních schránkách uživatelů; nezahrnuje odesílání pošty | Agenti čtou, třídí, přesouvají a mažou poštu a vytvářejí koncepty. Odeslat nemohou. |
+| `Mail.ReadWrite` | Vytvářet, číst, upravovat a mazat poštu v poštovních schránkách uživatelů; nezahrnuje odesílání pošty | Agenti čtou, třídí, přesouvají a mažou poštu a vytvářejí koncepty. Odeslat nemohou, dokud Organizace nezapne odesílání pošty; pak odešlou jen koncept, který už leží ve vlastní schránce přihlášeného uživatele. |
 | `Calendars.ReadWrite` | Vytvářet, číst, upravovat a mazat události v kalendářích uživatelů | Když agent založí událost s účastníky, Microsoft jim pošle pozvánky; vypnout to nejde. Zrušení schůzky organizátorem pošle účastníkům zprávu o zrušení. |
 | `Files.ReadWrite.All` | Číst, vytvářet, upravovat a mazat všechny soubory, ke kterým má přihlášený uživatel přístup | Platí pro OneDrive i knihovny SharePointu, včetně odkazů ke sdílení a pozvání lidí k souboru. |
 | `Sites.Read.All` | Číst dokumenty a položky seznamů ve všech kolekcích webů jménem přihlášeného uživatele | Agenti najdou weby, jejich knihovny a seznamy. |
 
-Aplikace nemá `Mail.Send`: odesílání pošty zůstává vypnuté, dokud ho
-Organizace vědomě nepřidá jako samostatné oprávnění se souhlasem správce.
-Nežádá ani `MailboxSettings.ReadWrite`, oprávnění ke sdíleným schránkám
-(`.Shared`) ani žádné oprávnění pro Teams; Teams přijdou ve druhé fázi, pro
-čtení a koncepty.
+Ve výchozím stavu aplikace nemá `Mail.Send`: odesílání pošty zůstává vypnuté,
+dokud ho Organizace nezapne přepínačem `send_mail` a nepřidá `Mail.Send` se
+souhlasem správce; agent pak odešle jen koncept, který už leží ve vlastní
+schránce přihlášeného uživatele. Nežádá `MailboxSettings.ReadWrite` ani
+oprávnění ke sdíleným schránkám (`.Shared`). Runbook Lazuria od 10. 12. 2026
+přidává Teams jen ke čtení: týmy, kanály, chaty a jejich zprávy a přepisy
+schůzek (`Team.ReadBasic.All`, `Channel.ReadBasic.All`,
+`ChannelMessage.Read.All`, `Chat.Read`, `OnlineMeetings.Read`,
+`OnlineMeetingTranscript.Read.All`); zprávu v Teams agent odeslat, upravit ani
+smazat nemůže. S přepínačem `write_sites` nahradí `Sites.Read.All` oprávnění
+`Sites.ReadWrite.All` a agent smí přidat a změnit položku existujícího seznamu
+SharePointu. Teams a `write_sites` fungují až od vydání Lazurio Platform, které
+je zná; vydání v0.1.39 je ještě nezná.
 
 Seznam `apps` v nastavení vybírá části, které Lazurio používá: `outlook` (pošta
-a kalendář), `one_drive` (soubory) a `share_point` (soubory a weby). Přihlášení
+a kalendář), `one_drive` (soubory), `share_point` (soubory a weby) a od vydání,
+které ji zná, `microsoft_teams` (čtení Teams). Volitelné přepínače `send_mail`
+a `write_sites` jsou bez zápisu vypnuté. Přihlášení
 žádá jen oprávnění vybraných částí a oprávnění k přihlášení. Když vydání
 Lazuria požádá o oprávnění, ke kterému váš tenant souhlas nedal, přihlášení
 ohlásí, že je potřeba schválení správce (`AADSTS65001` nebo `AADSTS90094`).
@@ -169,7 +180,10 @@ administrátora.
    pro přihlášení kódem zařízení. Platformu Web ani Single-page application
    nepřidávejte.
 4. **API permissions.** Přidejte devět delegovaných oprávnění Microsoft Graph
-   z tabulky a zvolte „Grant admin consent for &lt;tenant&gt;“.
+   z tabulky. Přidejte i oprávnění částí a přepínačů, které Organizace zvolila:
+   šest oprávnění Teams pro `microsoft_teams`, `Mail.Send` pro `send_mail`
+   a `Sites.ReadWrite.All` pro `write_sites`. Pak zvolte „Grant admin consent
+   for &lt;tenant&gt;“.
 5. **Certificates & secrets.** Nic nepřidávejte. Microsoft uvádí, že veřejný
    klient při výměně autorizačního kódu tajný klíč ani certifikát používat
    nesmí.
@@ -185,14 +199,16 @@ administrátora.
    a Directory (tenant) ID a předejte je Adminovi Organizace.
 8. **Ověřte nastavení.** Zkontrolujte, že typ účtů je `AzureADMyOrg`, návratové
    adresy jsou přesně ty zamýšlené, platforma Web neexistuje, aplikace nemá
-   tajné klíče ani certifikáty, souhlas je udělený pro všech devět oprávnění
+   tajné klíče ani certifikáty, souhlas je udělený pro všechna oprávnění z kroku 4
+   (základních devět a ta, která přidávají zapnuté části a přepínače)
    a „Assignment required“ je Yes se zamýšlenými lidmi přiřazenými. Skutečným
    důkazem je až první připojení.
 9. **Zapište nastavení.** Admin Organizace schválí pull request, který do
    souboru `lazurio.organization.json` Organizace přidá
    `settings.integrations.microsoft365`: `tenant_id`, `client_id`, `apps`
    a `callbacks`, tedy přesně zaregistrované návratové adresy Prostředí bez
-   adresy `localhost`. Nastavení jiný klíč nepřijme, takže tajemství obsahovat
+   adresy `localhost`, a volitelně `send_mail` a `write_sites`. Nastavení jiný
+   klíč nepřijme, takže tajemství obsahovat
    nemůže. Před prvním nastavením ověřte, že všechna Prostředí Organizace
    běží na vydání Lazuria, které nastavení umí přečíst: starší čtenář odmítne
    celou sekci `settings`. Každé Prostředí Organizace pak nastavení použije

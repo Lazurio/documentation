@@ -187,10 +187,10 @@ Admins. Gets no access to Environments by that alone.
 
 **Organization Admin** Manages the Organization's members, Teams, access and
 Environments; this does not grant access to another person's Personalspace
-or to anyone's Personal Environment. Today an active Organization Owner
-performs the Organization Admin's administrative acts, such as approving
-devices and answering requests, and gets no access to any Environment by
-them. For GEN4 it is decided as a role of Lazurio that an Organization
+or to anyone's Personal Environment. Only an appointed Admin performs the
+administrative acts, such as approving devices and answering requests; an
+Organization Owner does not stand in for the Admin (since 18 November
+2026). For GEN4 it is decided as a role of Lazurio that an Organization
 Owner appoints (not yet deployed).
 
 **Organization Member** Every other person in the Organization. What they may
@@ -200,14 +200,16 @@ membership of the GitHub Organization decides.
 Under [decision 0236](https://github.com/Lazurio/LazurioPlatform/blob/cfbd1b3cf2887f4f254f2fa63a20f5f90e8ef26f/docs/decision-register.md#0236--mission-control-is-every-members-each-organization-member-reads-it-and-proposes-through-issues), every Organization Member will be at least a Module Reader of their Organization’s Mission Control and submit proposals as issues (not yet deployed).
 
 **Module Reader** Reads a module's source code and changes nothing. GitHub's
-`pull` permission. This role by itself gives no role in the module's
-application.
+`pull` permission. As decided (decision 0249, not yet deployed), it also
+makes the person an Application User, unless the Organization Admin switched
+that automatic entry off.
 
 **Module Contributor** Builds the module and proposes changes. GitHub's
 `push` permission on a repository that can have branch rules.
 
-**Module Maintainer** May also merge the module's protected `main` and
-release it. GitHub's `maintain` permission, or `push` where the repository
+**Module Maintainer** May also merge into the module's protected `main`
+under the repository's rules; publishing needs a separate permission
+(decision 0249). GitHub's `maintain` permission, or `push` where the repository
 cannot have branch rules.
 
 **Module access** The setting that holds a person's or a Team's role in a
@@ -217,9 +219,10 @@ access to it.
 **Application Admin** A role in a module's application, decided and not yet
 deployed (decision 0231). What it may do is the Organization's rule in the
 module's code. Without any setting, the
-Application Admins are the Organization Admin and whoever has the whole
-Environment where the application runs. A role in the module gives no role in
-its application.
+Application Admins are the Organization Admin and, in a development version,
+whoever has the whole Environment where it runs. A Module Contributor or Module
+Maintainer is also an Application Admin, unless the Organization Admin switched
+that automatic entry off (decision 0249).
 
 **Application User** The other role in a module's application, also not yet
 deployed. What it may do is also the Organization's rule in the module's code.

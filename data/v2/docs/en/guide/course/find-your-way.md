@@ -42,9 +42,10 @@ you do not see, you may not have access to it; ask your Organization Admin.
 [Modules](/en/guide/modules/) explains what a module holds, how it comes to be
 and who gets it.
 
-**Files** is the Documents folder of this Environment. Upload materials for
-agents there and download what they prepare, a whole folder as a ZIP if you
-need it. The **?** after a page heading explains that page in place.
+**Files** shows two folders of this Environment: Documents and Downloads,
+where the browser and tools save what they download. Upload materials for
+agents to Documents and download what they prepare, a whole folder as a ZIP
+if you need it. The **?** after a page heading explains that page in place.
 
 ## Your task
 

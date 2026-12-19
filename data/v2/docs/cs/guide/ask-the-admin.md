@@ -27,7 +27,7 @@ Některé věci ve vaší Organizaci dělá jen Admin Organizace. Požádejte ho
 
 ## Co dělá jen Admin Organizace
 
-- Přesouvá vaše Prostředí mezi AI poolem Organizace a vaším vlastním účtem
+- Zařizuje místo v týmovém plánu AI Organizace nebo účet AI pro Henryho
   ([Odkud bere vaše Prostředí AI](/cs/guide/ai-source/)).
 - Schvaluje a odebírá zařízení ([Schválení zařízení](/cs/guide/device-approval/)).
 - Zařizuje nové Prostředí nebo víc paměti či disku.
@@ -39,7 +39,7 @@ Některé věci ve vaší Organizaci dělá jen Admin Organizace. Požádejte ho
 - Připojuje Integraci pro celou Organizaci, třeba sdílenou schránku.
 - Mění server.
 
-Co zvládnete sami, najdete v Nastavení: například přihlášení AI mimo pool,
+Co zvládnete sami, najdete v Nastavení: například přihlášení AI,
 vyzkoušení [experimentálního párování telefonu](/cs/guide/phone-and-computer/#telefon) tam, kde ho Připojení nabízí, nebo připojení vlastních
 Integrací.
 
@@ -60,8 +60,8 @@ v obou stejný (další oddíl):
 Lazurio agenty učí žádost podat skillem `admin-request`, který je ve vydání
 v0.1.21 z 13. listopadu 2026 a novějších
 ([LazurioPlatform#860](https://github.com/Lazurio/LazurioPlatform/pull/860)).
-Stačí říct třeba „Požádej Admina Organizace, ať mě přepne na můj účet
-ChatGPT“. Agent pak:
+Stačí říct třeba „Požádej Admina Organizace, ať schválí můj nový
+notebook“. Agent pak:
 
 1. ověří, že věc opravdu patří Adminovi Organizace;
 2. sebere údaje, které Admin Organizace potřebuje;
@@ -84,9 +84,9 @@ Heslo, token, párovací ani ověřovací kód do žádosti **nikdy** nepatří.
 
 ## Kdo je Admin Organizace
 
-Na vaše žádosti dnes odpovídá a ostatní správní úkony Admina Organizace
-dělá aktivní Vlastník Organizace (na GitHubu role owner); vstup do vašeho
-Prostředí mu to nedává. Pro GEN4 je Admin Organizace rozhodnutý jako role
+Na vaše žádosti odpovídá a ostatní správní úkony dělá jen jmenovaný Admin
+Organizace. Vlastník Organizace ho nezastupuje; když je chce dělat sám,
+jmenuje Adminem sebe (od 18. 11. 2026). Pro GEN4 je Admin Organizace rozhodnutý jako role
 Lazuria, kterou jmenuje Vlastník Organizace
 ([rozhodnutí 0245](https://github.com/Lazurio/LazurioPlatform/blob/25c72bcf6428cdb321d26b8b8d792a526c97c20b/docs/decision-register.md#0245--who-is-who-in-an-organization-its-deployment-repo-holds-the-boundaries-of-trust-and-lazurio-auth-holds-their-use),
 zatím nenasazené). Názvy rolí určuje
@@ -98,8 +98,7 @@ zatím nenasazené). Názvy rolí určuje
 Podle rozhodnutí 0230 budete Admina Organizace žádat přímo v Lazuriu. Žádost podáte tam,
 kde se věc ukazuje, a dostane se ke všem Adminům Organizace v Přehledu
 Organizace. Uvidíte, v jakém je stavu, a dokud čeká, můžete ji stáhnout.
-Prvním případem je zdroj AI v Začínáme (rozhodnutí 0229). Dokud Lazurio
-žádosti neumí, platí cesty popsané výš.
+Dokud Lazurio žádosti neumí, platí cesty popsané výš.
 
 ## Pro Admina Organizace
 

@@ -43,7 +43,7 @@ Spárovaný telefon najdete v seznamu **Spárované telefony**. Pokud ho ztratí
 
 Když **Nastavení → Připojení → Počítač** nabízí **Připojit počítač**, dá vám
 stránka prompt: zkopírujte ho, otevřete ChatGPT Desktop, vložte ho agentovi
-a klikněte na **Přidat do Codexu**. Když to stránka nenabízí, pracujte ve
+a přidejte projekt. Když to stránka nenabízí, pracujte ve
 webovém rozhraní v prohlížeči.
 
 **SSH ze zařízení** na téže stránce je pokročilá možnost. Nabízí se jen tam,
