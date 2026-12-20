@@ -4,12 +4,14 @@ description: "Chat, Apps and Automate, your Organization's Modules, Files and ho
 stableId: lazurio-doc-guide-course-find-your-way
 locale: en
 summary: "Chat, Apps and Automate, your Organization's Modules, Files and how to get a page explained."
-updatedAt: "2026-11-17"
+updatedAt: "2026-12-20"
 reviewedAt: "2026-11-05"
 reviewOwner: Anna Blazickova
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
+  - lazurio-web-chat
+  - lazurio-client-access
   - lazurio-onboarding-decision-register
   - lazurio-platform-onboarding-decisions
   - lazurio-platform-launchpad-texts
@@ -25,8 +27,9 @@ Modules are and how to get a page explained.
 
 At the top of the left column is the switch **Chat · Apps · Automate**:
 
-- **Chat** is where you work with agents. In an Environment it is T3 Code,
-  labelled T3 Code (Lazurio). Start a new thread for each new task.
+- **Chat** is where you work with agents. Open it directly in Lazurio.
+  In the version shown in this course, you may see the label **T3 Code (Lazurio)**.
+  You do not need a separate T3 Code app. Start a new thread for each new task.
 - **Apps** shows your Organization's Modules and the pages **Files**,
   **Integrations** and, where the Environment has a vault, **Vault**.
 - **Automate** is for regular tasks and automation. Where it does not run,

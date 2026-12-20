@@ -4,12 +4,14 @@ description: "Chat, Aplikace a Automatizace, moduly vaší Organizace, Soubory a
 stableId: lazurio-doc-guide-course-find-your-way
 locale: cs
 summary: "Chat, Aplikace a Automatizace, moduly vaší Organizace, Soubory a jak si nechat vysvětlit stránku."
-updatedAt: "2026-11-17"
+updatedAt: "2026-12-20"
 reviewedAt: "2026-11-05"
 reviewOwner: Anna Blazickova
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
+  - lazurio-web-chat
+  - lazurio-client-access
   - lazurio-onboarding-decision-register
   - lazurio-platform-onboarding-decisions
   - lazurio-platform-launchpad-texts
@@ -25,8 +27,9 @@ a jak si nechat vysvětlit stránku.
 
 Nahoře v levém sloupci je přepínač **Chat · Aplikace · Automatizace**:
 
-- **Chat** je místo pro práci s agenty. V Prostředí je to T3 Code
-  s označením T3 Code (Lazurio). Na každý nový úkol založte nové vlákno.
+- **Chat** je místo pro práci s agenty. Otevřete ho přímo v Lazuriu.
+  Ve verzi z tohoto kurzu se můžete setkat s označením **T3 Code (Lazurio)**.
+  Samostatnou aplikaci T3 Code nepotřebujete. Na každý nový úkol založte nové vlákno.
 - **Aplikace** ukazují moduly vaší Organizace a stránky **Soubory**,
   **Napojení** a tam, kde ho Prostředí má, také **Správce hesel**.
 - **Automatizace** slouží pravidelným úkolům a automatizaci. Kde neběží, řekne

@@ -4,12 +4,14 @@ description: "Turn on Tailscale, choose the right network and troubleshoot conne
 stableId: lazurio-doc-guide-tailscale
 locale: en
 summary: "Turn on Tailscale, choose the right network and troubleshoot connection problems."
-updatedAt: "2026-12-12"
+updatedAt: "2026-12-20"
 reviewedAt: "2026-11-06"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
+  - lazurio-desktop-access
+  - lazurio-client-access
   - lazurio-decision-register-access-0245-0247
   - lazurio-environment-network-decisions
   - lazurio-environment-access-model
@@ -30,7 +32,7 @@ audience:
   - agent
 ---
 
-If an Environment's address will not open, first check that your device
+If an Environment's address will not open in your browser, first check that your device
 is connected to the right private network.
 **Turn on Tailscale, choose the tailnet the Environment needs and open the
 address again.** If your browser shows the Lazurio page **Turn on Tailscale**,
@@ -59,7 +61,9 @@ need to be in the tailnet is described in
 [Device approval](/en/guide/device-approval/#when-you-need-no-device-in-the-tailnet).
 To join a tailnet, use the Tailscale app.
 
-To reach an Environment, your device needs three things:
+[Lazurio App](/en/guide/phone-and-computer/) connects separately. Even when the app works, your browser needs its own route through the Tailscale app on your device.
+
+For browser access, check these three things:
 
 1. the Tailscale app, turned on;
 2. the right tailnet chosen in it;
