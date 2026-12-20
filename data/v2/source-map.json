@@ -1961,6 +1961,26 @@
       "reviewOwner": "Anna Blazickova",
       "reviewedAt": "2026-12-02",
       "reviewDueAt": "2027-01-23"
+    },
+    {
+      "id": "lazurio-direct-sign-in-2026-12-16",
+      "title": "Direct account sign-in, pairing and separate application and container hosts (0181, 0201, 0209, 0215, 0229, 0239).",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/030e7ac4b2558644e142589ff26c1cee54124c90/docs/decision-register.md",
+      "reviewOwner": "Matej Suchanek",
+      "reviewedAt": "2026-12-20",
+      "reviewDueAt": "2027-01-19"
+    },
+    {
+      "id": "lazurio-ai-provider-rows-2026-12-17",
+      "title": "Getting started shows the current access and sign-in options for each AI provider.",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/7bfa810bebbb3ccc20689b9af81a68c36fb04727/src/launchpad/start-view.ts#L217-L264",
+      "reviewOwner": "Matej Suchanek",
+      "reviewedAt": "2026-12-20",
+      "reviewDueAt": "2027-01-19"
     }
   ]
 }

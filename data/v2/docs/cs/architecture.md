@@ -89,8 +89,8 @@ Modul nemusí mít aplikaci vůbec. Modul Organizace je soukromý repozitář
 - **Trezor** drží tajné údaje. Každé Prostředí má v trezoru vlastní identitu
   a hodnoty nikdy nejdou do chatu, Gitu, logů ani pull requestů (rozhodnutí
   0193, 0198 a 0203).
-- **Poskytovatel AI** provozuje modely. Oba zdroje popisuje stránka
-  [Zdroj AI](/cs/guide/ai-source/).
+- **Poskytovatel AI** provozuje modely; cílovým směrem je přímé přihlášení vlastním účtem (zavedení změny z rozhodnutí 0229 a přechod stávajících Prostředí se připravují). Postup podle zobrazeného řádku popisuje stránka
+  [Jak se přihlásit k AI](/cs/guide/ai-source/).
 - **Služby serveru** má každý server Organizace jen jedny a každá služba má svůj
   kontejner. Vstupují do nich jen Admini Organizace; Vlastník Organizace,
   který není zároveň Adminem Organizace, ne (rozhodnutí 0209 a 0245). Stav:
