@@ -31,6 +31,10 @@ On a phone, open your Environment’s address in your own browser. On a computer
 2. Open Lazurio App and choose **Sign in**. Use your Lazurio account. If the app opens a network sign-in in your browser, finish it there. Return to the app and select your Environment.
 3. If the connection is waiting for [device approval](/en/guide/device-approval/), tell your Organization Admin you are connecting through Lazurio App. The app has its own connection to the private network. You do not need to install Tailscale separately to use the app.
 
+<figure class="lz-diagram">
+  <img src="/guide-assets/desktop-entry-en.png" alt="Illustrative mockup. Run Lazurio-App-Setup.exe on Windows or drag Lazurio App to Applications on a Mac. Choose Sign in, finish in your browser and return to the app to select your Environment." width="1040" height="1112" loading="lazy" />
+</figure>
+
 An update labelled **Lazurio App** updates the desktop app. Save your work before restarting. On Windows, stay on **Stable** as described in the [0.1.15 release notes](https://github.com/Lazurio/lazurio-app/releases/tag/v0.1.15).
 
 ## In your browser

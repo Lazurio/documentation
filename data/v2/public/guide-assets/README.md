@@ -58,3 +58,21 @@
   configuration request Tailscale's documentation describes. Neither copies
   Microsoft's or Apple's artwork. Replace or check them against real
   screenshots once Windows and macOS test machines exist.
+
+## Lazurio App installation and sign-in
+
+`desktop-entry-en.png` and `desktop-entry-cs.png` are original illustrative
+mockups for Lazurio App 0.1.15, drawn in HTML with simplified icons and
+rendered in Chromium on 2026-12-20. Each image carries its own visible label,
+“ILLUSTRATIVE MOCKUP” or “ILUSTRAČNÍ MAKETA”. No accounts, real addresses or
+provider artwork are shown. Replace the illustrations with signed-out
+screenshots when Windows and macOS test devices are available.
+
+The installer names follow the [stable release](https://github.com/Lazurio/lazurio-app/releases/tag/v0.1.15)
+and [desktop package settings](https://github.com/Lazurio/lazurio-app/blob/4581eae2006430163495945b8b6653e0ae6f137a/apps/desktop/electron-builder.yml#L63-L87).
+The app button follows the [tab strip](https://github.com/Lazurio/lazurio-app/blob/4581eae2006430163495945b8b6653e0ae6f137a/apps/desktop/src/ui/StripLabel.tsx#L155-L165)
+and its [short label](https://github.com/Lazurio/lazurio-app/blob/4581eae2006430163495945b8b6653e0ae6f137a/apps/desktop/src/ui/networkSignIn.ts#L50-L62).
+The browser prompt and button text come from the released
+[English](https://github.com/Lazurio/lazurio-app/blob/4581eae2006430163495945b8b6653e0ae6f137a/apps/desktop/src/ui/messages.ts#L1178-L1181)
+and [Czech](https://github.com/Lazurio/lazurio-app/blob/4581eae2006430163495945b8b6653e0ae6f137a/apps/desktop/src/ui/messages.ts#L611-L614)
+messages.

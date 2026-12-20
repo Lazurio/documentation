@@ -59,7 +59,7 @@ Ask your Organization Admin for help with membership and access. You need
 access to the network and permission to enter the Environment. If you only
 have access to one app, that does not open the whole Environment. Check [device approval](/en/guide/device-approval/) for the connection you use.
 
-Sign in to Lazurio in [Lazurio App or your own browser](/en/guide/phone-and-computer/).
+Sign in to Lazurio in [Lazurio App](/en/guide/phone-and-computer/#lazurio-app-on-a-computer) or [your own browser](/en/guide/phone-and-computer/#in-your-browser).
 You can open Chat without pairing ChatGPT or installing a separate T3 Code client.
 The browser in the right panel of an
 Environment belongs to the Environment, and every agent there shares its

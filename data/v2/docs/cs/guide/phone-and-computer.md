@@ -31,6 +31,10 @@ Na telefonu otevřete adresu svého Prostředí ve vlastním prohlížeči. Na p
 2. Otevřete Lazurio App a zvolte **Přihlásit se**. Použijte svůj účet Lazuria. Pokud se v prohlížeči otevře přihlášení do sítě, dokončete ho tam. Vraťte se do aplikace a vyberte své Prostředí.
 3. Pokud připojení čeká na [schválení zařízení](/cs/guide/device-approval/), řekněte Adminovi Organizace, že se připojujete přes Lazurio App. Aplikace má vlastní připojení do soukromé sítě. Pro práci v ní nemusíte zvlášť instalovat Tailscale.
 
+<figure class="lz-diagram">
+  <img src="/guide-assets/desktop-entry-cs.png" alt="Ilustrační maketa. Ve Windows spusťte Lazurio-App-Setup.exe, na Macu přetáhněte Lazurio App do složky Aplikace. Zvolte Přihlásit se, dokončete přihlášení v prohlížeči a v aplikaci vyberte své Prostředí." width="1040" height="1112" loading="lazy" />
+</figure>
+
 Aktualizace označená **Lazurio App** se týká aplikace na počítači. Před restartem si uložte práci. Ve Windows zůstaňte na kanálu **Stabilní**, jak popisují [poznámky k vydání 0.1.15](https://github.com/Lazurio/lazurio-app/releases/tag/v0.1.15).
 
 ## Ve vlastním prohlížeči

@@ -60,7 +60,7 @@ S členstvím a přístupem vám pomůže Admin Organizace. Potřebujete příst
 do sítě a oprávnění ke vstupu do Prostředí. Pokud máte přístup jen k jedné
 aplikaci, celé Prostředí se vám tím neotevře. Ověřte si [schválení zařízení](/cs/guide/device-approval/) pro připojení, které používáte.
 
-Do Lazuria se přihlašujte v [Lazurio App nebo ve vlastním prohlížeči](/cs/guide/phone-and-computer/).
+Do Lazuria se přihlašujte v [Lazurio App](/cs/guide/phone-and-computer/#lazurio-app-na-počítači) nebo [ve vlastním prohlížeči](/cs/guide/phone-and-computer/#ve-vlastním-prohlížeči).
 Chat otevřete bez párování s ChatGPT a bez instalace samostatné aplikace T3 Code.
 Prohlížeč v pravém
 panelu Prostředí patří Prostředí a jeho přihlášení sdílejí všichni agenti
