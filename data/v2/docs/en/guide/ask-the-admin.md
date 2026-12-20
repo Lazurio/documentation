@@ -28,7 +28,7 @@ with a request they can act on without asking back.
 ## What only the Organization Admin does
 
 - Arranges a seat in the Organization's AI team plan, an AI account for
-  Henry, or a transition from a legacy setup to a direct account ([Sign in to your AI account](/en/guide/ai-source/)).
+  Henry, and schedules any move from a legacy setup to a direct account once it is available in the Organization ([Sign in to your AI account](/en/guide/ai-source/)).
 - Approves or removes a device ([Device approval](/en/guide/device-approval/)).
 - Arranges a new Environment or more memory or disk.
 - Creates a new module in the Organization from a description you confirmed

@@ -27,7 +27,7 @@ Některé věci ve vaší Organizaci dělá jen Admin Organizace. Požádejte ho
 
 ## Co dělá jen Admin Organizace
 
-- Zařizuje místo v týmovém plánu AI Organizace nebo účet AI pro Henryho a případný přechod ze staršího nastavení na přímý účet
+- Zařizuje místo v týmovém plánu AI Organizace nebo účet AI pro Henryho a oznamuje případný přechod ze staršího nastavení na přímý účet, jakmile je v Organizaci dostupný
   ([Jak se přihlásit k AI](/cs/guide/ai-source/)).
 - Schvaluje a odebírá zařízení ([Schválení zařízení](/cs/guide/device-approval/)).
 - Zařizuje nové Prostředí nebo víc paměti či disku.

@@ -38,9 +38,10 @@ The required steps go in this order:
 1. **Connect AI.** Sign in directly with your ChatGPT or Claude account, or
    both ([Sign in to your AI account](/en/guide/ai-source/)). On an Environment
    on a server, the sign-in page opens in the browser in the right panel;
-   passkeys and your computer's password manager do not work there. If an older
-   setup still shows **Provided by your Organization.**, skip the step and ask
-   your Admin to arrange the move to a direct account.
+   passkeys and your computer's password manager do not work there. If an
+   existing Environment shows **Provided by your Organization.**, skip the step
+   and continue working; your Organization Admin will announce any planned move
+   to a direct account once it is available.
 2. **GitHub.** **Connect** becomes available once AI is connected. Confirm the
    one-time code on github.com with the GitHub account that has access to your
    Organization.

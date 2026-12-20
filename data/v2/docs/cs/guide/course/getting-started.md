@@ -39,8 +39,9 @@ Povinné kroky jdou v tomto pořadí:
    případně oběma ([Jak se přihlásit k AI](/cs/guide/ai-source/)). V Prostředí
    na serveru se přihlašovací stránka otevře v prohlížeči v pravém panelu;
    přístupové klíče (passkeys) ani správce hesel vašeho počítače v něm
-   nefungují. Pokud ve starším nastavení ještě vidíte **Zajišťuje vaše
-   Organizace.**, krok přeskočte a přechod na přímý účet domluvte s Adminem.
+   nefungují. Pokud vaše stávající Prostředí ukazuje **Zajišťuje vaše
+   Organizace.**, krok přeskočte a pokračujte v práci; případný budoucí přechod
+   na přímý účet oznámí Admin Organizace.
 2. **GitHub.** Tlačítko **Připojit** se zpřístupní, jakmile je AI připojené.
    Jednorázový kód potvrďte na github.com účtem GitHubu, který má přístup
    k vaší Organizaci.

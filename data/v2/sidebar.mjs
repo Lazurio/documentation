@@ -30,7 +30,7 @@ export const sidebar = [
       { label: 'Glossary', translations: { cs: 'Slovníček pojmů' }, slug: 'guide/glossary' },
       { label: 'Tips for working', translations: { cs: 'Tipy pro práci' }, slug: 'guide/work-tips' },
       { label: 'Connect your tools', translations: { cs: 'Propojení nástrojů' }, slug: 'guide/tool-connections' },
-      { label: 'Where your AI comes from', translations: { cs: 'Zdroj AI' }, slug: 'guide/ai-source' },
+      { label: 'Sign in to your AI account', translations: { cs: 'Jak se přihlásit k AI' }, slug: 'guide/ai-source' },
       { label: 'Phone and computer', translations: { cs: 'Telefon a počítač' }, slug: 'guide/phone-and-computer' },
       { label: 'Device approval', translations: { cs: 'Schválení zařízení' }, slug: 'guide/device-approval' },
       { label: 'How to ask the Organization Admin', translations: { cs: 'Jak požádat Admina Organizace' }, slug: 'guide/ask-the-admin' },

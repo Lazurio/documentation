@@ -29,7 +29,7 @@ If your Organization uses a private network (tailnet), turn on Tailscale on your
 
 ChatGPT phone pairing is experimental. It lets you control Codex chats from the ChatGPT app on your phone. Even if **Settings → Connections → Phone** shows **Pair a phone**, pairing may not complete.
 
-To try it, first open the Environment on a device that already has access. Sign in to ChatGPT on your phone with the same account that Codex uses in the Environment (ChatGPT Plus or higher). Lazurio offers pairing only where it detects remote control. Pairing is unavailable in Team Environments or where the Organization still provides Codex access during a transition ([Sign in to your AI account](/en/guide/ai-source/)).
+To try it, first open the Environment on a device that already has access. Sign in to ChatGPT on your phone with the same account that Codex uses in the Environment (ChatGPT Plus or higher). Lazurio offers pairing only where it detects remote control. Pairing is unavailable in Team Environments or where the Organization provides Codex access ([Sign in to your AI account](/en/guide/ai-source/)).
 
 1. In the Environment, choose **Pair a phone**.
 2. On the phone, open **Codex → Add computer** in ChatGPT and scan the QR code.
