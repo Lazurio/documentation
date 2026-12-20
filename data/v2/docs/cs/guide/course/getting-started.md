@@ -35,11 +35,12 @@ Dokud některý povinný krok chybí, ukazuje hlavička levého sloupce
 
 Povinné kroky jdou v tomto pořadí:
 
-1. **Připojit AI.** Přihlaste se svým účtem ChatGPT nebo Claude, případně
-   oběma. V Prostředí na serveru se přihlašovací stránka otevře v prohlížeči
-   v pravém panelu; přístupové klíče (passkeys) ani správce hesel vašeho
-   počítače v něm nefungují. Když AI zajišťuje vaše Organizace, krok ukáže
-   **Zajišťuje vaše Organizace.**
+1. **Připojit AI.** Přihlaste se přímo vlastním účtem ChatGPT nebo Claude,
+   případně oběma ([Jak se přihlásit k AI](/cs/guide/ai-source/)). V Prostředí
+   na serveru se přihlašovací stránka otevře v prohlížeči v pravém panelu;
+   přístupové klíče (passkeys) ani správce hesel vašeho počítače v něm
+   nefungují. Pokud ve starším nastavení ještě vidíte **Zajišťuje vaše
+   Organizace.**, krok přeskočte a přechod na přímý účet domluvte s Adminem.
 2. **GitHub.** Tlačítko **Připojit** se zpřístupní, jakmile je AI připojené.
    Jednorázový kód potvrďte na github.com účtem GitHubu, který má přístup
    k vaší Organizaci.

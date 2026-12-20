@@ -35,11 +35,12 @@ While a required step is missing, the header of the left column shows
 
 The required steps go in this order:
 
-1. **Connect AI.** Sign in with your ChatGPT or Claude account, or with both.
-   On an Environment on a server, the sign-in page opens in the browser in the
-   right panel; passkeys and your computer's password manager do not work
-   there. If your Organization provides AI, the step says **Provided by your
-   Organization.**
+1. **Connect AI.** Sign in directly with your ChatGPT or Claude account, or
+   both ([Sign in to your AI account](/en/guide/ai-source/)). On an Environment
+   on a server, the sign-in page opens in the browser in the right panel;
+   passkeys and your computer's password manager do not work there. If an older
+   setup still shows **Provided by your Organization.**, skip the step and ask
+   your Admin to arrange the move to a direct account.
 2. **GitHub.** **Connect** becomes available once AI is connected. Confirm the
    one-time code on github.com with the GitHub account that has access to your
    Organization.

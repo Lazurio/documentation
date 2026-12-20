@@ -29,7 +29,7 @@ Pokud vaše Organizace používá soukromou síť (tailnet), zapněte na telefon
 
 Párování přes ChatGPT je experimentální. Slouží k ovládání chatů Codexu z aplikace ChatGPT v telefonu. I když se v **Nastavení → Připojení → Telefon** objeví tlačítko **Spárovat telefon**, spojení se nemusí podařit dokončit.
 
-Pokud párování chcete vyzkoušet, nejdřív otevřete Prostředí na zařízení, ze kterého už máte přístup. V telefonu musíte být v aplikaci ChatGPT přihlášeni stejným účtem jako Codex v Prostředí (ChatGPT Plus nebo vyšší). Lazurio nabídne párování jen tam, kde rozpozná funkci vzdáleného ovládání. V Týmovém Prostředí ani při použití [AI poolu Organizace](/cs/guide/ai-source/) tuto možnost nemáte.
+Pokud párování chcete vyzkoušet, nejdřív otevřete Prostředí na zařízení, ze kterého už máte přístup. V telefonu musíte být v aplikaci ChatGPT přihlášeni stejným účtem jako Codex v Prostředí (ChatGPT Plus nebo vyšší). Lazurio nabídne párování jen tam, kde rozpozná funkci vzdáleného ovládání. V Týmovém Prostředí ani tam, kde přístup ke Codexu dosud zajišťuje Organizace ([Jak se přihlásit k AI](/cs/guide/ai-source/)), tuto možnost nemáte.
 
 1. V Prostředí zvolte **Spárovat telefon**.
 2. V aplikaci ChatGPT v telefonu otevřete **Codex → Přidat počítač** a naskenujte zobrazený QR kód.
