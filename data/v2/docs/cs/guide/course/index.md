@@ -33,8 +33,8 @@ Budete potřebovat:
 - **Tailscale na schváleném zařízení**, pokud jsou Prostředí vaší Organizace
   dostupná jen v jejím tailnetu. Tailnet je výchozí cesta; viz
   [Připojení k Prostředí přes Tailscale](/cs/guide/tailscale/).
-- **Vlastní účet ChatGPT nebo Claude** (osobní, nebo místo v týmovém plánu
-  Organizace; viz [Jak se přihlásit k AI](/cs/guide/ai-source/)).
+- **Účet ChatGPT nebo Claude** (osobní, nebo místo v týmovém plánu
+  Organizace), pokud vás **Začínáme** vyzve k přihlášení; kde stávající Prostředí během přechodu ještě ukazuje **Zajišťuje vaše Organizace.**, [přihlášení přeskočte](/cs/guide/ai-source/).
 - **Účet na GitHubu** s přístupem k repozitářům vaší Organizace.
 
 ## Lekce

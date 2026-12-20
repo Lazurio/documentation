@@ -33,8 +33,8 @@ You need:
 - **Tailscale on an approved device**, if your Organization's Environments
   are reachable only in its tailnet. The tailnet is the default; see
   [Reach an Environment through Tailscale](/en/guide/tailscale/).
-- **Your own ChatGPT or Claude account** (personal or a seat in your
-  Organization's team plan; see [Sign in to your AI account](/en/guide/ai-source/)).
+- **A ChatGPT or Claude account** (personal or a seat in your
+  Organization's team plan) when **Getting started** asks you to sign in; where an existing Environment still shows **Provided by your Organization.** during the transition, [skip sign-in](/en/guide/ai-source/).
 - **A GitHub account** with access to your Organization's repositories.
 
 ## The lessons

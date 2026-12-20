@@ -1,9 +1,9 @@
 ---
 title: "Sign in to your AI account"
-description: "Direct AI sign-in in your Environment, how to read each provider's status and when to ask your Organization Admin."
+description: "Direct AI sign-in in your Environment, how to follow each provider row during the transition and when to ask your Organization Admin."
 stableId: lazurio-doc-guide-ai-source
 locale: en
-summary: "Direct AI sign-in in your Environment, how to read each provider's status and when to ask your Organization Admin."
+summary: "Direct AI sign-in in your Environment, how to follow each provider row during the transition and when to ask your Organization Admin."
 updatedAt: "2026-12-20"
 reviewedAt: "2026-12-19"
 reviewOwner: Matej Suchanek
@@ -21,13 +21,13 @@ audience:
   - agent
 ---
 
-Environments in Lazurio sign in directly with an official account at your chosen AI provider (Codex with a ChatGPT account, Claude Code with a Claude account, and optionally Antigravity). An Organization's shared AI pool is no longer offered as an active path.
+Lazurio's approved direction (decision 0229, amended 16 December 2026; rollout and transition of remaining Environments are in progress) is direct sign-in with your own account at the chosen AI provider (Codex with ChatGPT, Claude Code with Claude, and optionally Antigravity). An Organization's shared AI pool is being retired and is not offered for new setups.
 
-Open **Settings → Getting started → Connect AI** and check the row for the provider you want to use. Codex and Claude can show different states in the same Environment.
+Open **Settings → Getting started → Connect AI** and follow what the provider row shows in your installed version. Codex and Claude can show different states in the same Environment.
 
-- **Sign in to ChatGPT** or **Sign in to Claude.** Choose the button and finish signing in with the provider. Use the ChatGPT account assigned to you or your personal account for Codex, and your Claude account for Claude Code. Return to **Connect AI** and verify the account shown.
+- **Sign in to ChatGPT** or **Sign in to Claude.** Where the button is offered, choose it and finish signing in with the provider. Use the ChatGPT account assigned to you or your personal account for Codex, and your Claude account for Claude Code. Return to **Connect AI** and check the account shown.
 - **Connected.** If the account is the one you want, you are ready to work.
-- **Provided by your Organization.** If an older Environment still shows this status, skip sign-in for that provider and [ask your Organization Admin](/en/guide/ask-the-admin/) to arrange the move to a direct account. Save your work beforehand because the transition briefly restarts the Environment.
+- **Provided by your Organization.** If an existing Environment still shows this status during the transition, skip sign-in for that provider — if you already have access, you can continue working. To move to a direct account, [ask your Organization Admin](/en/guide/ask-the-admin/) to arrange the change. Save your work first because the restart can interrupt open chats; wait for the Admin to confirm completion and check the provider row again.
 
 If Antigravity is enabled and its row offers **Open Lazurio Chat**, select it and open **Settings → Providers → Antigravity**. If the status is unclear or an option is missing, leave the settings unchanged and ask your Organization Admin or Lazurio support.
 
@@ -35,6 +35,6 @@ If you need a seat on an Organization team AI plan, [ask your Organization Admin
 
 ## Phone pairing and changing accounts
 
-[Phone pairing](/en/guide/phone-and-computer/) requires your own ChatGPT account in Codex and the same account on your phone. If your Organization still provides Codex access during a transition, use your phone's browser instead.
+[Phone pairing](/en/guide/phone-and-computer/) requires your own ChatGPT account in Codex and the same account on your phone. If your Organization still provides Codex access in your Environment during the transition, use your phone's browser instead.
 
-If you need to change a signed-in AI account and your installed version does not show a clear path, ask your Organization Admin (or Lazurio support in a Personal Environment).
+If you need to change a signed-in AI account and your installed version does not show a clear path, leave the current account connected and ask your Organization Admin (or Lazurio support in a Personal Environment).

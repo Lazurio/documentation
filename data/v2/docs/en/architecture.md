@@ -90,8 +90,8 @@ A module can have no app at all. An Organization's module is a private repositor
 - **The vault** holds secrets. Each Environment has its own vault identity, and
   values never go into chat, Git, logs or pull requests (decisions 0193, 0198
   and 0203).
-- **The AI provider** runs the models through direct sign-in with your account; see
-  [Sign in to your AI account](/en/guide/ai-source/).
+- **The AI provider** runs the models, moving to direct sign-in with your own account (transition of existing Environments is underway); see
+  [Sign in to your AI account](/en/guide/ai-source/) for the status shown in your version.
 - **Server services** run on one services Machine on each Organization server,
   with one container per service. Only Organization Admins enter them; an
   Organization Owner who is not also an Organization Admin does not (decisions
