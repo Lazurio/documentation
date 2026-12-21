@@ -4,12 +4,15 @@ description: "Co je Prostředí, v jakém druhu pracujete a jak se do něj dosta
 stableId: lazurio-doc-guide-course-first-sign-in
 locale: cs
 summary: "Co je Prostředí, v jakém druhu pracujete a jak se do něj dostanete."
-updatedAt: "2026-12-13"
+updatedAt: "2026-12-20"
 reviewedAt: "2026-11-01"
 reviewOwner: Anna Blazickova
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
+  - lazurio-desktop-access
+  - lazurio-client-access
+  - lazurio-desktop-sign-in
   - lazurio-github-identity
   - lazurio-entry-and-access
   - lazurio-decision-register-access-0245-0247
@@ -55,16 +58,17 @@ Pro práci s repozitáři se GitHub připojuje ještě přímo v Prostředí
 
 S členstvím a přístupem vám pomůže Admin Organizace. Potřebujete přístup
 do sítě a oprávnění ke vstupu do Prostředí. Pokud máte přístup jen k jedné
-aplikaci, celé Prostředí se vám tím neotevře. V tailnetu Organizace
-potřebujete také Tailscale a [schválení zařízení](/cs/guide/device-approval/).
+aplikaci, celé Prostředí se vám tím neotevře. Ověřte si [schválení zařízení](/cs/guide/device-approval/) pro připojení, které používáte.
 
-Do Lazuria se přihlašujte ve svém vlastním prohlížeči. Prohlížeč v pravém
+Do Lazuria se přihlašujte v [Lazurio App](/cs/guide/phone-and-computer/#lazurio-app-na-počítači) nebo [ve vlastním prohlížeči](/cs/guide/phone-and-computer/#ve-vlastním-prohlížeči).
+Chat otevřete bez párování s ChatGPT a bez instalace samostatné aplikace T3 Code.
+Prohlížeč v pravém
 panelu Prostředí patří Prostředí a jeho přihlášení sdílejí všichni agenti
 v něm. Do Lazuria se v něm nikdy nepřihlašujte.
 
 ## Váš úkol
 
-1. Otevřete adresu svého Prostředí a přihlaste se svým účtem Lazuria.
+1. V Lazurio App vyberte své Prostředí nebo otevřete jeho adresu ve vlastním prohlížeči. Pokud vás Lazurio vyzve k přihlášení, použijte svůj účet Lazuria.
 2. V hlavičce levého sloupce najděte své Prostředí. Pracovní Prostředí ukazuje
    fotku a jméno člověka, kterému je přiřazené (nebo vlastní název, pokud ho
    má), a pod nimi svůj druh, **Pracovní Prostředí**. Ozubené kolo vedle něj
@@ -72,8 +76,7 @@ v něm. Do Lazuria se v něm nikdy nepřihlašujte.
 3. V Nastavení otevřete oddíl pojmenovaný podle Prostředí, například **Toto
    Pracovní Prostředí**, a přečtěte si **Druh**, **Owner** a **Přiřazení**.
 
-Když se adresa neotevře, postupujte podle návodu
-[Připojení k Prostředí přes Tailscale](/cs/guide/tailscale/).
+Když se Prostředí neotevře, [zkontrolujte připojení, které používáte](/cs/guide/course/when-stuck/).
 
 **Hotovo poznáte takto:** přihlášení proběhlo, nahoře v levém sloupci vidíte
 přepínač Chat · Aplikace · Automatizace a umíte říct, jaký druh Prostředí to je, kdo

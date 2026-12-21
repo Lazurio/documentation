@@ -4,12 +4,14 @@ description: "Proč zaregistrované zařízení nemusí hned dosáhnout na vaše
 stableId: lazurio-doc-guide-device-approval
 locale: cs
 summary: "Proč zaregistrované zařízení nemusí hned dosáhnout na vaše Prostředí, kdo o přístupu rozhoduje a co dělat, když zařízení ztratíte."
-updatedAt: "2026-11-26"
+updatedAt: "2026-12-20"
 reviewedAt: "2026-11-05"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
+  - lazurio-desktop-access
+  - lazurio-client-access
   - lazurio-decision-register-access-0245-0247
   - lazurio-decision-register-admin-ai
   - lazurio-environment-access-model
@@ -37,16 +39,18 @@ a [co poslat Adminovi Organizace](/cs/guide/tailscale-add-device/#co-se-stane-po
 Samotná registrace přístup nezaručuje; když se adresa Prostředí pořád
 neotevře, požádejte Admina Organizace podle tohoto návodu.
 
+Pokud na jednom počítači používáte [Lazurio App](/cs/guide/phone-and-computer/) i Tailscale, každá aplikace se v síti registruje jako samostatné zařízení. Řekněte Adminovi, které připojení potřebujete schválit. Schválení jednoho neplatí pro druhé a nedává vašemu účtu oprávnění ke vstupu do Prostředí.
+
 ## Kdy zařízení v tailnetu nepotřebujete
 
 - **Telefon úspěšně spárovaný přes aplikaci ChatGPT**, pokud vaše Prostředí experimentální párování
   nabízí ([Telefon a počítač](/cs/guide/phone-and-computer/)). Telefon tailnet
-  nepotřebuje. Párovací kód ale vytvoříte uvnitř Prostředí, takže ho už
+  nepotřebuje pro ovládání Codexu přes ChatGPT. Prohlížeč telefonu Tailscale potřebuje dál. Párovací kód ale vytvoříte uvnitř Prostředí, takže ho už
   musíte umět otevřít.
 
 ## Když zařízení ztratíte
 
-Hned to řekněte Adminovi Organizace, ať zařízení odebere přístup. Pokud jste ztracený
+Hned to řekněte Adminovi Organizace, ať zařízení odebere přístup. Pokud jste používali Lazurio App i Tailscale, upozorněte ho na obě připojení. Pokud jste ztracený
 telefon spárovali přes ChatGPT, odeberte ho i v seznamu **Spárované telefony**
 v Nastavení → Připojení. V cílovém modelu budete moct ztracené zařízení
 odebrat i sami (rozhodnutí 0245). Dokud to Lazurio nenabízí, dělá to Admin

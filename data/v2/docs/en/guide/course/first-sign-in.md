@@ -4,12 +4,15 @@ description: "What an Environment is, which kind you work in and how you get in.
 stableId: lazurio-doc-guide-course-first-sign-in
 locale: en
 summary: "What an Environment is, which kind you work in and how you get in."
-updatedAt: "2026-12-13"
+updatedAt: "2026-12-20"
 reviewedAt: "2026-11-01"
 reviewOwner: Anna Blazickova
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
+  - lazurio-desktop-access
+  - lazurio-client-access
+  - lazurio-desktop-sign-in
   - lazurio-github-identity
   - lazurio-entry-and-access
   - lazurio-decision-register-access-0245-0247
@@ -54,17 +57,17 @@ Connecting GitHub inside the Environment to work with repositories is a
 
 Ask your Organization Admin for help with membership and access. You need
 access to the network and permission to enter the Environment. If you only
-have access to one app, that does not open the whole Environment. On your
-Organization's tailnet you also need Tailscale and
-[device approval](/en/guide/device-approval/).
+have access to one app, that does not open the whole Environment. Check [device approval](/en/guide/device-approval/) for the connection you use.
 
-Sign in to Lazurio in your own browser. The browser in the right panel of an
+Sign in to Lazurio in [Lazurio App](/en/guide/phone-and-computer/#lazurio-app-on-a-computer) or [your own browser](/en/guide/phone-and-computer/#in-your-browser).
+You can open Chat without pairing ChatGPT or installing a separate T3 Code client.
+The browser in the right panel of an
 Environment belongs to the Environment, and every agent there shares its
 sign-ins. Never sign in to Lazurio in it.
 
 ## Your task
 
-1. Open the address of your Environment and sign in with your Lazurio account.
+1. Select your Environment in Lazurio App or open its address in your own browser. Sign in with your Lazurio account when asked.
 2. In the header of the left column, find your Environment. A Work Environment
    shows the photo and name of the person it is assigned to (or its own name,
    if it has one), and under them its kind, **Work Environment**. The gear
@@ -73,8 +76,7 @@ sign-ins. Never sign in to Lazurio in it.
 3. In Settings, open the section named after the Environment, for example
    **This Work Environment**, and read **Kind**, **Owner** and **Assignment**.
 
-If the address does not open, follow
-[Reach an Environment through Tailscale](/en/guide/tailscale/).
+If the Environment does not open, [check the connection you are using](/en/guide/course/when-stuck/).
 
 **Done means:** you are signed in, you see the switch Chat · Apps · Automate
 at the top of the left column, and you can say which kind of Environment this

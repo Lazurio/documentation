@@ -4,12 +4,14 @@ description: "Vyberte své zařízení. Na Windows a Macu to za vás udělá age
 stableId: lazurio-doc-guide-tailscale-add-device
 locale: cs
 summary: "Vyberte své zařízení. Na Windows a Macu to za vás udělá agent, na telefonu pár klepnutí v aplikaci Tailscale. Pak počkáte na schválení Adminem Organizace."
-updatedAt: "2026-11-17"
+updatedAt: "2026-12-20"
 reviewedAt: "2026-11-05"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
+  - lazurio-desktop-access
+  - lazurio-client-access
   - lazurio-decision-register-access-0245-0247
   - lazurio-environment-access-model
   - lazurio-environment-access-model-device-approval
@@ -45,7 +47,7 @@ audience:
 import Aside from '@components/Aside.astro';
 import DeviceSetupScene from '@components/DeviceSetupScene.astro';
 
-Zařízení se připojí do sítě vaší Organizace přes aplikaci Tailscale. Celé to zabere pár minut:
+Tento postup použijte pro vstup do Prostředí ve vlastním prohlížeči na telefonu nebo počítači. Pokud používáte jen [Lazurio App na počítači](/cs/guide/phone-and-computer/), můžete ho přeskočit. Aplikace má vlastní připojení. Když používáte obojí, ověřte si [schválení každého připojení](/cs/guide/device-approval/).
 
 1. **Vyberte níže své zařízení.**
 2. **Nainstalujte Tailscale a zadejte adresu Organizace.** Na Windows a Macu

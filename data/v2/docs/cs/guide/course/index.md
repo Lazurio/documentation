@@ -4,12 +4,14 @@ description: "Devět krátkých lekcí od prvního přihlášení po první úko
 stableId: lazurio-doc-guide-course
 locale: cs
 summary: "Devět krátkých lekcí od prvního přihlášení po první úkol, který agent uloží a vy zkontrolujete."
-updatedAt: "2026-11-17"
+updatedAt: "2026-12-20"
 reviewedAt: "2026-11-01"
 reviewOwner: Anna Blazickova
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
+  - lazurio-desktop-access
+  - lazurio-client-access
   - lazurio-onboarding-decision-register
   - lazurio-platform-launchpad-texts
   - lazurio-platform-folder-agent-rules
@@ -30,9 +32,10 @@ Budete potřebovat:
 
 - **Prostředí přiřazené vám** a jeho adresu. Přiřazuje ho vaše Organizace;
   když adresu nemáte, požádejte Admina Organizace.
-- **Tailscale na schváleném zařízení**, pokud jsou Prostředí vaší Organizace
-  dostupná jen v jejím tailnetu. Tailnet je výchozí cesta; viz
-  [Připojení k Prostředí přes Tailscale](/cs/guide/tailscale/).
+- **Připojení k Prostředí.** Na počítači můžete použít
+  [Lazurio App](/cs/guide/phone-and-computer/) s vlastním připojením.
+  Pro prohlížeč na telefonu nebo počítači [nastavte Tailscale](/cs/guide/tailscale-add-device/).
+  U zvoleného připojení si ověřte [schválení zařízení](/cs/guide/device-approval/).
 - **Účet ChatGPT nebo Claude** (osobní, nebo místo v týmovém plánu
   Organizace), pokud vás **Začínáme** vyzve k přihlášení; kde stávající Prostředí ukazuje **Zajišťuje vaše Organizace.**, [přihlášení přeskočte](/cs/guide/ai-source/).
 - **Účet na GitHubu** s přístupem k repozitářům vaší Organizace.

@@ -1,15 +1,19 @@
 ---
 title: "Telefon a počítač"
-description: "Jak otevřít Lazurio v prohlížeči telefonu, kdy lze vyzkoušet experimentální párování s ChatGPT a jak připojit počítač."
+description: "Jak nainstalovat Lazurio App do počítače, otevřít Prostředí v prohlížeči nebo vyzkoušet experimentální párování telefonu s ChatGPT."
 stableId: lazurio-doc-guide-phone-and-computer
 locale: cs
-summary: "Jak otevřít Lazurio v prohlížeči telefonu, kdy lze vyzkoušet experimentální párování s ChatGPT a jak připojit počítač."
-updatedAt: "2026-11-27"
+summary: "Jak nainstalovat Lazurio App do počítače, otevřít Prostředí v prohlížeči nebo vyzkoušet experimentální párování telefonu s ChatGPT."
+updatedAt: "2026-12-20"
 reviewedAt: "2026-11-05"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
+  - lazurio-desktop-access
+  - lazurio-desktop-release
+  - lazurio-desktop-sign-in
+  - lazurio-client-access
   - lazurio-decision-register-admin-ai
   - lazurio-platform-launchpad-texts-pairing
 audience:
@@ -19,15 +23,35 @@ audience:
   - agent
 ---
 
-Chcete na telefonu pokračovat v práci? Otevřete v prohlížeči adresu svého Prostředí. Pro práci na webu nepotřebujete párovat telefon s aplikací ChatGPT.
+Na telefonu otevřete adresu svého Prostředí ve vlastním prohlížeči. Na počítači můžete použít i Lazurio App. V obou případech se přihlaste účtem, který má do Prostředí přístup.
+
+## Lazurio App na počítači
+
+1. Stáhněte si stabilní verzi pro [Windows](https://github.com/Lazurio/lazurio-app/releases/latest/download/Lazurio-App-Setup.exe), [Mac s čipem Apple](https://github.com/Lazurio/lazurio-app/releases/latest/download/Lazurio-App-arm64.dmg) nebo [Mac s procesorem Intel](https://github.com/Lazurio/lazurio-app/releases/latest/download/Lazurio-App-x64.dmg). Ve Windows spusťte instalátor. Na Macu otevřete stažený obraz disku a přetáhněte Lazurio App do složky Aplikace.
+2. Otevřete Lazurio App a zvolte **Přihlásit se**. Použijte svůj účet Lazuria. Pokud se v prohlížeči otevře přihlášení do sítě, dokončete ho tam. Vraťte se do aplikace a vyberte své Prostředí.
+3. Pokud připojení čeká na [schválení zařízení](/cs/guide/device-approval/), řekněte Adminovi Organizace, že se připojujete přes Lazurio App. Aplikace má vlastní připojení do soukromé sítě. Pro práci v ní nemusíte zvlášť instalovat Tailscale.
+
+<figure class="lz-diagram">
+  <img src="/guide-assets/desktop-entry-cs.png" alt="Ilustrační maketa. Ve Windows spusťte Lazurio-App-Setup.exe, na Macu přetáhněte Lazurio App do složky Aplikace. Zvolte Přihlásit se, dokončete přihlášení v prohlížeči a v aplikaci vyberte své Prostředí." width="1040" height="1112" loading="lazy" />
+</figure>
+
+Aktualizace označená **Lazurio App** se týká aplikace na počítači. Před restartem si uložte práci. Ve Windows zůstaňte na kanálu **Stabilní**, jak popisují [poznámky k vydání 0.1.15](https://github.com/Lazurio/lazurio-app/releases/tag/v0.1.15).
+
+## Ve vlastním prohlížeči
+
+Připojení Lazurio App funguje jen uvnitř aplikace. Pro běžný prohlížeč [připojte zařízení přes Tailscale](/cs/guide/tailscale-add-device/) a potom [se přihlaste do Prostředí](/cs/guide/course/first-sign-in/). K otevření Chatu nepotřebujete rozšíření prohlížeče ani párovací kód.
+
+Párování samostatné aplikace T3 Code s Prostředím je jiný postup. K 20. prosinci 2026 není pro počítač ani telefon ověřené. Samotné připojení k síti ani párovací kód nedávají oprávnění ke vstupu do Prostředí.
 
 ## Telefon
 
-Pokud vaše Organizace používá soukromou síť (tailnet), zapněte na telefonu Tailscale a otevřete adresu Prostředí. Při prvním připojení postupujte podle [návodu pro iPhone a Android](/cs/guide/tailscale-add-device/). Podmínky vstupu se zatím mezi sítěmi liší. V pravidlech vaší Organizace nebo u jejího Admina si ověřte, zda telefon potřebuje [schválení zařízení](/cs/guide/device-approval/).
+Na telefonu zapněte Tailscale, vyberte síť své Organizace (tailnet) a v prohlížeči otevřete adresu Prostředí. Při prvním připojení postupujte podle [návodu pro iPhone a Android](/cs/guide/tailscale-add-device/). Podmínky vstupu se zatím mezi sítěmi liší. V pravidlech vaší Organizace nebo u jejího Admina si ověřte, zda telefon potřebuje [schválení zařízení](/cs/guide/device-approval/).
 
 ### Kdy jde párování
 
-Párování přes ChatGPT je experimentální. Slouží k ovládání chatů Codexu z aplikace ChatGPT v telefonu. I když se v **Nastavení → Připojení → Telefon** objeví tlačítko **Spárovat telefon**, spojení se nemusí podařit dokončit.
+Experimentální párování v ChatGPT je volitelné. Umožňuje ovládat chaty Codexu z aplikace ChatGPT v telefonu. Nepřipojí prohlížeč k soukromé síti ani nespáruje aplikaci T3 Code.
+
+I když se v **Nastavení → Připojení → Telefon** objeví tlačítko **Spárovat telefon**, spojení se nemusí podařit dokončit.
 
 Pokud párování chcete vyzkoušet, nejdřív otevřete Prostředí na zařízení, ze kterého už máte přístup. V telefonu musíte být v aplikaci ChatGPT přihlášeni stejným účtem jako Codex v Prostředí (ChatGPT Plus nebo vyšší). Lazurio nabídne párování jen tam, kde rozpozná funkci vzdáleného ovládání. V Týmovém Prostředí ani tam, kde přístup ke Codexu zajišťuje Organizace ([Jak se přihlásit k AI](/cs/guide/ai-source/)), tuto možnost nemáte.
 
@@ -40,6 +64,8 @@ Pokud tlačítko chybí, aplikace skenování nenabízí nebo se spojení nepotv
 Spárovaný telefon najdete v seznamu **Spárované telefony**. Pokud ho ztratíte, zvolte u něj **Odebrat přístup** a u zařízení schváleného do sítě Organizace postupujte také podle [návodu pro ztracené zařízení](/cs/guide/device-approval/#když-zařízení-ztratíte).
 
 ## Počítač
+
+### ChatGPT Desktop
 
 Když **Nastavení → Připojení → Počítač** nabízí **Připojit počítač**, dá vám
 stránka prompt: zkopírujte ho, otevřete ChatGPT Desktop, vložte ho agentovi

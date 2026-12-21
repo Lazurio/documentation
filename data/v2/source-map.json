@@ -1583,6 +1583,56 @@
       "reviewDueAt": "2027-01-19"
     },
     {
+      "id": "lazurio-client-access",
+      "title": "Web access, separate device connections and the limits of standalone clients (20 December 2026)",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/e0145ef8e836011c7a9253d922a75a4867b949ed/docs/decision-register.md#L1351-L1360",
+      "reviewOwner": "Matej Suchanek",
+      "reviewedAt": "2026-12-20",
+      "reviewDueAt": "2027-01-19"
+    },
+    {
+      "id": "lazurio-desktop-access",
+      "title": "Lazurio App for macOS and Windows and its built-in network connection",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/lazurio-app/blob/076dbc78477db2a83fde93888219b227ad4629f9/README.md",
+      "reviewOwner": "Matej Suchanek",
+      "reviewedAt": "2026-12-20",
+      "reviewDueAt": "2027-01-19"
+    },
+    {
+      "id": "lazurio-desktop-release",
+      "title": "Lazurio App 0.1.15 release notes, stable installer links, sign-in and updates",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/lazurio-app/releases/tag/v0.1.15",
+      "reviewOwner": "Matej Suchanek",
+      "reviewedAt": "2026-12-20",
+      "reviewDueAt": "2027-01-19"
+    },
+    {
+      "id": "lazurio-desktop-sign-in",
+      "title": "Lazurio App 0.1.15 sign-in, approval and connection messages in Czech and English",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/lazurio-app/blob/4581eae2006430163495945b8b6653e0ae6f137a/apps/desktop/src/ui/messages.ts",
+      "reviewOwner": "Matej Suchanek",
+      "reviewedAt": "2026-12-20",
+      "reviewDueAt": "2027-01-19"
+    },
+    {
+      "id": "lazurio-web-chat",
+      "title": "Lazurio Chat and the web distribution in use on 20 December 2026",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/e0145ef8e836011c7a9253d922a75a4867b949ed/docs/decision-register.md#L889-L898",
+      "reviewOwner": "Matej Suchanek",
+      "reviewedAt": "2026-12-20",
+      "reviewDueAt": "2027-01-19"
+    },
+    {
       "id": "lazurio-platform-launchpad-texts-pairing",
       "title": "Launchpad message catalog on main of 2026-12-19: Getting started's AI step and Settings → Connections (phone pairing, computer)",
       "publisher": "Lazurio",

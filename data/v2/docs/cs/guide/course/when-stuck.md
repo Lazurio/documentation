@@ -4,12 +4,15 @@ description: "Kam se obrátit, když se něco zastaví, jak popsat problém a co
 stableId: lazurio-doc-guide-course-when-stuck
 locale: cs
 summary: "Kam se obrátit, když se něco zastaví, jak popsat problém a co nikdy neposílat."
-updatedAt: "2026-12-13"
+updatedAt: "2026-12-20"
 reviewedAt: "2026-11-01"
 reviewOwner: Anna Blazickova
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
+  - lazurio-desktop-access
+  - lazurio-desktop-sign-in
+  - lazurio-platform-launchpad-texts-pairing
   - lazurio-github-identity
   - lazurio-recovery-report
   - lazurio-service-entry
@@ -27,7 +30,10 @@ problém, aby vám někdo mohl pomoct.
 
 | Co se děje | Co udělat |
 | --- | --- |
-| Adresa Prostředí se neotevře | Postupujte podle návodu [Připojení k Prostředí přes Tailscale](/cs/guide/tailscale/). |
+| Lazurio App se k Prostředí nepřipojí | Zkontrolujte účet v aplikaci. Pokud se v prohlížeči otevřelo přihlášení do sítě, dokončete ho tam. Požádejte Admina, aby ověřil [schválení připojení Lazurio App](/cs/guide/device-approval/) a váš přístup do Prostředí. |
+| Adresa se ve vlastním prohlížeči neotevře | Na daném zařízení zkontrolujte [Tailscale a vybranou síť](/cs/guide/tailscale/), i když Lazurio App funguje. Pokud se stránka otevře, ale odmítne vás, ověřte účet a zeptejte se Admina na oprávnění ke vstupu. |
+| Párování telefonu s ChatGPT se nedaří | Otevřete Prostředí v [prohlížeči telefonu](/cs/guide/phone-and-computer/#telefon). Restart Codexu ukončí běžící chaty v Codexu. |
+| Ztratíte zařízení | [Hned to řekněte Adminovi](/cs/guide/device-approval/#když-zařízení-ztratíte). Pokud jste telefon spárovali s ChatGPT, zrušte i toto párování. |
 | Krok v Začínáme se zastavil | Přečtěte si, co krok říká. Když je připojené AI, otevře **Vyřešit v Chatu** nové vlákno s připraveným zadáním; přečtěte si ho a odešlete. Když krok říká, že Organizaci připravuje Admin Organizace, obraťte se na Admina Organizace. |
 | Aplikace modulu se neotevře | Proč, říká přehled modulu v Aplikacích. Požádejte agenta v Chatu, ať se na to podívá. |
 | Agent jako by se zasekl | Nejdřív zkontrolujte, jestli nečeká na vaši odpověď na otázku. Pak se ho zeptejte, co už ověřil, na co čeká a co mu chybí. |

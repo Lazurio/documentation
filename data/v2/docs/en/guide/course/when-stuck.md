@@ -4,12 +4,15 @@ description: "Where to turn when something stops, how to describe a problem and 
 stableId: lazurio-doc-guide-course-when-stuck
 locale: en
 summary: "Where to turn when something stops, how to describe a problem and what never to send."
-updatedAt: "2026-12-13"
+updatedAt: "2026-12-20"
 reviewedAt: "2026-11-01"
 reviewOwner: Anna Blazickova
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
+  - lazurio-desktop-access
+  - lazurio-desktop-sign-in
+  - lazurio-platform-launchpad-texts-pairing
   - lazurio-github-identity
   - lazurio-recovery-report
   - lazurio-service-entry
@@ -27,7 +30,10 @@ a problem so that someone can help.
 
 | What happens | What to do |
 | --- | --- |
-| The Environment's address does not open | Follow [Reach an Environment through Tailscale](/en/guide/tailscale/). |
+| Lazurio App cannot reach your Environment | Check the account in the app. If the network sign-in opened in your browser, finish it there. Ask your Admin to check [approval for Lazurio App](/en/guide/device-approval/) and your access to the Environment. |
+| The address does not open in your own browser | Check [Tailscale and the selected network](/en/guide/tailscale/) on that device, even if Lazurio App works. If the page opens but denies access, check your account and ask your Admin about your permission to enter. |
+| ChatGPT pairing fails on your phone | Open the Environment in [your phone’s browser](/en/guide/phone-and-computer/#phone). Restarting Codex ends running Codex chats. |
+| You lose a device | [Tell your Admin immediately](/en/guide/device-approval/#when-you-lose-a-device). If you paired the phone with ChatGPT, remove that pairing too. |
 | A step in Getting started stops | Read what the step says. Once AI is connected, **Solve in Chat** opens a new thread with a prepared request; read it and send it. If the step says that an Organization Admin prepares it, contact your Organization Admin. |
 | The app of a Module does not open | Its overview in Apps says why. Ask an agent in Chat to look at it. |
 | An agent seems stuck | First look for a question it is waiting for you to answer. Then ask it what it has verified, what it is waiting for and what is missing. |

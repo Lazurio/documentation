@@ -4,12 +4,14 @@ description: "Why a registered device may still not reach your Environments, who
 stableId: lazurio-doc-guide-device-approval
 locale: en
 summary: "Why a registered device may still not reach your Environments, who decides about access and what to do when you lose a device."
-updatedAt: "2026-12-12"
+updatedAt: "2026-12-20"
 reviewedAt: "2026-11-05"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
+  - lazurio-desktop-access
+  - lazurio-client-access
   - lazurio-decision-register-access-0245-0247
   - lazurio-decision-register-admin-ai
   - lazurio-environment-access-model
@@ -38,16 +40,18 @@ Admin](/en/guide/tailscale-add-device/#what-happens-next).
 Registration alone does not guarantee access; if the Environment's address
 still does not open, ask the Organization Admin as that guide says.
 
+If you use both [Lazurio App](/en/guide/phone-and-computer/) and Tailscale on the same computer, each registers a separate device on the network. Tell your Admin which connection you need approved. Approval of one does not cover the other or give your account access to an Environment.
+
 ## When you need no device in the tailnet
 
 - **A phone successfully paired through the ChatGPT app**, where your Environment offers experimental
   pairing ([Phone and computer](/en/guide/phone-and-computer/)). The phone
-  needs no tailnet. You create the pairing code inside the Environment,
+  needs no tailnet to control Codex this way. Its browser still needs Tailscale. You create the pairing code inside the Environment,
   though, so you must already be able to open it.
 
 ## When you lose a device
 
-Tell the Organization Admin at once, so they remove its access. If you paired the lost
+Tell the Organization Admin at once, so they remove its access. Mention both Lazurio App and Tailscale if you used both. If you paired the lost
 phone through ChatGPT, also remove it under **Paired phones** in Settings →
 Connections. In the target model you will be able to remove your own lost
 device yourself (decision 0245). Until Lazurio offers that, the Organization

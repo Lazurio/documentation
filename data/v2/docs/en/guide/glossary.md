@@ -4,12 +4,14 @@ description: "Terms for everyday work, administration and development in Lazurio
 stableId: lazurio-doc-guide-glossary
 locale: en
 summary: "Terms for everyday work, administration and development in Lazurio."
-updatedAt: "2026-12-02"
+updatedAt: "2026-12-20"
 reviewedAt: "2026-11-05"
 reviewOwner: Anna Blazickova
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
+  - lazurio-web-chat
+  - lazurio-client-access
   - lazurio-buddy-gen4-folder
   - lazurio-buddy-gen4-sign
   - lazurio-decision-register-access-0245-0247
@@ -68,7 +70,7 @@ Chat, Apps and Automate. In English, its home page and the browser tab still
 show "Launchpad" (release v0.1.21).
 
 **Chat** The part of an Environment where you work with agents, one thread
-per task. In an Environment it is T3 Code.
+per task. Open Lazurio Chat in your Environment. You do not need a separate T3 Code app.
 
 **Automate** The part of an Environment for regular tasks and automation.
 
@@ -142,7 +144,7 @@ changes, and a merge or publication outside an explicit mandate always need
 your consent to that exact step. In Buddy GEN4 (a Personal Environment on
 Lazurio 0.1.24 or later, after its move from the earlier Buddy) you open Buddy
 from the figure at the bottom right of the pages of your Personal Environment's
-Lazurio: he is a thread in a window, in the same T3 Code as Chat, and works in
+Lazurio: he has his own thread in Lazurio Chat and works in
 the folder `~/Buddy` with the Environment's own tools and AI source, with no
 sign-in or Telegram of his own. The mark on his figure says what is going on:
 none when all is quiet, “?” when a question waits for you, a dot when he has

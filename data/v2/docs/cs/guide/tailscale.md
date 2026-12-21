@@ -4,12 +4,14 @@ description: "Zapněte Tailscale, vyberte správnou síť a ověřte, proč se a
 stableId: lazurio-doc-guide-tailscale
 locale: cs
 summary: "Zapněte Tailscale, vyberte správnou síť a ověřte, proč se adresa neotevírá."
-updatedAt: "2026-12-12"
+updatedAt: "2026-12-20"
 reviewedAt: "2026-11-06"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
+  - lazurio-desktop-access
+  - lazurio-client-access
   - lazurio-decision-register-access-0245-0247
   - lazurio-environment-network-decisions
   - lazurio-environment-access-model
@@ -30,7 +32,7 @@ audience:
   - agent
 ---
 
-Pokud se adresa Prostředí neotevírá, ověřte nejdřív připojení zařízení
+Pokud se adresa Prostředí v prohlížeči neotevírá, ověřte nejdřív připojení zařízení
 do správné soukromé sítě. **Zapněte
 Tailscale, vyberte tailnet, který Prostředí potřebuje, a otevřete adresu
 znovu.** Stránka Lazuria **Zapněte Tailscale** vás přesměruje automaticky,
@@ -59,7 +61,9 @@ Prostředí tak vede jen přes tailnet. Kdy zařízení v tailnetu mít nemusít
 [Schválení zařízení](/cs/guide/device-approval/#kdy-zařízení-v-tailnetu-nepotřebujete).
 Do tailnetu se připojíte aplikací Tailscale.
 
-K Prostředí tak vaše zařízení potřebuje tři věci:
+[Lazurio App](/cs/guide/phone-and-computer/) se připojuje samostatně. I když funguje, prohlížeč potřebuje připojení přes aplikaci Tailscale na vašem zařízení.
+
+Pro přístup z prohlížeče ověřte tři věci:
 
 1. zapnutou aplikaci Tailscale;
 2. v ní vybraný správný tailnet;

@@ -4,12 +4,14 @@ description: "Nine short lessons from your first sign-in to your first task that
 stableId: lazurio-doc-guide-course
 locale: en
 summary: "Nine short lessons from your first sign-in to your first task that an agent saves and you review."
-updatedAt: "2026-11-17"
+updatedAt: "2026-12-20"
 reviewedAt: "2026-11-01"
 reviewOwner: Anna Blazickova
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
+  - lazurio-desktop-access
+  - lazurio-client-access
   - lazurio-onboarding-decision-register
   - lazurio-platform-launchpad-texts
   - lazurio-platform-folder-agent-rules
@@ -30,9 +32,10 @@ You need:
 
 - **An Environment assigned to you** and its address. Your Organization
   assigns it; if you do not have the address, ask your Organization Admin.
-- **Tailscale on an approved device**, if your Organization's Environments
-  are reachable only in its tailnet. The tailnet is the default; see
-  [Reach an Environment through Tailscale](/en/guide/tailscale/).
+- **A way to open the Environment.** On a computer, you can use
+  [Lazurio App](/en/guide/phone-and-computer/) with its own connection.
+  For a browser on a phone or computer, [set up Tailscale](/en/guide/tailscale-add-device/).
+  Check [device approval](/en/guide/device-approval/) for the connection you use.
 - **A ChatGPT or Claude account** (personal or a seat in your
   Organization's team plan) when **Getting started** asks you to sign in; where an existing Environment shows **Provided by your Organization.**, [skip sign-in](/en/guide/ai-source/).
 - **A GitHub account** with access to your Organization's repositories.

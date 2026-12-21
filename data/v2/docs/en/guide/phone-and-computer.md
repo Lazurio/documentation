@@ -1,15 +1,19 @@
 ---
 title: "Phone and computer"
-description: "Open Lazurio in your phone’s browser, see when experimental ChatGPT pairing is available, or connect your computer."
+description: "Install Lazurio App on a computer, open your Environment in a browser or try experimental ChatGPT pairing on a phone."
 stableId: lazurio-doc-guide-phone-and-computer
 locale: en
-summary: "Open Lazurio in your phone’s browser, see when experimental ChatGPT pairing is available, or connect your computer."
-updatedAt: "2026-11-27"
+summary: "Install Lazurio App on a computer, open your Environment in a browser or try experimental ChatGPT pairing on a phone."
+updatedAt: "2026-12-20"
 reviewedAt: "2026-11-05"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
+  - lazurio-desktop-access
+  - lazurio-desktop-release
+  - lazurio-desktop-sign-in
+  - lazurio-client-access
   - lazurio-decision-register-admin-ai
   - lazurio-platform-launchpad-texts-pairing
 audience:
@@ -19,15 +23,35 @@ audience:
   - agent
 ---
 
-To continue working on your phone, open your Environment’s address in the browser. You can use the web interface without pairing your phone with the ChatGPT app.
+On a phone, open your Environment’s address in your own browser. On a computer, you can also use Lazurio App. Either way, sign in with the account that has access to the Environment.
+
+## Lazurio App on a computer
+
+1. Download the stable installer for [Windows](https://github.com/Lazurio/lazurio-app/releases/latest/download/Lazurio-App-Setup.exe), [Mac with Apple silicon](https://github.com/Lazurio/lazurio-app/releases/latest/download/Lazurio-App-arm64.dmg) or [Mac with Intel](https://github.com/Lazurio/lazurio-app/releases/latest/download/Lazurio-App-x64.dmg). Run the installer on Windows. On a Mac, open the disk image and drag Lazurio App to Applications.
+2. Open Lazurio App and choose **Sign in**. Use your Lazurio account. If the app opens a network sign-in in your browser, finish it there. Return to the app and select your Environment.
+3. If the connection is waiting for [device approval](/en/guide/device-approval/), tell your Organization Admin you are connecting through Lazurio App. The app has its own connection to the private network. You do not need to install Tailscale separately to use the app.
+
+<figure class="lz-diagram">
+  <img src="/guide-assets/desktop-entry-en.png" alt="Illustrative mockup. Run Lazurio-App-Setup.exe on Windows or drag Lazurio App to Applications on a Mac. Choose Sign in, finish in your browser and return to the app to select your Environment." width="1040" height="1112" loading="lazy" />
+</figure>
+
+An update labelled **Lazurio App** updates the desktop app. Save your work before restarting. On Windows, stay on **Stable** as described in the [0.1.15 release notes](https://github.com/Lazurio/lazurio-app/releases/tag/v0.1.15).
+
+## In your browser
+
+Lazurio App’s connection works only inside the app. For a regular browser, [connect this device through Tailscale](/en/guide/tailscale-add-device/), then [sign in to your Environment](/en/guide/course/first-sign-in/). You need neither a browser extension nor a pairing code for Chat.
+
+Pairing a standalone T3 Code client with an Environment is a separate step. As of 20 December 2026, this route is unverified on both desktop and mobile. Neither a network connection nor a pairing code gives you permission to enter an Environment.
 
 ## Phone
 
-If your Organization uses a private network (tailnet), turn on Tailscale on your phone and open your Environment’s address. For a new phone, follow the [iPhone or Android setup instructions](/en/guide/tailscale-add-device/). Access requirements currently vary between networks. Check your Organization’s rules or ask its Admin whether your phone needs [device approval](/en/guide/device-approval/).
+On your phone, turn on Tailscale, select your Organization’s network (tailnet) and open your Environment’s address in the browser. For a new phone, follow the [iPhone or Android setup instructions](/en/guide/tailscale-add-device/). Access requirements currently vary between networks. Check your Organization’s rules or ask its Admin whether your phone needs [device approval](/en/guide/device-approval/).
 
 ### When pairing is possible
 
-ChatGPT phone pairing is experimental. It lets you control Codex chats from the ChatGPT app on your phone. Even if **Settings → Connections → Phone** shows **Pair a phone**, pairing may not complete.
+Experimental pairing in ChatGPT is optional. It lets you control Codex chats from the ChatGPT app on your phone. It does not connect your browser to the private network or pair a T3 Code client.
+
+Even if **Settings → Connections → Phone** shows **Pair a phone**, pairing may not complete.
 
 To try it, first open the Environment on a device that already has access. Sign in to ChatGPT on your phone with the same account that Codex uses in the Environment (ChatGPT Plus or higher). Lazurio offers pairing only where it detects remote control. Pairing is unavailable in Team Environments or where the Organization provides Codex access ([Sign in to your AI account](/en/guide/ai-source/)).
 
@@ -40,6 +64,8 @@ If the button is missing, the app has no option to scan or the connection is nev
 You can find paired devices under **Paired phones**. If you lose your phone, choose **Remove access** for that device. If the phone was also approved for your Organization’s network, follow the [lost device instructions](/en/guide/device-approval/#when-you-lose-a-device).
 
 ## Computer
+
+### ChatGPT Desktop
 
 If **Settings → Connections → Computer** offers **Connect a computer**, the
 page gives you a prompt: copy it, open ChatGPT Desktop, paste it to the agent
