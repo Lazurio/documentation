@@ -1,10 +1,10 @@
 ---
 title: "Tips for working"
-description: "Assign work in the browser and review the result."
+description: "Share an AI prompt with a teammate, check the result and work with an agent in the browser."
 stableId: lazurio-doc-guide-work-tips
 locale: en
-summary: "Assign work in the browser and review the result."
-updatedAt: "2026-12-13"
+summary: "Share an AI prompt with a teammate, check the result and work with an agent in the browser."
+updatedAt: "2026-12-24"
 reviewedAt: "2026-10-24"
 reviewOwner: Anna Blazickova
 secondReviewOwner: Pablo AI
@@ -61,6 +61,44 @@ If the browser is unavailable, the agent explains the limitation. It will not
 install or connect a replacement in the Environment or on your computer.
 
 [How the Environment browser works](https://github.com/Lazurio/LazurioPlatform/blob/34c9e96e6fede0f7330fd1ef58bf9a93db6999b1/docs/decision-register.md#0191--the-environment-browser-one-chromium-per-environment-with-shared-sign-ins-seen-in-the-right-panel)
+
+## How to share an AI prompt without sharing the original chat
+
+Can a teammate use your prompt to find open tasks in a different set of notes? Try these two fictional examples. Start with this prompt in a [new thread](/en/guide/first-steps/).
+
+```text
+List only open tasks from the notes below. For each task, give the owner,
+the confirmed deadline and the supporting line number. Keep tentative dates
+separate. State what needs clarification if a detail is missing.
+Use only these notes. Do not send anything.
+
+1. Eva confirmed she will deliver the materials by January 12.
+2. Robin sent the minutes. Done.
+3. January 15 is a possible date for the translation review. Nobody has taken it on yet.
+```
+
+**Check the answer**
+
+Two tasks remain. Eva will deliver the materials by January 12 (line 1). For the translation review (line 3), you still need to find an owner and confirm whether January 15 works.
+
+**Try it with a teammate**
+
+Give your teammate only the following block to paste into a new thread. You can also try it yourself.
+
+```text
+List only open tasks from the notes below. For each task, give the owner,
+the confirmed deadline and the supporting line number. Keep tentative dates
+separate. State what needs clarification if a detail is missing.
+Use only these notes. Do not send anything.
+
+1. Eva delivered the materials. Done.
+2. Robin agreed to complete the translation review by January 18.
+3. Eva will prepare new images. We will agree on the deadline tomorrow.
+```
+
+**Check the answer**
+
+Robin will finish the translation review by January 18 (line 2). Eva will prepare the images (line 3). Tomorrow is when the team will agree on a deadline for the images. If tasks or dates from the first example appear in the answer, check them against the numbered lines in the second prompt.
 
 ## Delete an agent thread
 

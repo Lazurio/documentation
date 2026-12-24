@@ -1,10 +1,10 @@
 ---
 title: "Tipy pro práci"
-description: "Jak zadat práci v prohlížeči a zkontrolovat výsledek."
+description: "Jak předat zadání kolegovi, ověřit výsledek a pracovat s agentem v prohlížeči."
 stableId: lazurio-doc-guide-work-tips
 locale: cs
-summary: "Jak zadat práci v prohlížeči a zkontrolovat výsledek."
-updatedAt: "2026-12-13"
+summary: "Jak předat zadání kolegovi, ověřit výsledek a pracovat s agentem v prohlížeči."
+updatedAt: "2026-12-24"
 reviewedAt: "2026-10-24"
 reviewOwner: Anna Blazickova
 secondReviewOwner: Pablo AI
@@ -60,6 +60,46 @@ Když prohlížeč není dostupný, agent vysvětlí omezení. Kvůli práci na 
 nebude instalovat ani připojovat další nástroj do Prostředí ani k vašemu počítači.
 
 [Jak funguje prohlížeč Prostředí (anglicky)](https://github.com/Lazurio/LazurioPlatform/blob/34c9e96e6fede0f7330fd1ef58bf9a93db6999b1/docs/decision-register.md#0191--the-environment-browser-one-chromium-per-environment-with-shared-sign-ins-seen-in-the-right-panel)
+
+## Jak předat zadání kolegovi bez původního chatu
+
+Dokáže kolega z nových poznámek získat stejný přehled otevřených úkolů? Vyzkoušejte si předání na dvou smyšlených příkladech. V [novém vlákně](/cs/guide/first-steps/) začněte tímto zadáním.
+
+```text
+Z poznámek níže vypište jen otevřené úkoly. U každého uveďte odpovědnou osobu,
+potvrzený termín a číslo řádku, který údaj dokládá. Návrh termínu oddělte
+od potvrzeného data. Kde údaj chybí, napište, co zbývá zjistit.
+Dokončené úkoly vynechte. Použijte jen přiložené poznámky.
+Nic neodesílejte.
+
+1. Eva do 12. ledna dodá podklady. Termín potvrdila.
+2. Robin odeslal zápis. Hotovo.
+3. Pro kontrolu překladu zvažujeme 15. ledna. Nikdo zatím úkol nepřevzal.
+```
+
+**Jak odpověď zkontrolovat**
+
+Zůstanou dva úkoly. Eva dodá podklady do 12. ledna (řádek 1). U kontroly překladu (řádek 3) ještě musíte zjistit, kdo ji převezme a zda platí navržený termín 15. ledna.
+
+**Zkouška s kolegou**
+
+Kolegovi předejte jen následující blok. Ať ho vloží do nového vlákna. Stejnou zkoušku můžete udělat i sami.
+
+```text
+Z poznámek níže vypište jen otevřené úkoly. U každého uveďte odpovědnou osobu,
+potvrzený termín a číslo řádku, který údaj dokládá. Návrh termínu oddělte
+od potvrzeného data. Kde údaj chybí, napište, co zbývá zjistit.
+Dokončené úkoly vynechte. Použijte jen přiložené poznámky.
+Nic neodesílejte.
+
+1. Eva podklady dodala. Hotovo.
+2. Robin přebírá kontrolu překladu a potvrzuje, že ji dokončí do 18. ledna.
+3. Eva připraví nové obrázky. Termín upřesníme zítra.
+```
+
+**Jak odpověď zkontrolovat**
+
+Robin má dokončit kontrolu překladu do 18. ledna (řádek 2). Eva připraví obrázky (řádek 3). Zítra se teprve domluví termín jejich dodání. Pokud se v odpovědi objeví úkoly nebo data z první zkoušky, porovnejte je s očíslovanými řádky druhého zadání.
 
 ## Jak smazat vlákno s agentem
 

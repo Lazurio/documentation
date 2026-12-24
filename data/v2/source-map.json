@@ -1949,8 +1949,8 @@
       "kind": "public-source",
       "url": "https://github.com/Lazurio/LazurioPlatform/blob/4b42340a72078150340eb9d08e1f8ef325ffee6d/src/shell/buddy-signal.ts",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-21",
-      "reviewDueAt": "2026-12-21"
+      "reviewedAt": "2026-12-24",
+      "reviewDueAt": "2027-01-23"
     },
     {
       "id": "lazurio-buddy-gen4-folder",
@@ -1959,8 +1959,8 @@
       "kind": "public-source",
       "url": "https://github.com/Lazurio/LazurioPlatform/blob/4b42340a72078150340eb9d08e1f8ef325ffee6d/src/folder/buddy-gen4.ts",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-21",
-      "reviewDueAt": "2026-12-21"
+      "reviewedAt": "2026-12-24",
+      "reviewDueAt": "2027-01-23"
     },
     {
       "id": "lazurio-t3code-settle",
