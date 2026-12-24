@@ -77,7 +77,7 @@
     <rect class="external optional" x="770" y="525" width="370" height="105" rx="12"/>
     <text class="label" x="794" y="559">Optional hosted surfaces</text>
     <text class="copy" x="794" y="587">Dashboard, hosted workspace and</text>
-    <text class="copy" x="794" y="611">Resident/Buddy services</text>
+    <text class="copy" x="794" y="611">hosted Personal Environment</text>
   </g>
 
   <path class="flow" d="M656 257 C720 257 720 157 770 157"/>

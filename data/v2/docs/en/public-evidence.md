@@ -22,6 +22,7 @@ sourceRefs:
   - lazurio-collaboration-model
   - lazurio-external-apps
   - lazurio-secret-custody
+  - lazurio-buddy-gen4-folder
 audience:
   - it-admin
   - decision-maker
@@ -150,14 +151,19 @@ also writes files; it is not this public documentation website or a security
 control. Doctor tooling at the described revision expects Git,
 GitHub CLI and Codex CLI; a rollout using another agent client must test its
 actual Doctor and repair path rather than assuming equivalence.
-The checkout also ships bridge and provisioning code for separately deployed
-profiles; source presence does not mean activation. Optional architecture
-includes Dashboard, hosted team workspaces, and per-owner Resident/Buddy
-services that may use GBrain, Tailscale or another private access layer,
-an operator-chosen OpenAI-compatible agent runtime, and T3 Code
-or another agent CLI. A deployment that enables one must list it as
-a separate service with its own operator, identity, storage, network path,
-processors, logs, retention, backup and deletion controls.
+
+Optional parts of the architecture include Dashboard and hosted team
+workspaces. Source presence does not mean activation. A deployment that
+enables one must list it as a separate service with its own operator,
+identity, storage, network path, processors, logs, retention, backup and
+deletion controls.
+
+In the current product, Buddy is not such a service. It runs inside the
+Lazurio of a Personal Environment: a Chat thread that works in the folder
+`~/Buddy` with that Environment's own tools
+([source at Lazurio Platform 0.1.24-rc.10](https://github.com/Lazurio/LazurioPlatform/blob/4b42340a72078150340eb9d08e1f8ef325ffee6d/src/folder/buddy-gen4.ts)).
+List Buddy as part of that Environment, under the Environment's operator and
+controls.
 
 ## What this evidence does not prove
 

@@ -4,7 +4,7 @@ description: "Veřejné zdroje k produktovým a bezpečnostním tvrzením a hran
 stableId: lazurio-doc-public-evidence
 locale: cs
 summary: "Veřejné zdroje k produktovým a bezpečnostním tvrzením a hranice jejich platnosti."
-updatedAt: "2026-11-17"
+updatedAt: "2026-12-24"
 reviewedAt: "2026-11-06"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
@@ -22,6 +22,7 @@ sourceRefs:
   - lazurio-collaboration-model
   - lazurio-external-apps
   - lazurio-secret-custody
+  - lazurio-buddy-gen4-folder
 audience:
   - it-admin
   - decision-maker
@@ -150,13 +151,18 @@ o bezpečnostní kontrolu. Doctor v popsané revizi předpokládá Git,
 GitHub CLI a Codex CLI; nasazení s jiným klientem agenta musí otestovat vlastní
 cestu přes Doctor a repair, nemá předpokládat stejnou funkčnost.
 
-Zdrojová kopie obsahuje i kód pro bridge a provisionování samostatně
-nasazovaných profilů; samotná přítomnost ve zdroji neznamená aktivaci. Mezi
-volitelné části architektury patří Dashboard, hostované týmové workspaces a
-služby Resident/Buddy pro jednotlivé vlastníky. Nasazení, které některou z
-těchto služeb zapne, ji musí uvést jako samostatnou službu s vlastním
-provozovatelem, identitou, úložištěm, sítí, zpracovateli, logy, retencí,
-zálohami a pravidly mazání.
+Mezi volitelné části architektury patří Dashboard a hostované týmové
+workspaces. Samotná přítomnost ve zdroji neznamená aktivaci. Nasazení, které
+některou z těchto služeb zapne, ji musí uvést jako samostatnou službu s
+vlastním provozovatelem, identitou, úložištěm, sítí, zpracovateli, logy,
+retencí, zálohami a pravidly mazání.
+
+Buddy v současném produktu takovou službou není. Běží uvnitř Lazuria Osobního
+Prostředí: je to vlákno v Chatu, které pracuje ve složce `~/Buddy` s nástroji
+tohoto Prostředí
+([zdroj v Lazurio Platform 0.1.24-rc.10](https://github.com/Lazurio/LazurioPlatform/blob/4b42340a72078150340eb9d08e1f8ef325ffee6d/src/folder/buddy-gen4.ts), anglicky).
+Uveďte ho jako součást tohoto Prostředí, pod jeho provozovatelem a jeho
+kontrolami.
 
 ## Co tyto podklady nedokazují
 

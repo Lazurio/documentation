@@ -4,7 +4,7 @@ description: "Jak připravit nasazení, určit odpovědné osoby a ověřit obno
 stableId: lazurio-doc-deployment-operations
 locale: cs
 summary: "Jak připravit nasazení, určit odpovědné osoby a ověřit obnovu i odebrání přístupu."
-updatedAt: "2026-12-02"
+updatedAt: "2026-12-24"
 reviewedAt: "2026-09-15"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
@@ -20,6 +20,7 @@ sourceRefs:
   - lazurio-external-apps
   - lazurio-external-apps-0162
   - lazurio-secret-custody
+  - lazurio-buddy-gen4-folder
 audience:
   - it-admin
   - builder
@@ -42,7 +43,9 @@ Instalované vydání obsahuje CLI a Aplikace v jednom programu a generuje Lazur
 Folder; aktualizace přicházejí jako nová vydání
 ([README](https://github.com/Lazurio/LazurioPlatform/blob/8c11468b8f7d90c91ea3a6c618af4b38563c3a56/README.md)).
 Do seznamu dnes nasazovaných součástí zapište instalované vydání, ne tuto
-tabulku.
+tabulku. Buddy běží uvnitř Lazuria Osobního Prostředí
+([zdroj v 0.1.24-rc.10](https://github.com/Lazurio/LazurioPlatform/blob/4b42340a72078150340eb9d08e1f8ef325ffee6d/src/folder/buddy-gen4.ts), anglicky),
+proto ho uveďte u tohoto Prostředí, ne jako samostatnou službu.
 
 | Součást | Stav | Co to znamená pro provoz |
 | --- | --- | --- |
@@ -50,7 +53,7 @@ tabulku.
 | Launchpad, Guide a Doctor | Dostupné | Lokální nástroje pro hledání a spouštění aplikací, návody a kontrolu instalace. Naslouchání na loopback adrese samo neověřuje identitu volajícího. |
 | CLI v0 | Experimentální | Používejte pevně určené verze a otestujte produkční automatizaci, která na CLI závisí. |
 | Balíčkované CLI a generovaný root bez Gitu | Cíl v této revizi | V této revizi nebyly součástí instalace. Vydaná Lazurio Platform dnes instaluje balíčkované CLI a generuje Lazurio Folder; do seznamu dnes nasazovaných součástí zapište instalované vydání. |
-| Dashboard, hostovaný workspace a Resident/Buddy | Volitelné, samostatně nasazované | U každé zapnuté služby evidujte vlastní identitu, síť, úložiště a provozovatele. |
+| Dashboard a hostovaný workspace | Volitelné, samostatně nasazované | U každé zapnuté služby evidujte vlastní identitu, síť, úložiště a provozovatele. |
 
 ## Součásti nasazení
 
