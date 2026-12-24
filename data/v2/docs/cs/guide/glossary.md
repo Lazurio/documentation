@@ -4,7 +4,7 @@ description: "Pojmy pro každodenní práci, správu a vývoj Lazuria."
 stableId: lazurio-doc-guide-glossary
 locale: cs
 summary: "Pojmy pro každodenní práci, správu a vývoj Lazuria."
-updatedAt: "2026-12-20"
+updatedAt: "2026-12-24"
 reviewedAt: "2026-11-05"
 reviewOwner: Anna Blazickova
 secondReviewOwner: Pablo AI
@@ -136,11 +136,10 @@ uživatel. Není to samostatný druh Prostředí.
 Buddy patří k vašemu Osobnímu Prostředí a jedná jen ve vašich právech
 a v rámci mandátů, které mu dáte. Platby, tajné údaje, změny přístupů
 a merge nebo Publikace mimo výslovný mandát vždy potřebují váš souhlas
-s přesně tímto krokem. U Buddyho GEN4 (Osobní Prostředí na Lazuriu 0.1.24
-a novějším, po převodu z dřívějšího Buddyho) ho otevřete z postavičky vpravo
+s přesně tímto krokem. Otevřete ho z postavičky vpravo
 dole na stránkách Lazuria ve vašem Osobním Prostředí: má vlastní vlákno v Lazurio Chatu
 a pracuje ve složce `~/Buddy` s nástroji a zdrojem
-AI vašeho Prostředí, bez vlastního přihlášení a bez Telegramu. Znamení na
+AI vašeho Prostředí, bez vlastního přihlášení. Znamení na
 postavičce ukazuje, co se děje: bez značky je klid, „?“ znamená, že na vás čeká
 otázka, tečka, že odpověděl, a „!“, že něco selhalo; šedá postavička
 s přeškrtnutou značkou znamená, že jeho stav teď nejde přečíst. Jeho jméno a to,

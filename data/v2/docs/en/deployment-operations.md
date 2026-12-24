@@ -4,7 +4,7 @@ description: "Plan the deployment, assign owners and test recovery and access re
 stableId: lazurio-doc-deployment-operations
 locale: en
 summary: "Plan the deployment, assign owners and test recovery and access revocation."
-updatedAt: "2026-12-02"
+updatedAt: "2026-12-24"
 reviewedAt: "2026-09-15"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
@@ -20,6 +20,7 @@ sourceRefs:
   - lazurio-external-apps
   - lazurio-external-apps-0162
   - lazurio-secret-custody
+  - lazurio-buddy-gen4-folder
 audience:
   - it-admin
   - builder
@@ -45,6 +46,9 @@ An installed release contains the CLI and Apps in one program and generates
 the Lazurio Folder; later updates arrive as new releases
 ([README](https://github.com/Lazurio/LazurioPlatform/blob/8c11468b8f7d90c91ea3a6c618af4b38563c3a56/README.md)).
 For a current bill of materials, list the installed release, not this table.
+Buddy runs inside the Lazurio of a Personal Environment
+([source at 0.1.24-rc.10](https://github.com/Lazurio/LazurioPlatform/blob/4b42340a72078150340eb9d08e1f8ef325ffee6d/src/folder/buddy-gen4.ts)),
+so list it with that Environment, not as a separate service.
 
 | Surface | Status | Operational meaning |
 | --- | --- | --- |
@@ -52,7 +56,7 @@ For a current bill of materials, list the installed release, not this table.
 | Launchpad, Guide and Doctor | Available | These are local tools for finding applications, reading guidance, running applications and checking the installation. Loopback listeners are not caller authentication. |
 | CLI v0 | Experimental | Pin versions and test any production automation that depends on it. |
 | Packaged CLI and generated non-Git root | Target at that revision | They were not part of an installation at that revision. The released Lazurio Platform now installs a packaged CLI and generates the Lazurio Folder; list the installed release in a current bill of materials. |
-| Dashboard, hosted workspace and Resident/Buddy | Optional, separately deployed | Inventory each enabled service with its own identity, network, storage and operating owner. |
+| Dashboard and hosted workspace | Optional, separately deployed | Inventory each enabled service with its own identity, network, storage and operating owner. |
 
 Assign an owner to each part of the installation: the user's machine,
 the local Lazurio root, Organization repositories, modules, GitHub, the
