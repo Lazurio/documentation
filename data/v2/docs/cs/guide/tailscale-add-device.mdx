@@ -1,10 +1,10 @@
 ---
-title: "Přidání nového zařízení do tailnetu Lazuria"
-description: "Vyberte své zařízení. Na Windows a Macu to za vás udělá agent, na telefonu pár klepnutí v aplikaci Tailscale. Pak počkáte na schválení Adminem Organizace."
+title: "Jak připojit zařízení k Lazuriu přes Tailscale"
+description: "Nastavte Tailscale ve Windows, na Macu, iPhonu, iPadu nebo Androidu. Zjistěte, co znamená Node registered a kdy požádat Admina Organizace o schválení."
 stableId: lazurio-doc-guide-tailscale-add-device
 locale: cs
-summary: "Vyberte své zařízení. Na Windows a Macu to za vás udělá agent, na telefonu pár klepnutí v aplikaci Tailscale. Pak počkáte na schválení Adminem Organizace."
-updatedAt: "2026-12-20"
+summary: "Nastavte Tailscale ve Windows, na Macu, iPhonu, iPadu nebo Androidu. Zjistěte, co znamená Node registered a kdy požádat Admina Organizace o schválení."
+updatedAt: "2026-12-25"
 reviewedAt: "2026-11-05"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
@@ -49,7 +49,9 @@ import DeviceSetupScene from '@components/DeviceSetupScene.astro';
 
 Tento postup použijte pro vstup do Prostředí ve vlastním prohlížeči na telefonu nebo počítači. Pokud používáte jen [Lazurio App na počítači](/cs/guide/phone-and-computer/), můžete ho přeskočit. Aplikace má vlastní připojení. Když používáte obojí, ověřte si [schválení každého připojení](/cs/guide/device-approval/).
 
-1. **Vyberte níže své zařízení.**
+**Vidíte už hlášku Node registered?** Registrace zařízení proběhla. Samotná hláška nepotvrzuje schválení zařízení ani oprávnění vašeho účtu ke vstupu do Prostředí. [Podívejte se, co napsat Adminovi Organizace](#co-se-stane-potom).
+
+1. **Vyberte zařízení:** [Windows](#windows), [Mac](#macos), [iPhone nebo iPad](#iphone-a-ipad) či [Android](#android).
 2. **Nainstalujte Tailscale a zadejte adresu Organizace.** Na Windows a Macu
    to za vás udělá agent.
 3. **Přihlaste se svým účtem Lazurio.**

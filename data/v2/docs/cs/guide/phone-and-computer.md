@@ -1,10 +1,10 @@
 ---
-title: "Telefon a počítač"
-description: "Jak nainstalovat Lazurio App do počítače, otevřít Prostředí v prohlížeči nebo vyzkoušet experimentální párování telefonu s ChatGPT."
+title: "Jak otevřít Lazurio na telefonu a počítači"
+description: "Otevřete Prostředí v prohlížeči telefonu, nainstalujte Lazurio App na počítači nebo zjistěte, kdy můžete spárovat Codex s ChatGPT."
 stableId: lazurio-doc-guide-phone-and-computer
 locale: cs
-summary: "Jak nainstalovat Lazurio App do počítače, otevřít Prostředí v prohlížeči nebo vyzkoušet experimentální párování telefonu s ChatGPT."
-updatedAt: "2026-12-20"
+summary: "Otevřete Prostředí v prohlížeči telefonu, nainstalujte Lazurio App na počítači nebo zjistěte, kdy můžete spárovat Codex s ChatGPT."
+updatedAt: "2026-12-25"
 reviewedAt: "2026-11-05"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
@@ -45,7 +45,13 @@ Párování samostatné aplikace T3 Code s Prostředím je jiný postup. K 20. p
 
 ## Telefon
 
-Na telefonu zapněte Tailscale, vyberte síť své Organizace (tailnet) a v prohlížeči otevřete adresu Prostředí. Při prvním připojení postupujte podle [návodu pro iPhone a Android](/cs/guide/tailscale-add-device/). Podmínky vstupu se zatím mezi sítěmi liší. V pravidlech vaší Organizace nebo u jejího Admina si ověřte, zda telefon potřebuje [schválení zařízení](/cs/guide/device-approval/).
+Chcete zkontrolovat úkol, který jste začali na počítači? V prohlížeči telefonu otevřete stejné Prostředí. Párovací kód pro ChatGPT k tomu nepotřebujete.
+
+1. Na novém telefonu nastavte Tailscale podle návodu pro [iPhone](/cs/guide/tailscale-add-device/#iphone-a-ipad) nebo [Android](/cs/guide/tailscale-add-device/#android). Pokud už máte telefon nastavený, zapněte Tailscale a vyberte síť své Organizace.
+2. V prohlížeči otevřete adresu Prostředí, ve kterém jste práci začali. [Přihlaste se](/cs/guide/course/first-sign-in/) účtem, který do něj má přístup.
+3. Než budete pokračovat, zkontrolujte poslední zprávu ve vlákně. Pokud vlákno nemůžete najít, ověřte, ve kterém Prostředí a pod jakým účtem jste přihlášení.
+
+**Adresa se neotevře?** Připojení přes Lazurio App na počítači funguje jen v této aplikaci. V pravidlech Organizace nebo u jejího Admina si ověřte, zda telefon potřebuje [schválení zařízení](/cs/guide/device-approval/).
 
 ### Kdy jde párování
 
