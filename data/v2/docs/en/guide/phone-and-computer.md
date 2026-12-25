@@ -1,10 +1,10 @@
 ---
-title: "Phone and computer"
-description: "Install Lazurio App on a computer, open your Environment in a browser or try experimental ChatGPT pairing on a phone."
+title: "Open Lazurio on your phone or computer"
+description: "Open your Environment in a phone browser, install Lazurio App on a computer or check when you can pair Codex with ChatGPT."
 stableId: lazurio-doc-guide-phone-and-computer
 locale: en
-summary: "Install Lazurio App on a computer, open your Environment in a browser or try experimental ChatGPT pairing on a phone."
-updatedAt: "2026-12-20"
+summary: "Open your Environment in a phone browser, install Lazurio App on a computer or check when you can pair Codex with ChatGPT."
+updatedAt: "2026-12-25"
 reviewedAt: "2026-11-05"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
@@ -45,7 +45,13 @@ Pairing a standalone T3 Code client with an Environment is a separate step. As o
 
 ## Phone
 
-On your phone, turn on Tailscale, select your Organization’s network (tailnet) and open your Environment’s address in the browser. For a new phone, follow the [iPhone or Android setup instructions](/en/guide/tailscale-add-device/). Access requirements currently vary between networks. Check your Organization’s rules or ask its Admin whether your phone needs [device approval](/en/guide/device-approval/).
+To check a task you started on your computer, open the same Environment in your phone’s browser. You do not need a ChatGPT pairing code.
+
+1. For a new phone, follow the Tailscale instructions for [iPhone](/en/guide/tailscale-add-device/#iphone-and-ipad) or [Android](/en/guide/tailscale-add-device/#android). If the phone is already set up, turn on Tailscale and select your Organization’s network.
+2. Open the address of the Environment where you started the task and [sign in](/en/guide/course/first-sign-in/) with an account that has access.
+3. Before you continue, check the thread’s last message. If you cannot find the thread, check which Environment and account you opened.
+
+**The address won’t open?** A connection through Lazurio App on your computer only works inside that app. Check your Organization’s rules or ask its Admin whether your phone needs [device approval](/en/guide/device-approval/).
 
 ### When pairing is possible
 

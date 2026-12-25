@@ -1969,8 +1969,8 @@
       "kind": "public-source",
       "url": "https://github.com/Lazurio/t3code/blob/b05167a204a0f5823077d155be819d773e29c616/apps/web/src/components/sidebar/SidebarThreadRow.tsx",
       "reviewOwner": "Anna Blazickova",
-      "reviewedAt": "2026-11-24",
-      "reviewDueAt": "2026-12-24"
+      "reviewedAt": "2026-12-25",
+      "reviewDueAt": "2027-01-24"
     },
     {
       "id": "lazurio-platform-update-recovery",
