@@ -46,13 +46,14 @@ const copy = {
 }[locale]
 
 type SidebarLink = { label: string; translations?: { cs?: string }; slug: string }
-type SidebarGroup = { label: string; items: SidebarLink[] }
-const links = (sidebarData as (SidebarLink | SidebarGroup)[])
-  .flatMap((item) => ('items' in item ? item.items : [item]))
-  .map((item) => ({
-    label: locale === 'cs' ? (item.translations?.cs ?? item.label) : item.label,
-    href: item.slug === 'index' ? `/${locale}/` : `/${locale}/${item.slug}/`,
-  }))
+type SidebarItem = SidebarLink | { items: SidebarItem[] }
+function collectLinks(items: SidebarItem[]): SidebarLink[] {
+  return items.flatMap((item) => ('items' in item ? collectLinks(item.items) : [item]))
+}
+const links = collectLinks(sidebarData).map((item) => ({
+  label: locale === 'cs' ? (item.translations?.cs ?? item.label) : item.label,
+  href: item.slug === 'index' ? `/${locale}/` : `/${locale}/${item.slug}/`,
+}))
 // Starting points shown when no topic is close to the requested address.
 const starters = ['guide/start-here', 'how-lazurio-works', 'faq'].map(
   (slug) => links.find((link) => link.href === `/${locale}/${slug}/`)!,
