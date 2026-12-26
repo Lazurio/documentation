@@ -1,10 +1,10 @@
 ---
-title: "Schválení zařízení"
-description: "Proč zaregistrované zařízení nemusí hned dosáhnout na vaše Prostředí, kdo o přístupu rozhoduje a co dělat, když zařízení ztratíte."
+title: "Schválení zařízení v Lazurio App a Tailscale"
+description: "Zjistěte, proč se Prostředí neotevře, které připojení potřebuje schválení a co oznámit Adminovi Organizace při ztrátě zařízení."
 stableId: lazurio-doc-guide-device-approval
 locale: cs
-summary: "Proč zaregistrované zařízení nemusí hned dosáhnout na vaše Prostředí, kdo o přístupu rozhoduje a co dělat, když zařízení ztratíte."
-updatedAt: "2026-12-20"
+summary: "Zjistěte, proč se Prostředí neotevře, které připojení potřebuje schválení a co oznámit Adminovi Organizace při ztrátě zařízení."
+updatedAt: "2026-12-26"
 reviewedAt: "2026-11-05"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
@@ -22,6 +22,20 @@ audience:
   - agent
 ---
 
+Otevře se vám Prostředí v Lazurio App, ale v prohlížeči ne? Začněte kontrolou připojení prohlížeče. I na stejném počítači se [Lazurio App a Tailscale](/cs/guide/phone-and-computer/#ve-vlastním-prohlížeči) registrují jako dvě samostatná zařízení. Schválení jednoho připojení neplatí pro druhé.
+
+## Co uděláte vy
+
+1. **Zkontrolujte síť.** Pro přístup z prohlížeče [zapněte Tailscale a vyberte síť své Organizace](/cs/guide/tailscale/#zapněte-tailscale-a-vyberte-tailnet). Pokud v seznamu chybí, postupujte podle [návodu k připojení zařízení](/cs/guide/tailscale-add-device/).
+2. **Ověřte, které připojení potřebuje schválení.** Pokud máte vybranou správnou síť a adresa se pořád neotevře, požádejte Admina Organizace o kontrolu tohoto připojení. Ze samotné chyby připojení nepoznáte, jestli zařízení čeká na schválení. Pokud Admin schválení potvrdí, [projděte další možné příčiny](/cs/guide/tailscale/#pořád-to-nejde).
+3. **Zkontrolujte účet.** Pokud se přihlásíte, ale do Prostředí se nedostanete, požádejte Admina o ověření [přístupu k danému Prostředí](/cs/guide/course/first-sign-in/). Schválením zařízení váš účet nezíská další oprávnění.
+
+**Příklad zprávy pro Admina**
+
+> Na Macu se do Prostředí dostanu přes Lazurio App. Dnes v 9 hodin proběhla na stejném Macu registrace přes Tailscale. Mám vybranou naši síť, ale v prohlížeči se adresa neotevře. Můžete prosím zkontrolovat registraci přes Tailscale?
+
+Napište cestou, podle které vás Admin pozná. Do zprávy doplňte [typ svého zařízení a čas registrace](/cs/guide/tailscale-add-device/#co-se-stane-potom).
+
 V cílovém modelu Lazuria pouští Organizace, která vstupuje do svých Prostředí
 přes tailnet, dovnitř jen zařízení schválená jejím Adminem Organizace
 ([rozhodnutí 0245](https://github.com/Lazurio/LazurioPlatform/blob/25c72bcf6428cdb321d26b8b8d792a526c97c20b/docs/decision-register.md#0245--who-is-who-in-an-organization-its-deployment-repo-holds-the-boundaries-of-trust-and-lazurio-auth-holds-their-use)).
@@ -29,17 +43,6 @@ Rozhodnutí platí jako cíl, ale přechod na něj zatím není dokončený. **J
 zařízení dnes získá přístup, se může mezi tailnety lišit**, jak píše
 i [Připojení přes Tailscale](/cs/guide/tailscale/). Jak je to u vás, řekne
 Admin Organizace nebo pravidla vaší Organizace.
-
-## Co uděláte vy
-
-Postup najdete v návodu [Přidání nového zařízení do
-tailnetu](/cs/guide/tailscale-add-device/): instalace Tailscale, přihlášení
-Lazurio účtem, jak poznáte, že zařízení čeká nebo je schválené,
-a [co poslat Adminovi Organizace](/cs/guide/tailscale-add-device/#co-se-stane-potom).
-Samotná registrace přístup nezaručuje; když se adresa Prostředí pořád
-neotevře, požádejte Admina Organizace podle tohoto návodu.
-
-Pokud na jednom počítači používáte [Lazurio App](/cs/guide/phone-and-computer/) i Tailscale, každá aplikace se v síti registruje jako samostatné zařízení. Řekněte Adminovi, které připojení potřebujete schválit. Schválení jednoho neplatí pro druhé a nedává vašemu účtu oprávnění ke vstupu do Prostředí.
 
 ## Kdy zařízení v tailnetu nepotřebujete
 

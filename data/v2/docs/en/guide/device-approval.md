@@ -1,10 +1,10 @@
 ---
-title: "Device approval"
-description: "Why a registered device may still not reach your Environments, who decides about access and what to do when you lose a device."
+title: "Device approval in Lazurio App and Tailscale"
+description: "Check why an Environment won’t open, which connection needs approval and what to tell your Organization Admin if you lose a device."
 stableId: lazurio-doc-guide-device-approval
 locale: en
-summary: "Why a registered device may still not reach your Environments, who decides about access and what to do when you lose a device."
-updatedAt: "2026-12-20"
+summary: "Check why an Environment won’t open, which connection needs approval and what to tell your Organization Admin if you lose a device."
+updatedAt: "2026-12-26"
 reviewedAt: "2026-11-05"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
@@ -22,6 +22,20 @@ audience:
   - agent
 ---
 
+If Lazurio App opens your Environment but your browser does not, check the browser’s connection first. On the same computer, [Lazurio App and Tailscale](/en/guide/phone-and-computer/#in-your-browser) register as separate devices. Approval for one does not cover the other.
+
+## What you do
+
+1. **Check the network.** For browser access, [turn on Tailscale and select your Organization’s network](/en/guide/tailscale/#turn-on-tailscale-and-choose-the-tailnet). If the network is missing, follow the [device setup guide](/en/guide/tailscale-add-device/).
+2. **Check which connection needs approval.** If the right network is active but the address still won’t open, ask your Organization Admin to check that connection. A failed connection alone cannot tell you whether approval is pending. If the Admin confirms approval, [check other connection problems](/en/guide/tailscale/#still-not-working).
+3. **Check your account.** If you can sign in but cannot enter the Environment, ask the Admin to verify [your access to that Environment](/en/guide/course/first-sign-in/). Approving a device does not grant account permissions.
+
+**Example message for your Admin**
+
+> I can open my Environment in Lazurio App on my Mac. I registered Tailscale on the same Mac today at 9 am. I selected our network, but the address won’t open in my browser. Could you check the Tailscale registration?
+
+Use a channel your Admin recognizes and replace the example details with [your device and registration time](/en/guide/tailscale-add-device/#what-happens-next).
+
 In Lazurio's target model, an Organization that reaches its Environments
 through a tailnet lets in only devices its Organization Admin approved
 ([decision 0245](https://github.com/Lazurio/LazurioPlatform/blob/25c72bcf6428cdb321d26b8b8d792a526c97c20b/docs/decision-register.md#0245--who-is-who-in-an-organization-its-deployment-repo-holds-the-boundaries-of-trust-and-lazurio-auth-holds-their-use)).
@@ -30,17 +44,6 @@ That decision is in force as the target, but the transition is not complete.
 [Reach an Environment through Tailscale](/en/guide/tailscale/) says. Your
 Organization Admin, or your Organization's own rules, tell you how it works
 in yours.
-
-## What you do
-
-[Add a new device to the tailnet](/en/guide/tailscale-add-device/) walks you
-through it: installing Tailscale, signing in with your Lazurio account, how
-to tell waiting from approved, and [what to send your Organization
-Admin](/en/guide/tailscale-add-device/#what-happens-next).
-Registration alone does not guarantee access; if the Environment's address
-still does not open, ask the Organization Admin as that guide says.
-
-If you use both [Lazurio App](/en/guide/phone-and-computer/) and Tailscale on the same computer, each registers a separate device on the network. Tell your Admin which connection you need approved. Approval of one does not cover the other or give your account access to an Environment.
 
 ## When you need no device in the tailnet
 
