@@ -2031,6 +2031,116 @@
       "reviewOwner": "Matej Suchanek",
       "reviewedAt": "2026-12-20",
       "reviewDueAt": "2027-01-19"
+    },
+    {
+      "id": "lazurio-decision-0249-app-versions",
+      "title": "Decision 0249 and its addenda on app versions and data access",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/46eec57e5b73fa2abd78780048215869fa0d5de6/docs/decision-register.md#L1624-L1628",
+      "reviewOwner": "Matej Suchanek",
+      "reviewedAt": "2026-12-17",
+      "reviewDueAt": "2027-01-17"
+    },
+    {
+      "id": "lazurio-decision-0248-frame",
+      "title": "Decision 0248 on frames for shared and other people’s Environments",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/46eec57e5b73fa2abd78780048215869fa0d5de6/docs/decision-register.md#L1463-L1467",
+      "reviewOwner": "Matej Suchanek",
+      "reviewedAt": "2026-12-17",
+      "reviewDueAt": "2027-01-17"
+    },
+    {
+      "id": "lazurio-platform-version-toolbar",
+      "title": "How the Environment browser links a visible version to the guide",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/6b3cd53ea673507cdb958de60424e0d4b42ad503/src/browser/people/client.ts",
+      "reviewOwner": "Matej Suchanek",
+      "reviewedAt": "2026-12-17",
+      "reviewDueAt": "2027-01-17"
+    },
+    {
+      "id": "lazurio-platform-version-guide",
+      "title": "How the app opens its guide or follows the documentation link",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/6b3cd53ea673507cdb958de60424e0d4b42ad503/src/shell/elements.ts",
+      "reviewOwner": "Matej Suchanek",
+      "reviewedAt": "2026-12-17",
+      "reviewDueAt": "2027-01-17"
+    },
+    {
+      "id": "lazurio-platform-version-frame",
+      "title": "How the shell labels DEV and STAGING and leaves PROD unframed",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/7bfa810bebbb3ccc20689b9af81a68c36fb04727/src/shell/env-frame.ts",
+      "reviewOwner": "Matej Suchanek",
+      "reviewedAt": "2026-12-17",
+      "reviewDueAt": "2027-01-17"
+    },
+    {
+      "id": "lazurio-platform-apps-tile",
+      "title": "Which app a module tile opens and when the menu offers the Environment’s version",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/7bfa810bebbb3ccc20689b9af81a68c36fb04727/src/launchpad/apps-view.ts",
+      "reviewOwner": "Matej Suchanek",
+      "reviewedAt": "2026-12-17",
+      "reviewDueAt": "2027-01-17"
+    },
+    {
+      "id": "lazurio-platform-module-page",
+      "title": "How a module page is delivered while its Environment still writes real data",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/7bfa810bebbb3ccc20689b9af81a68c36fb04727/src/launchpad/module-page.ts",
+      "reviewOwner": "Matej Suchanek",
+      "reviewedAt": "2026-12-17",
+      "reviewDueAt": "2027-01-17"
+    },
+    {
+      "id": "lazurio-platform-module-data-mounts",
+      "title": "How a module uses existing data repositories in an Environment",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/7bfa810bebbb3ccc20689b9af81a68c36fb04727/src/modules/data-mounts.ts",
+      "reviewOwner": "Matej Suchanek",
+      "reviewedAt": "2026-12-17",
+      "reviewDueAt": "2027-01-17"
+    },
+    {
+      "id": "lazurio-platform-preview-data",
+      "title": "Development previews and data isolation",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/7bfa810bebbb3ccc20689b9af81a68c36fb04727/docs/development-previews.md",
+      "reviewOwner": "Matej Suchanek",
+      "reviewedAt": "2026-12-17",
+      "reviewDueAt": "2027-01-17"
+    },
+    {
+      "id": "lazurio-module-kit-data-writer",
+      "title": "When a local or Environment session may write to the app’s data",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/module-kit/blob/e1653c2292d57ee0f97175373df868412f3a9bc5/src/tools.ts#L331-L347",
+      "reviewOwner": "Matej Suchanek",
+      "reviewedAt": "2026-12-17",
+      "reviewDueAt": "2027-01-17"
+    },
+    {
+      "id": "lazurio-platform-module-save",
+      "title": "How the app template checks permission and saves a changed record",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/7bfa810bebbb3ccc20689b9af81a68c36fb04727/src/modules/templates/_data/app/v1/src/data/repository-db-store.ts.tmpl#L151-L190",
+      "reviewOwner": "Matej Suchanek",
+      "reviewedAt": "2026-12-17",
+      "reviewDueAt": "2027-01-17"
     }
   ]
 }

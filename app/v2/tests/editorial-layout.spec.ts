@@ -12,7 +12,8 @@ const routes = readdirSync(root, { recursive: true, withFileTypes: true })
 
 test('every edited documentation page remains readable at phone and laptop widths', async ({ page }) => {
   test.setTimeout(120_000)
-  expect(routes).toHaveLength(82)
+  expect(routes).toHaveLength(84)
+  expect(routes).toEqual(expect.arrayContaining(['/cs/guide/app-versions/', '/en/guide/app-versions/']))
   for (const width of [375, 1280]) {
     await page.setViewportSize({ width, height: 900 })
     for (const route of routes) {

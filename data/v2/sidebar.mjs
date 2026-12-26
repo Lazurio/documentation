@@ -27,6 +27,7 @@ export const sidebar = [
       },
       { label: 'First steps with an agent', translations: { cs: 'První kroky s agentem' }, slug: 'guide/first-steps' },
       { label: 'Modules', translations: { cs: 'Moduly' }, slug: 'guide/modules' },
+      { label: 'App versions: DEV, STAGING and PROD', translations: { cs: 'Verze aplikace: DEV, STAGING a PROD' }, slug: 'guide/app-versions' },
       { label: 'Glossary', translations: { cs: 'Slovníček pojmů' }, slug: 'guide/glossary' },
       { label: 'Tips for working', translations: { cs: 'Tipy pro práci' }, slug: 'guide/work-tips' },
       { label: 'Connect your tools', translations: { cs: 'Propojení nástrojů' }, slug: 'guide/tool-connections' },
