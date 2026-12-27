@@ -673,9 +673,9 @@ button,
 
 /* Glossary: each term becomes a scannable entry with the term on its own
    line and a hairline separating the entries. */
-.sl-markdown-content .lz-glossary {
+.sl-markdown-content .lz-glossary:not([hidden]) {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(19rem, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr));
   gap: 0 2rem;
   margin-block: 1rem 2.5rem;
 }
