@@ -4,7 +4,7 @@ description: "What a GitHub Organization needs before Lazurio works in it: roles
 stableId: lazurio-doc-github-baseline
 locale: en
 summary: "The GitHub settings an Organization Owner prepares and reads back before the first Module Contributor: the app, base permission none, the builders Team, infra only for Organization Owners, protected main and merging."
-updatedAt: "2026-12-13"
+updatedAt: "2026-12-27"
 reviewedAt: "2026-11-05"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
@@ -131,6 +131,18 @@ When a person's Work Environment or computer installs the Organization,
 on GitHub. Module Contributors and Module Maintainers skip the repositories
 only for Organization Admins, and a role that cannot be verified stops the
 installation (decision 0188).
+
+### How to check a GitHub team’s access to one repository
+
+**Worked example.** A colleague can open the fictional repository `catalog`. Does the `builders` team have the expected access? Check these three records together before changing any permissions.
+
+| Record | Example value | What it tells you |
+| --- | --- | --- |
+| Organization manifest | `catalog` is active and unrestricted | The team needs an explicit Write grant. |
+| Approved roster and GitHub membership | The colleague is on the approved list, is an active Organization member and belongs to `builders` | Their membership matches the plan. |
+| Repository access for `builders` | `catalog` lists `builders` with an explicit Write grant | The team has the expected access to this repository. |
+
+If the only evidence is that the colleague can open `catalog`, the team grant is still **unverified**. Ask the Organization Owner to check the team’s role on that repository. If the manifest instead marks `catalog` as `restricted`, the same Write grant is a **mismatch**. Flag it for review without changing access. This example checks one repository. The full installation check covers every active repository.
 
 ## Roles
 
