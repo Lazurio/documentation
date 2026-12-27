@@ -1,16 +1,18 @@
 ---
-title: What Lazurio is good for
-description: Practical use cases and the conditions under which Lazurio is a good fit.
+title: "What Lazurio is good for"
+description: "How teams prepare meetings, update applications and review work across tools. Choose a first task and see what access it needs."
 stableId: lazurio-doc-use-cases
 locale: en
-summary: See where Lazurio helps with product delivery, operations, knowledge, agent workflows, and multi-organization work—and where it does not.
-updatedAt: "2026-09-15"
+summary: "How teams prepare meetings, update applications and review work across tools. Choose a first task and see what access it needs."
+updatedAt: "2026-11-23"
 reviewedAt: "2026-09-15"
 reviewOwner: Matej Suchanek
 sourceRefs:
+  - lazurio-user-roles-current
   - lazurio-readme
   - lazurio-architecture
   - lazurio-collaboration-model
+  - lazurio-external-apps-0162
 audience:
   - it-admin
   - decision-maker
@@ -18,34 +20,29 @@ audience:
   - agent
 ---
 
-Lazurio fits work whose results need to be kept, reviewed and shared: an
-application change, a procedure or material for a decision. These examples
-show what an agent can prepare and what remains the team's responsibility.
+You prepare the agenda for a weekly team meeting. Some notes are reminders to check a fact beforehand. Others are decisions the team needs to make together. In Lazurio, you can ask an agent to draft the agenda, revise it and save the procedure in your shared Knowledgebase once it is approved. A colleague can use it next week without having been part of the original conversation.
+
+[Try preparing a meeting with the sample notes](/en/guide/first-steps/).
 
 ## Strong-fit use cases
 
 ### Product and software delivery
 
-Give the agent a specific application change. It can inspect the module,
-edit the code, run tests and prepare a pull request. The team reviews the diff
-and test results before accepting the change. Git keeps the history.
+Your team needs to change a form. Describe the missing field and give an example of what should happen when someone fills it in. An agent with access to the module can make the change, run the tests and open a pull request. The team can inspect the edits and test results before accepting the change. Git keeps the history.
 
 ### Operational workflows across tools
 
-A task may need repository context plus an approved external application. Each
-provider connection remains an explicit, revocable part of the machine rather
-than disappearing behind a universal integration broker.
+The draft is in your repository and the review notes are in a SharePoint folder. You could ask: “Compare the draft with the notes in this folder. List the decisions we still need to make and link each one to its source. Leave the documents as they are.”
+
+First check which folder the agent can read and which account it uses. Each connected app uses one route through a tool, Executor or, if your Organization allows it, Composio. Tool and Executor sign-ins stay in the Environment and can be revoked individually. Composio connections belong to a Composio account that can be used across devices. Composio holds the tokens and the contents of calls. [How to check and revoke app access](/en/environment-app-connections/).
 
 ### Durable organizational knowledge
 
-A conversation can produce a procedure, plan or proposed decision. Have it
-saved to the right place in the Organization and reviewed. Other people can
-then find the information without searching your chat.
+A colleague asks how to prepare next week's meeting. Send them the approved procedure in the Knowledgebase. If the rules are still in your chat, ask the agent to draft a procedure and check whether a similar one already exists. Before publishing, check that the draft reflects how your team works.
 
 ### Repeated agent roles
 
-Organizations can package scoped instructions, tools, tests and publication
-gates for recurring work. The next run starts from a reviewed procedure rather than a copied prompt with hidden assumptions.
+If an agent regularly prepares a list of open tasks, record where it should look, how to tell when a task is closed and who reviews the list before it is shared. Link to the approved procedure next time. You can check the new list against the same rules.
 
 ### Work across several companies
 

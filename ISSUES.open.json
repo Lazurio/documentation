@@ -2,6 +2,24 @@
   "schema": "workspace-issues.v1",
   "issues": [
     {
+      "id": "issue-2026-11-06-001",
+      "title": "Test the Modules video on a real iPhone and Mac",
+      "status": "open",
+      "severity": "low",
+      "owner": "matejsuchanek",
+      "created_at": "2026-11-06",
+      "updated_at": "2026-11-06",
+      "question": "Does the Modules video play in Safari on an iPhone and a Mac?",
+      "impact": "Cloudflare Pages assets ignore Range requests, so data/v2/public/_worker.js answers them for /videos/*, the way Lazurio answers its guide videos. Playback itself was not tested in any browser: the test browser has no H.264 and the build machine has no other browser. The poster and the five captions in the figure keep the page complete without the video.",
+      "options": [
+        "Test on a real iPhone and Mac before publication.",
+        "Publish and test on the preview afterwards, since the page stays complete without the video."
+      ],
+      "decision_needed_for": [
+        "the video in guide/modules"
+      ]
+    },
+    {
       "id": "issue-2026-08-26-003",
       "title": "Align the documentation lockup after the Lazurio logo direction is finalized",
       "status": "open",
@@ -57,6 +75,156 @@
       "decision_needed_for": [
         "Astro runtime-family upgrade",
         "Dependabot alert closeout"
+      ]
+    },
+    {
+      "id": "issue-2026-11-02-001",
+      "title": "Re-verify the five Microsoft 365 Copilot sources before their review date",
+      "status": "open",
+      "severity": "medium",
+      "owner": "matejsuchanek",
+      "created_at": "2026-11-02",
+      "updated_at": "2026-11-02",
+      "question": "Who re-verifies microsoft-copilot-architecture, -data-protection, -privacy, -requirements and -extensibility against current Microsoft Learn before 2026-11-04?",
+      "impact": "Their reviewDueAt is 2026-11-04. From 2026-11-05 `bun run check` fails on every pull request until the sources are re-verified and their dates moved.",
+      "options": [
+        "Re-verify the five sources against Microsoft Learn and move reviewedAt and reviewDueAt in one pull request.",
+        "Retire a source the documentation no longer needs and remove its citations."
+      ],
+      "decision_needed_for": [
+        "keeping the documentation check green after 2026-11-04"
+      ]
+    },
+    {
+      "id": "issue-2026-11-02-002",
+      "title": "Return the browser test job to ubuntu-latest once Playwright supports Ubuntu 26.04",
+      "status": "open",
+      "severity": "low",
+      "owner": "matejsuchanek",
+      "created_at": "2026-11-02",
+      "updated_at": "2026-11-02",
+      "question": "When does the repository upgrade Playwright to a release that installs Chromium on Ubuntu 26.04?",
+      "impact": "ubuntu-latest became Ubuntu 26.04 and `bunx playwright install --with-deps chromium` fails there with Playwright 1.55, so the verify job's test is pinned to ubuntu-24.04.",
+      "options": [
+        "Upgrade Playwright and unpin the runner in one pull request with green browser tests.",
+        "Keep the pin while ubuntu-24.04 runners remain available."
+      ],
+      "decision_needed_for": [
+        "the runner image of the verify job"
+      ]
+    },
+    {
+      "id": "issue-2026-11-03-001",
+      "title": "Give people a clickable way to name a new device, and let the Admin set the name at approval",
+      "status": "open",
+      "severity": "medium",
+      "owner": "matejsuchanek",
+      "created_at": "2026-11-03",
+      "updated_at": "2026-11-03",
+      "question": "How does a device get its `<login>-<device>` name when no person-facing step may use a command line?",
+      "impact": "Tailscale names a node after the system hostname; on phones that is usually only the manufacturer or model. Tailscale for Android 1.104.5 has no name setting (checked in the app on 2026-11-03), and Tailscale documents no clickable name setting for iOS, macOS or Windows; the only documented ways are the CLI flag and the Hostname system policy. guide/tailscale-add-device therefore asks people to tell the Admin the wanted name and says the guide does not yet describe how the Admin sets it.",
+      "options": [
+        "Proposed: the Admin types the agreed name in Dashboard when approving, and the approval sets it on the node; until then the system name stays.",
+        "Proposed: Dashboard offers a personal settings file (an Apple configuration profile on macOS, a registry file on Windows) with LoginURL and Hostname, opened by double-click. Needs verification that the policies apply with Headscale and do not lock the device to one tailnet.",
+        "Accept the system name and show the owner and device kind next to it in Dashboard."
+      ],
+      "decision_needed_for": [
+        "the Device name section and Admin check 3 of guide/tailscale-add-device"
+      ]
+    },
+    {
+      "id": "issue-2026-11-03-002",
+      "title": "Confirm that Dashboard shows the login server address and the device approval before the add-device guide is published",
+      "status": "open",
+      "severity": "medium",
+      "owner": "matejsuchanek",
+      "created_at": "2026-11-03",
+      "updated_at": "2026-11-05",
+      "question": "Does the released Dashboard show a person their Organization's Headscale login server address, and does an Admin approve waiting devices there (today through a reviewed batch change)?",
+      "impact": "Since 2026-11-05 guide/tailscale-add-device no longer says that Dashboard shows the login server or that Admins approve devices in Dashboard: the Admin gives the address, and approval goes through the network administrator's managed procedure (Lazurio Platform v0.1.20 agent manual). The Dashboard approval and the approval service are described as the target of the access model (decision 0192). Once they ship and are verified, the guide can say so.",
+      "options": [
+        "Publish after the Dashboard change ships and re-read it.",
+        "Publish now with the Admin as the source of the address, and add Dashboard once it ships."
+      ],
+      "decision_needed_for": [
+        "the publication of guide/tailscale-add-device"
+      ]
+    },
+    {
+      "id": "issue-2026-11-03-003",
+      "title": "Windows has no clickable way to enter the Organization's login server",
+      "status": "open",
+      "severity": "medium",
+      "owner": "matejsuchanek",
+      "created_at": "2026-11-03",
+      "updated_at": "2026-11-05",
+      "question": "How does a person on Windows join their Organization's tailnet without a command line?",
+      "impact": "Tailscale's documentation says the Windows app cannot add a custom control server in its interface; the documented alternatives are the CLI and the LoginURL registry value. Since 2026-11-05 (Matěj Suchánek's decision, recorded in AGENTS.md as the one exception to the no-terminal rule) the guide gives Windows readers one PowerShell line, shown click by click with labelled illustrative mockups, and a copyable prompt for their own agent. That still asks people to use PowerShell, and the mockups are not screenshots of a real Windows computer.",
+      "options": [
+        "Proposed (recommended): a signed Windows app \"Připojit k Organizaci\" from Moje zařízení that installs Tailscale if needed and opens the Organization's sign-in without a restart or a command (HumanAndMachine-ai/Dashboard#463).",
+        "Proposed: Dashboard offers a ready registry file with LoginURL (and Hostname) for the person's Organization; it takes effect only after a restart of the Tailscale service and locks the computer to one server.",
+        "Interim in place since 2026-11-05: one PowerShell line with illustrated steps and an agent prompt.",
+        "Replace the illustrative mockups with screenshots from a Windows 11 test machine once one exists."
+      ],
+      "decision_needed_for": [
+        "the Windows section of guide/tailscale-add-device",
+        "the end of the AGENTS.md exception for Windows"
+      ]
+    },
+    {
+      "id": "issue-2026-11-03-004",
+      "title": "Add own screenshots for iPhone and macOS to the add-device guide",
+      "status": "open",
+      "severity": "low",
+      "owner": "matejsuchanek",
+      "created_at": "2026-11-03",
+      "updated_at": "2026-11-03",
+      "question": "Where can the iPhone and macOS steps be photographed without a signed-in account and without personal data on screen?",
+      "impact": "The Android steps have own screenshots from Tailscale 1.104.5. iPhone and macOS have none: Tailscale's documentation images carry no licence that allows reuse, so the guide links to them, and the available Mac is a personal machine whose screen may show private data. The macOS Option-click path (Debug → Custom Login Server → Add Account…) comes from the Headscale documentation and is unverified in the current app.",
+      "options": [
+        "Take them on a test iPhone and a test Mac with no Tailscale account.",
+        "Have the reviewer take them on their own devices, cropped to the Tailscale window, before publication."
+      ],
+      "decision_needed_for": [
+        "the iPhone and macOS sections of guide/tailscale-add-device"
+      ]
+    },
+    {
+      "id": "issue-2026-11-05-001",
+      "title": "Update the app connections page and one Tailscale sentence so that nine expired sources can be renewed",
+      "status": "open",
+      "severity": "high",
+      "owner": "matejsuchanek",
+      "created_at": "2026-11-05",
+      "updated_at": "2026-11-05",
+      "question": "Who updates environment-app-connections (en, cs) to today's product, and the sentence of guide/tailscale that says the apps of a Remote Environment work only inside a tailnet?",
+      "impact": "The re-verification of 2026-11-05 renewed 12 of the 21 sources due by 2026-11-08. Nine no longer support their pages, so their review windows were not moved: eight of environment-app-connections, due 2026-11-06, and lazurio-environment-network-decisions of guide/tailscale, due 2026-11-08. The content check therefore fails every pull request from 2026-11-07 until the pages change. What changed: decision 0162 gained eight addenda from 2026-10-08 to 2026-10-27 (Integrations, one own Composio organization per Organization, a team account on a Team Environment, ChatGPT apps off by default); decision 0175 replaced operator with user on 2026-10-21; the catalog gained executor and bitwarden and no longer offers gogcli on a work Remote Environment; the Launchpad now sets the Organization's Composio organization itself; LazurioPlatform issues 40 and 45 hold answers from 2026-10-07 that the page still calls open; decisions 0146 and 0154 were amended by decision 0213, so an Organization in public DNS mode reaches its Environments without a tailnet.",
+      "options": [
+        "Update both pages in one reviewed pull request, re-pin the nine sources to the public decision register and the current LazurioPlatform documents, and renew them. Recommended: it is the only way the page stays true.",
+        "Keep the sources expired and accept that no documentation pull request passes the check until the pages are updated."
+      ],
+      "decision_needed_for": [
+        "environment-app-connections (en, cs)",
+        "the section Why Tailscale of guide/tailscale (en, cs)",
+        "every documentation pull request after 2026-11-06"
+      ]
+    },
+    {
+      "id": "issue-2026-11-17-002",
+      "title": "At the first pilot, verify the code exchange without a secret on an HTTPS return address with \"Allow public client flows\" off",
+      "status": "open",
+      "severity": "medium",
+      "owner": "matejsuchanek",
+      "created_at": "2026-11-17",
+      "updated_at": "2026-11-17",
+      "question": "Does a customer tenant exchange the sign-in code with PKCE and no client secret on an Environment's HTTPS callback registered under the platform \"Mobile and desktop applications\", while \"Allow public client flows\" stays off?",
+      "impact": "Step 3 of microsoft-365 (en, cs) tells IT to register every callback under \"Mobile and desktop applications\" and to leave \"Allow public client flows\" off, because Microsoft describes that switch for flows without a redirect URI, such as the device code flow. Microsoft's redirect URI page also says that an app with one or more redirect URIs needs a public client flow configuration. On the owner's decision of 2026-11-17 the text stays as it is. On 22 October 2026 Lazurio's own test tenant exchanged the code without a secret on an Environment's HTTPS callback (LazurioPlatform issue 596, decision F42 addendum (c) point 10), but the public record does not say whether the switch was off there. If a customer tenant refuses the exchange with the switch off, for example by asking for a client secret, step 3 is wrong for every Organization that follows it.",
+      "options": [
+        "Run the check at the first pilot with an assigned test user and the switch off: connect through the Environment's HTTPS callback, confirm that the exchange and later refreshes succeed without a secret, then record the result on microsoft-365 and in LazurioPlatform's company app section. Recommended: it proves the documented setting on the kind of tenant it is meant for.",
+        "Repeat the check on Lazurio's own test tenant with the switch confirmed off before the pilot, so that the first Organization does not meet a failure."
+      ],
+      "decision_needed_for": [
+        "step 3 of microsoft-365 (en, cs)"
       ]
     }
   ]
