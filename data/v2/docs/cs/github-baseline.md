@@ -4,7 +4,7 @@ description: "Co musí mít GitHub Organization, než v ní začne pracovat Lazu
 stableId: lazurio-doc-github-baseline
 locale: cs
 summary: "Nastavení GitHubu, které Vlastník Organizace připraví a ověří před prvním Přispěvatelem modulu: aplikace, výchozí oprávnění none, Team builders, infra jen pro Vlastníky Organizace, chráněná main a merge."
-updatedAt: "2026-12-13"
+updatedAt: "2026-12-27"
 reviewedAt: "2026-11-05"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
@@ -131,6 +131,18 @@ Když Organizaci instaluje Pracovní Prostředí nebo počítač člověka, př�
 člověka na GitHubu. Přispěvatel modulu i Správce modulu přeskočí repozitáře
 jen pro Adminy Organizace a role, kterou nejde ověřit, instalaci zastaví
 (rozhodnutí 0188).
+
+### Jak ověřit přístup týmu na GitHubu k jednomu repozitáři
+
+**Modelový příklad.** Kolega otevře smyšlený repozitář `catalog`. Má k němu tým `builders` správná práva? Než cokoli změníte, porovnejte tři údaje.
+
+| Podklad | Hodnota v příkladu | Co z ní zjistíte |
+| --- | --- | --- |
+| Manifest Organizace | Repozitář `catalog` je aktivní a bez omezení | Tým potřebuje výslovné oprávnění k zápisu (Write). |
+| Schválený seznam a členství na GitHubu | Kolega je na schváleném seznamu, je aktivním členem Organizace a patří do týmu `builders` | Členství kolegy odpovídá plánu. |
+| Přístup týmu `builders` | U repozitáře `catalog` má tým `builders` výslovně přidělené oprávnění Write | Tým má k tomuto repozitáři očekávaný přístup. |
+
+Pokud víte jen to, že kolega otevře `catalog`, oprávnění týmu zůstává **neověřené**. Požádejte Vlastníka Organizace, aby u repozitáře zkontroloval roli týmu. Pokud má ale `catalog` v manifestu označení `restricted`, stejné oprávnění Write je **v rozporu s pravidly**. Upozorněte na nesoulad a práva ponechte beze změny. Příklad se týká jednoho repozitáře. Před instalací je potřeba prověřit všechny aktivní repozitáře.
 
 ## Role
 
