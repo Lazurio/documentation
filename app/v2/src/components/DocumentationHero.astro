@@ -1,11 +1,14 @@
 ---
 // The overview hero follows the website's hero: a heading with one blue word,
-// a short lead and one black pill action. No decorative illustration.
+// a short lead and one black pill action. Beside it, five current Lazurio app
+// stones (public/app-stones, unchanged bytes) stand for the company apps.
 import { LinkButton } from '@astrojs/starlight/components'
 import PageDates from './PageDates.astro'
 
 const { data } = Astro.locals.starlightRoute.entry
 const { title = data.title, tagline, actions = [] } = data.hero || {}
+const isOverview = data.stableId === 'lazurio-doc-overview'
+const stones = ['knowledgebase', 'content', 'mission-control', 'deals', 'brainstorm']
 
 // Blue goes to the last word of the heading only, as on lazurio.ai.
 const words = String(title).trim().split(/\s+/)
@@ -13,7 +16,7 @@ const accentWord = words.length > 1 ? words.pop() : undefined
 const leadingWords = words.join(' ')
 ---
 
-<div class="lz-documentation-hero">
+<div class:list={['lz-documentation-hero', { 'lz-documentation-hero--overview': isOverview }]}>
   <div class="hero">
     <div class="sl-flex stack">
       <div class="sl-flex copy">
@@ -33,6 +36,13 @@ const leadingWords = words.join(' ')
       )}
     </div>
   </div>
+  {isOverview && (
+    <div class="lz-app-stones" aria-hidden="true">
+      {stones.map((name) => (
+        <img src={`/app-stones/${name}-96.png`} alt="" width="96" height="96" class={`lz-app-stone lz-app-stone--${name}`} />
+      ))}
+    </div>
+  )}
 </div>
 
 <PageDates />
@@ -46,6 +56,19 @@ const leadingWords = words.join(' ')
   .lz-documentation-hero .copy { flex-direction: column; align-items: flex-start; gap: var(--lz-space-20); }
   .lz-documentation-hero .tagline { max-width: 38ch; color: var(--lz-ink-muted); font-size: var(--lz-size-lead); line-height: var(--lz-leading-lead); }
   .lz-documentation-hero .actions { flex-wrap: wrap; gap: var(--lz-space-12); }
+  .lz-documentation-hero--overview { display: grid; align-items: center; gap: var(--lz-space-32); }
+  .lz-app-stones { display: grid; grid-template-columns: repeat(5, 3rem); gap: var(--lz-space-8); width: max-content; }
+  .lz-app-stone { display: block; width: 3rem; height: 3rem; }
+  @media (min-width: 64rem) {
+    .lz-documentation-hero--overview { grid-template-columns: minmax(0, 1fr) auto; gap: var(--lz-space-48); }
+    .lz-app-stones { grid-template-columns: repeat(3, 4.5rem); grid-template-rows: repeat(3, 4rem); gap: 0; }
+    .lz-app-stone { width: 4.5rem; height: 4.5rem; }
+    .lz-app-stone--knowledgebase { grid-area: 1 / 1; }
+    .lz-app-stone--content { grid-area: 1 / 3; }
+    .lz-app-stone--mission-control { grid-area: 2 / 2; }
+    .lz-app-stone--deals { grid-area: 3 / 1; }
+    .lz-app-stone--brainstorm { grid-area: 3 / 3; }
+  }
   @media (max-width: 40rem) {
     .lz-documentation-hero { padding-top: var(--lz-space-24); }
     .lz-documentation-hero .tagline { font-size: var(--lz-size-body); }
