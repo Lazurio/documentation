@@ -228,7 +228,7 @@ const svg = (name: keyof typeof icon) =>
   .lzs-badge { position: absolute; z-index: 1; top: 0.5rem; right: 0.5rem; padding: 0.1rem 0.45rem; border-radius: var(--lz-radius-pill); background: var(--lz-ink); color: var(--lz-white); font-size: 0.7rem; font-weight: var(--lz-weight-title); letter-spacing: 0.04em; text-transform: uppercase; cursor: help; }
 
   /* Arrows and pause sit inside the frame, bottom right, on the paper. */
-  .lzs-ctrl { position: absolute; z-index: 1; right: 0.5rem; bottom: 0.5rem; display: flex; padding: 2px; border: 1px solid var(--lz-line); border-radius: var(--lz-radius-pill); background: rgb(255 255 255 / 92%); box-shadow: 0 2px 8px rgb(0 0 0 / 8%); }
+  .lzs-ctrl { position: absolute; z-index: 1; right: 0.5rem; bottom: 0.5rem; display: flex; padding: 2px; border: 1px solid var(--lz-line); border-radius: var(--lz-radius-pill); background: color-mix(in srgb, var(--lz-white) 92%, transparent); box-shadow: 0 2px 8px rgb(0 0 0 / 8%); }
   .lzs-ctrl button { display: grid; width: 36px; height: 36px; padding: 0; place-items: center; border: 0; border-radius: 50%; background: transparent; color: var(--lz-ink); cursor: pointer; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
   .lzs-ctrl button :global(svg) { width: 18px; height: 18px; }
   .lzs-ctrl button:active { background: var(--lz-gray-100); }
