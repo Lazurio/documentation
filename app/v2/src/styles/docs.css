@@ -2,51 +2,37 @@
 @import '@fontsource-variable/inter-tight';
 @import '../vendor/lazurio/tokens.css';
 
-:root {
+/* Starlight reads the Lazurio roles, so light and dark (Grafit) come from the
+   design system alone. The Grafit values are in look.css. */
+:root,
+:root[data-theme='light'],
+:root[data-theme='dark'] {
   --sl-sidebar-width: 16.25rem;
   --sl-font: var(--lz-font-sans);
   --sl-font-mono: var(--lz-font-mono);
-  --sl-color-accent-low: var(--lz-blue-900);
-  --sl-color-accent: var(--lz-blue-300);
-  --sl-color-accent-high: var(--lz-blue-100);
-  --sl-color-white: var(--lz-white);
-  --sl-color-gray-1: var(--lz-gray-50);
-  --sl-color-gray-2: var(--lz-gray-100);
-  --sl-color-gray-3: var(--lz-gray-300);
-  --sl-color-gray-4: var(--lz-gray-400);
-  --sl-color-gray-5: var(--lz-gray-700);
-  --sl-color-gray-6: var(--lz-gray-900);
-  --sl-color-black: var(--lz-gray-950);
-  --sl-color-bg: var(--lz-gray-950);
-  --sl-color-bg-nav: var(--lz-gray-900);
-  --sl-color-bg-sidebar: var(--lz-gray-900);
-  --sl-color-hairline-light: var(--lz-gray-800);
-  --sl-color-hairline: var(--lz-gray-700);
-  --sl-color-text-accent: var(--lz-blue-200);
-}
-
-:root[data-theme='light'] {
   --sl-color-white: var(--lz-ink);
-  --sl-color-gray-1: var(--lz-gray-800);
-  --sl-color-gray-2: var(--lz-gray-700);
-  --sl-color-gray-3: var(--lz-gray-600);
-  --sl-color-gray-4: var(--lz-gray-500);
-  --sl-color-gray-5: var(--lz-gray-300);
+  --sl-color-gray-1: var(--lz-gray-900);
+  --sl-color-gray-2: var(--lz-gray-800);
+  --sl-color-gray-3: var(--lz-ink-muted);
+  --sl-color-gray-4: var(--lz-gray-400);
+  --sl-color-gray-5: var(--lz-line);
   --sl-color-gray-6: var(--lz-gray-100);
   --sl-color-gray-7: var(--lz-gray-50);
   --sl-color-black: var(--lz-white);
-  --sl-color-accent-low: var(--lz-blue-100);
-  --sl-color-accent: var(--lz-blue-500);
-  --sl-color-accent-high: var(--lz-blue-600);
-  --sl-color-bg: var(--lz-white);
-  --sl-color-bg-nav: var(--lz-white);
+  --sl-color-accent-low: var(--lz-accent-soft);
+  --sl-color-accent: var(--lz-accent);
+  --sl-color-accent-high: var(--lz-accent-strong);
+  --sl-color-bg: var(--lz-surface);
+  --sl-color-bg-nav: var(--lz-surface);
   --sl-color-bg-sidebar: var(--lz-paper);
-  --sl-color-hairline-light: var(--lz-gray-100);
-  --sl-color-hairline: var(--lz-gray-200);
-  --sl-color-text: var(--sl-color-gray-2);
-  --sl-color-text-accent: var(--lz-blue-600);
+  --sl-color-bg-inline-code: var(--lz-gray-50);
+  --sl-color-hairline-light: var(--lz-line-faint);
+  --sl-color-hairline: var(--lz-line);
+  --sl-color-hairline-shade: var(--lz-line);
+  --sl-color-text: var(--lz-gray-800);
+  --sl-color-text-accent: var(--lz-accent-strong);
   --sl-color-text-invert: var(--lz-white);
-  --sl-color-bg-accent: var(--lz-blue-500);
+  --sl-color-bg-accent: var(--lz-accent);
 }
 
 html {
