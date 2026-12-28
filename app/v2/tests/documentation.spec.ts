@@ -138,7 +138,7 @@ test('the Guide, work tips and real application visuals are available in both lo
     await expect(main.locator('a[href*="browser-use.com"], a[href*="learn.chatgpt.com/docs/browser"], img[src*="chatgpt-browser"]')).toHaveCount(0)
 
     await page.goto(`/${locale}/guide/recommended-apps/`)
-    for (const app of ['Wispr Flow', 'CodexBar', 'Amphetamine']) {
+    for (const app of ['Composio', 'Wispr Flow', 'CodexBar', 'wacli', 'Amphetamine']) {
       const image = page.getByRole('img', { name: app })
       await expect(image).toBeVisible()
       await expect.poll(() => image.evaluate((element) => (element as HTMLImageElement).naturalWidth)).toBeGreaterThan(0)
