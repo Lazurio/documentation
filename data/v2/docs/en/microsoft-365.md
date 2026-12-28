@@ -4,7 +4,7 @@ description: "What Lazurio needs from a Microsoft 365 tenant, what IT decides, t
 stableId: lazurio-doc-microsoft-365
 locale: en
 summary: "One single-tenant Entra app with delegated Graph permissions and no secret: what IT approves, the Organization Admin's steps, Conditional Access, audit and revocation."
-updatedAt: "2026-11-17"
+updatedAt: "2026-12-28"
 reviewedAt: "2026-11-01"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
@@ -75,6 +75,16 @@ and Lazurio has published no result for revocation through "Assignment
 required". Lazurio's decision register lists
 the Microsoft 365 setting of decision 0162 as decided, not yet deployed. Plan
 the first Organization's setup as a pilot.
+
+## How to connect Outlook and SharePoint in Lazurio
+
+**If your Organization uses the Microsoft 365 company app**, open **Apps → Integrations → Microsoft 365**. Select **Connect** and sign in with your work account. Outlook and SharePoint share this card, but your Organization chooses which services to enable.
+
+**Example.** You need an email in Outlook and the document it links to in SharePoint. Outlook works. Before requesting broader permissions, check which services the connection covers.
+
+- **You** can ask your agent: “Which work account and services are available for this task? Check Outlook and SharePoint separately. Do not open messages or files or change anything. If you cannot verify a service, say so.”
+- **The Organization Admin** checks the selected services in `apps`. If it contains only `outlook`, this connection does not include SharePoint. If it also contains `share_point`, the selection alone does not establish access to the document.
+- **IT** checks the app’s consent and user assignment in Microsoft Entra. The person connecting must also have access to the document through their work account.
 
 ## What the tenant needs
 

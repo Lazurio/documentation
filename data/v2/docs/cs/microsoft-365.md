@@ -4,7 +4,7 @@ description: "Co Lazurio potřebuje od tenantu Microsoft 365, o čem rozhoduje I
 stableId: lazurio-doc-microsoft-365
 locale: cs
 summary: "Jedna aplikace Entra pro jediný tenant s delegovanými oprávněními Graphu a bez tajného klíče: co schvaluje IT, postup Admina Organizace, podmíněný přístup, audit a odvolání."
-updatedAt: "2026-11-17"
+updatedAt: "2026-12-28"
 reviewedAt: "2026-11-01"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
@@ -75,6 +75,16 @@ obnovy, je [zatím otevřené](https://github.com/Lazurio/LazurioPlatform/issues
 a výsledek odvolání přes „Assignment required“ Lazurio zatím nezveřejnilo. Rejstřík rozhodnutí
 Lazuria vede nastavení Microsoftu 365 z rozhodnutí 0162 jako rozhodnuté,
 zatím nenasazené. Nastavení u první Organizace proto plánujte jako pilot.
+
+## Jak připojit Outlook a SharePoint v Lazuriu
+
+**Pokud vaše Organizace používá firemní aplikaci Microsoft 365**, otevřete **Aplikace → Napojení → Microsoft 365**. Zvolte **Připojit** a přihlaste se pracovním účtem. Outlook a SharePoint mají společnou kartu. Organizace vybírá, které služby zapne.
+
+**Příklad.** V Outlooku máte e-mail s odkazem na dokument v SharePointu. Outlook funguje. Než požádáte o širší oprávnění, ověřte, které služby připojení zahrnuje.
+
+- **Vy** můžete agentovi zadat: „Ověř, který pracovní účet a které služby máš pro tento úkol k dispozici. Outlook a SharePoint zkontroluj zvlášť. Neotvírej zprávy ani soubory a nic neměň. Pokud některou službu nedokážeš ověřit, řekni to.“
+- **Admin Organizace** zkontroluje výběr služeb v seznamu `apps`. Pokud obsahuje jen `outlook`, toto připojení SharePoint nezahrnuje. Pokud obsahuje i `share_point`, samotný výběr služby ještě nepotvrzuje přístup k dokumentu.
+- **IT** zkontroluje souhlas s oprávněními aplikace a přiřazení uživatele v Microsoft Entra. Uživatel musí mít k dokumentu přístup i pod svým pracovním účtem.
 
 ## Co potřebuje tenant
 
