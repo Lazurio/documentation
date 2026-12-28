@@ -52,6 +52,39 @@ for (const locale of ['en', 'cs']) {
     await expect(title).toBeInViewport()
   })
 
+  test(`Back and Forward reveal glossary sections hidden by a search (${locale})`, async ({ page }) => {
+    const basic = cs ? 'Základní pojmy' : 'Basic terms'
+    const basicTitle = page.getByRole('heading', { name: basic })
+    const advancedTitle = page.getByRole('heading', { name: advanced })
+    const search = page.getByRole('searchbox', { name: label })
+    // Let each anchor jump finish before navigating to the next section.
+    await page.emulateMedia({ reducedMotion: 'reduce' })
+    await page.goto(path)
+    await expect(search).toBeVisible()
+    await page.goto(`${path}#${await advancedTitle.getAttribute('id')}`)
+    await expect(advancedTitle).toBeInViewport()
+    await page.goto(`${path}#${await basicTitle.getAttribute('id')}`)
+    await expect(basicTitle).toBeInViewport()
+
+    await search.fill('Buddy')
+    await expect(advancedTitle).toBeHidden()
+    await page.goBack()
+    await expect(advancedTitle).toBeInViewport()
+    await expect(search).toHaveValue('')
+
+    await search.fill('Worktree')
+    await expect(basicTitle).toBeHidden()
+    await page.goForward()
+    await expect(basicTitle).toBeInViewport()
+    await expect(search).toHaveValue('')
+
+    // A visible destination should keep the reader's current matches.
+    await search.fill('Worktree')
+    await page.goBack()
+    await expect(page.locator('main h2:target')).toHaveText(advanced)
+    await expect(search).toHaveValue('Worktree')
+  })
+
   test(`the complete glossary is readable without scripts (${locale})`, async ({ browser }) => {
     const page = await browser.newPage({ javaScriptEnabled: false, viewport: { width: 320, height: 800 } })
     await page.goto(path)

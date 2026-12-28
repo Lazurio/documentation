@@ -76,6 +76,13 @@ const cs = Astro.currentLocale === 'cs'
         if (document.getElementById(decodeURIComponent(link.hash.slice(1)))?.closest('[hidden]')) reset()
       })
     }
+    // Back and Forward skip link clicks, and the browser cannot scroll to a hidden heading.
+    window.addEventListener('hashchange', () => {
+      const target = document.querySelector('main .sl-heading-wrapper[hidden] > h2:target')
+      if (!target) return
+      reset()
+      target.scrollIntoView()
+    })
     heading.before(filter)
     update()
     filter.hidden = false
