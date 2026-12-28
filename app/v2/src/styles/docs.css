@@ -617,31 +617,6 @@ button,
   }
 }
 
-/* Guide entry: introduction beside Mattyčus, the approved Guide companion.
-   The raster is shown at an integer scale with pixelated rendering only. */
-.sl-markdown-content .lz-guide-intro {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  gap: 2rem;
-  align-items: center;
-  margin-block: 0.5rem 2rem;
-}
-
-.sl-markdown-content .lz-guide-intro > p {
-  margin-block: 0;
-  font-size: 1.125rem;
-  line-height: 1.65;
-  text-wrap: pretty;
-}
-
-.sl-markdown-content .lz-guide-mascot {
-  width: 192px;
-  height: 208px;
-  margin: 0;
-  image-rendering: pixelated;
-
-}
-
 /* Directory cards with a module stone: the stone reuses the public Launchpad
    icon, shown whole and unchanged. */
 .sl-markdown-content .lz-directory--stones a {
@@ -687,10 +662,6 @@ button,
     grid-template-columns: 1fr;
   }
 
-  .sl-markdown-content .lz-guide-intro {
-    grid-template-columns: 1fr;
-    justify-items: start;
-  }
 
   .lz-analytics-consent__panel {
     grid-template-columns: 1fr;

@@ -489,6 +489,13 @@ h1#_top {
   border-color: var(--sl-color-hairline);
 }
 
+/* Third-party marks are fixed artwork for light backgrounds; in dark mode
+   they keep a light plate instead of being recoloured. */
+:root[data-theme='dark'] .sl-markdown-content .lz-guide-app__visual {
+  border-color: var(--lz-grafit-885);
+  background: var(--lz-grafit-955);
+}
+
 /* Previous and next: hairline cards without a shadow. */
 .pagination-links a {
   padding: var(--lz-space-16) var(--lz-space-20);
