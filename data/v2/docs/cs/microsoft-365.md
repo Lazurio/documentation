@@ -80,6 +80,8 @@ zatím nenasazené. Nastavení u první Organizace proto plánujte jako pilot.
 
 **Pokud vaše Organizace používá firemní aplikaci Microsoft 365**, otevřete **Aplikace → Napojení → Microsoft 365**. Zvolte **Připojit** a přihlaste se pracovním účtem. Outlook a SharePoint mají společnou kartu. Organizace vybírá, které služby zapne.
 
+[Na snímcích karty aplikace](/cs/environment-app-connections/#připojení-aplikace) uvidíte, kde najdete tlačítko **Připojit**. Ukázka používá Google Kalendář. Pro Outlook a SharePoint vyberte kartu **Microsoft 365**.
+
 **Příklad.** V Outlooku máte e-mail s odkazem na dokument v SharePointu. Outlook funguje. Než požádáte o širší oprávnění, ověřte, které služby připojení zahrnuje.
 
 - **Vy** můžete agentovi zadat: „Ověř, který pracovní účet a které služby máš pro tento úkol k dispozici. Outlook a SharePoint zkontroluj zvlášť. Neotvírej zprávy ani soubory a nic neměň. Pokud některou službu nedokážeš ověřit, řekni to.“

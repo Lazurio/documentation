@@ -80,6 +80,8 @@ the first Organization's setup as a pilot.
 
 **If your Organization uses the Microsoft 365 company app**, open **Apps → Integrations → Microsoft 365**. Select **Connect** and sign in with your work account. Outlook and SharePoint share this card, but your Organization chooses which services to enable.
 
+[The app card screenshots](/en/environment-app-connections/#connecting-an-app) show where to find **Connect** using Google Calendar as an example. For Outlook and SharePoint, choose the **Microsoft 365** card.
+
 **Example.** You need an email in Outlook and the document it links to in SharePoint. Outlook works. Before requesting broader permissions, check which services the connection covers.
 
 - **You** can ask your agent: “Which work account and services are available for this task? Check Outlook and SharePoint separately. Do not open messages or files or change anything. If you cannot verify a service, say so.”
