@@ -12,13 +12,13 @@ references and review gates; neither is generated at runtime.
 
 ## Application and deployment
 
-- App generation: `app/v2`
-- Data generation: `data/v2`
+- Application source: `app/v2`
+- Documentation source: `data/v2`
 - Generated read models: `generated/v2` and build-time public artifacts
 - Production target: Cloudflare Pages at `documentation.lazurio.ai`
 
 This public repository is mounted in Lazurio as a read-only productionspace
-system. Launchpad discovers it for orientation but does not start, stop or
+system. Lazurio lists it for reference but does not start, stop or
 release it. For local repository checks:
 
 ```sh
@@ -74,7 +74,7 @@ artifact verifier; it fails closed when the production value is missing.
 The consent component initializes it only on `documentation.lazurio.ai` after
 an affirmative choice. Pageviews contain only the public origin and path;
 query strings, hashes, search text and other free-form values are not sent.
-Launchpad entry is recognized only from one fixed UTM triplet.
+Entry from Lazurio is recognized only from one fixed UTM triplet.
 
 The repository does not claim certifications, legal compliance, a universal
 deployment model or a service-level agreement.
