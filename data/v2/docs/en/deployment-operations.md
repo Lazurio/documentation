@@ -4,7 +4,7 @@ description: "Plan the deployment, assign owners and test recovery and access re
 stableId: lazurio-doc-deployment-operations
 locale: en
 summary: "Plan the deployment, assign owners and test recovery and access revocation."
-updatedAt: "2026-12-24"
+updatedAt: "2026-12-29"
 reviewedAt: "2026-09-15"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
@@ -13,7 +13,6 @@ sourceRefs:
   - lazurio-platform-update-recovery
   - lazurio-platform-content-sync
   - lazurio-user-roles-current
-  - lazurio-readme
   - lazurio-platform-readme-release
   - lazurio-architecture
   - lazurio-collaboration-model
@@ -21,48 +20,28 @@ sourceRefs:
   - lazurio-external-apps-0162
   - lazurio-secret-custody
   - lazurio-buddy-gen4-folder
+  - lazurio-environment-0266
+  - lazurio-decision-register-gen4
 audience:
   - it-admin
   - builder
   - agent
 ---
 
-Lazurio deployments vary. In the version described here, the operator manages
-local working copies and individual modules. Start by listing the machines,
-repositories, AI tools, model providers and connected services you will use.
-Name an owner for each.
-
-![The user's machine is one trust domain holding the Lazurio root, Organization checkouts, the task agent client and local integrations. Data leaves it for GitHub, the selected model provider, approved application providers and optional hosted services.](/diagrams/lazurio-data-flow.svg)
+Record which release of Lazurio runs in each Environment. List its repositories,
+applications, AI tools, model providers and connected services. Assign an owner to
+each and record how to roll back each application. See the [IT briefing](/en/it-administrators/)
+for the data flows to check.
 
 ## Current and target state
 
-The following status matches Lazurio source revision
-[`3c5bda5`](https://github.com/HumanAndMachines/Lazurio/tree/3c5bda5d54c5556a0e54f3c339d988aa911fda60),
-not automatically the latest product version.
+As of 29 December 2026, Lazurio runs only in a Linux virtual machine on a server.
+The [release](https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/README.md) includes the CLI and the web interface and generates
+the Lazurio Folder. People connect from [their devices](/en/guide/phone-and-computer/).
 
-The current product differs from that revision: Lazurio Platform is installed
-as versioned releases; this page was checked against v0.1.21 of 13 November 2026.
-An installed release contains the CLI and Apps in one program and generates
-the Lazurio Folder; later updates arrive as new releases
-([README](https://github.com/Lazurio/LazurioPlatform/blob/8c11468b8f7d90c91ea3a6c618af4b38563c3a56/README.md)).
-For a current bill of materials, list the installed release, not this table.
-Buddy runs inside the Lazurio of a Personal Environment
-([source at 0.1.24-rc.10](https://github.com/Lazurio/LazurioPlatform/blob/4b42340a72078150340eb9d08e1f8ef325ffee6d/src/folder/buddy-gen4.ts)),
-so list it with that Environment, not as a separate service.
-
-| Surface | Status | Operational meaning |
-| --- | --- | --- |
-| Source checkout with Git and Bun | Supported | The operator owns repository access, dependencies and updates. |
-| Launchpad, Guide and Doctor | Available | These are local tools for finding applications, reading guidance, running applications and checking the installation. Loopback listeners are not caller authentication. |
-| CLI v0 | Experimental | Pin versions and test any production automation that depends on it. |
-| Packaged CLI and generated non-Git root | Target at that revision | They were not part of an installation at that revision. The released Lazurio Platform now installs a packaged CLI and generates the Lazurio Folder; list the installed release in a current bill of materials. |
-| Dashboard and hosted workspace | Optional, separately deployed | Inventory each enabled service with its own identity, network, storage and operating owner. |
-
-Assign an owner to each part of the installation: the user's machine,
-the local Lazurio root, Organization repositories, modules, GitHub, the
-agent client, model provider and each connected application.
-Some modules remain local; others run internally or publish a public website or service.
-Their deployment and rollback contracts stay module-owned.
+Today the provider manages the Proxmox server. Running Environments on virtual
+machines supplied by the Organization’s IT team is planned
+([decision 0263](https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/docs/decision-register.md#L2109-L2128)).
 
 ## Rollout sequence
 
@@ -71,13 +50,16 @@ Their deployment and rollback contracts stay module-owned.
 Name its GitHub organization, repositories, teams, administrators and
 offboarding owner. State what company data belongs there and what is excluded.
 
-### 2. Approve the machine boundary
+### 2. Check the Environment and the devices that connect to it
 
-Document ownership, encryption, patching, endpoint monitoring, local backup,
-remote wipe and incident handling. The recommended starting point is one
-Organization per machine. A multi-Organization machine is an accepted
-exception inside one shared trust domain, not hard tenant isolation. Keep its
-provider sessions separately named and revocable.
+Document ownership, encryption, patching, endpoint monitoring, backups,
+remote wipe and incident handling. Start with one Organization per Environment.
+Several Organizations in one Environment share a trust boundary. Keep provider
+sessions separately named and revocable. Devices must meet the Organization’s
+rules even when people own them.
+
+Loopback listeners are not caller authentication. Check which other processes
+in the Environment can reach each service.
 
 ### 3. Select the agent and model providers
 

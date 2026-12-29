@@ -4,13 +4,13 @@ description: "Lazurio and Microsoft source links and how their review dates are 
 stableId: lazurio-doc-reference
 locale: en
 summary: "Lazurio and Microsoft source links and how their review dates are tracked."
-updatedAt: "2026-12-02"
+updatedAt: "2026-12-29"
 reviewedAt: "2026-10-04"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
-  - lazurio-readme
+  - lazurio-platform-readme-release
   - lazurio-license
   - lazurio-architecture
   - lazurio-collaboration-model
@@ -21,6 +21,8 @@ sourceRefs:
   - microsoft-copilot-privacy
   - microsoft-copilot-requirements
   - microsoft-copilot-extensibility
+  - lazurio-environment-0266
+  - lazurio-environment-kinds-0207
 audience:
   - it-admin
   - decision-maker
@@ -33,20 +35,18 @@ documentation. Microsoft pages change over time; the source map records
 when they were last checked. An editorial revision does not by itself update
 that source review date.
 
-The pinned Lazurio source is written in Czech. English readers should begin
-with the reviewed [security and control evidence](/en/public-evidence/), which summarizes
-the security-relevant meaning and links each claim to the exact source. It
-improves accessibility; it is not an independent certification or a controlled
-legal translation.
+See [security and control evidence](/en/public-evidence/) for the scope and limits of these sources.
 
 ## Lazurio source
 
-- [Project overview (Czech)](https://github.com/HumanAndMachines/Lazurio/blob/3c5bda5d54c5556a0e54f3c339d988aa911fda60/README.md)
-- [License](https://github.com/HumanAndMachines/Lazurio/blob/3c5bda5d54c5556a0e54f3c339d988aa911fda60/LICENSE.md)
-- [Architecture (Czech)](https://github.com/HumanAndMachines/Lazurio/blob/3c5bda5d54c5556a0e54f3c339d988aa911fda60/ARCHITECTURE.md)
-- [Authority and publication model (Czech)](https://github.com/HumanAndMachines/Lazurio/blob/3c5bda5d54c5556a0e54f3c339d988aa911fda60/AGENTS.md)
-- [External application standard (Czech)](https://github.com/HumanAndMachines/Lazurio/blob/3c5bda5d54c5556a0e54f3c339d988aa911fda60/manual/external-app-integrations.md)
-- [Secret custody standard (Czech)](https://github.com/HumanAndMachines/Lazurio/blob/3c5bda5d54c5556a0e54f3c339d988aa911fda60/manual/security/local-secret-custody.md)
+- [Product overview](https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/README.md)
+- [License](https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/LICENSE)
+- [Architecture](https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/ARCHITECTURE.md)
+- [Environments, devices and agent access](https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/docs/decision-register.md#L2209-L2237)
+- [Environment kinds](https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/docs/decision-register.md#L1018-L1047)
+- [Publication and review](https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/docs/decision-register.md#L343-L349)
+- [Integrations](https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/docs/integrations.md)
+- [Environment vault identity](https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/docs/decision-register.md#L903-L909)
 
 ## Microsoft provider documentation
 

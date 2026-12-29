@@ -32,7 +32,7 @@ data/v2/docs/{en,cs}/*.md(x)  reviewed authoring source
 data/v2/source-map.json    public evidence and freshness contract
 ```
 
-`app/v2` is the only runtime generation. `data/v2` contains authoritative
+`app/v2` contains the documentation site. `data/v2` contains authoritative
 content and public assets. `generated/v2` is reserved for reproducible derived
 artifacts that need to be inspected in Git; the deploy-time agent artifacts are
 generated directly into the public build input and are not authoring sources.
@@ -72,7 +72,7 @@ generated read model. Both locale trees use the same source-relative slugs and
 the same `stableId`, evidence references, audiences and trust-review metadata.
 Starlight owns locale routing, translated UI and the route-preserving language
 selector options. A compact language disclosure uses those generated URLs and
-labels; the Module does not maintain a parallel locale router. The direct
+labels; the site does not maintain a parallel locale router. The direct
 light/dark button delegates changes to the upstream theme selector, which
 remains the owner of persisted appearance preferences.
 

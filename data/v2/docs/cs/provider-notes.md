@@ -4,14 +4,13 @@ description: "Chování poskytovatelů, na které Lazurio narazilo při napojov�
 stableId: lazurio-doc-provider-notes
 locale: cs
 summary: "Datované poznatky o Google Workspace, Slacku, Atlassianu, Canvě, LinkedInu, GitHubu a Composiu, každý ověřený ve vlastní dokumentaci poskytovatele."
-updatedAt: "2026-11-17"
+updatedAt: "2026-12-29"
 reviewedAt: "2026-11-01"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
-  - lazurio-external-apps-org-steps
-  - lazurio-provider-runbooks
+  - lazurio-provider-catalog
   - lazurio-platform-integrations-catalog
   - lazurio-github-app-broker
   - lazurio-github-app-public-issues
@@ -56,8 +55,7 @@ než se k nim Prostředí může připojit přímo, bez Composia.
 
 ## Google Workspace
 
-Lazurio tyto poznatky zapsalo 7. 8. 2026; sedmidenní vypršení jeho runbook
-uvádí jako nejčastější opakovaný problém.
+Lazurio tyto poznatky zapsalo 7. 8. 2026.
 
 - **Přihlášení na sedm dní.** V projektu Google Cloudu, jehož obrazovka
   souhlasu OAuth má typ uživatelů External a stav publikování Testing,
@@ -103,8 +101,7 @@ přihlášením bez ID a tajného klíče aplikace ve Slacku nestačí.
 
 ## Atlassian: Jira a Confluence
 
-Lazurio tyto poznatky zapsalo 2. 9. 2026. K 17. 11. 2026 uvádí Atlassian
-stále jinou adresu, než má runbook Lazuria.
+Lazurio tyto poznatky zapsalo 2. 9. 2026 a adresu ověřilo 17. 11. 2026.
 
 - Návod Atlassianu nyní uvádí `https://mcp.atlassian.com/v2/mcp`. Adresu
   berte z aktuálního návodu Atlassianu, ne ze starší poznámky.
@@ -182,7 +179,7 @@ Lazurio tento poznatek zapsalo 17. 10. 2026.
 
 ## Zdroje
 
-- Lazurio: [standard napojení externích aplikací](https://github.com/HumanAndMachines/Lazurio/blob/66e437f7e563574ea35b79dd1bdd193fd0f6b4b6/manual/external-app-integrations.md), [runbooky poskytovatelů](https://github.com/HumanAndMachines/Lazurio/tree/66e437f7e563574ea35b79dd1bdd193fd0f6b4b6/manual/integrations), [broker Lazurio for GitHub](https://github.com/Lazurio/github-app/blob/56975c96615887520dddc20db60a4b647d4d344d/README.md#opening-issues-in-public-repositories) a [katalog Integrací](https://github.com/Lazurio/LazurioPlatform/blob/8c11468b8f7d90c91ea3a6c618af4b38563c3a56/src/integrations/catalog.json#L713-L726) Lazurio Platform ve vydání v0.1.21 (anglicky).
+- Lazurio: [pravidla integrací](https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/docs/integrations.md), [katalog poskytovatelů](https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/src/integrations/catalog.json), [broker Lazurio for GitHub](https://github.com/Lazurio/github-app/blob/56975c96615887520dddc20db60a4b647d4d344d/README.md#opening-issues-in-public-repositories) a [katalog Integrací](https://github.com/Lazurio/LazurioPlatform/blob/8c11468b8f7d90c91ea3a6c618af4b38563c3a56/src/integrations/catalog.json#L713-L726) Lazurio Platform ve vydání v0.1.21 (anglicky).
 - Google: [typ uživatelů a stav publikování OAuth](https://support.google.com/cloud/answer/15549945), [vypršení obnovovacího tokenu](https://developers.google.com/identity/protocols/oauth2#expiration), [MCP servery Workspace](https://developers.google.com/workspace/guides/configure-mcp-servers).
 - Slack: [MCP server Slacku](https://docs.slack.dev/ai/slack-mcp-server/).
 - Atlassian: [začátek s MCP serverem Atlassianu](https://support.atlassian.com/atlassian-ai-gateway/docs/get-started-with-the-atlassian-remote-mcp-server/) a [nastavení pro administrátory](https://support.atlassian.com/security-and-access-policies/docs/control-atlassian-mcp-server-settings/).

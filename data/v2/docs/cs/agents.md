@@ -4,11 +4,11 @@ description: "Jak najít a načíst dokumentaci přes llms.txt a JSON index."
 stableId: lazurio-doc-agents
 locale: cs
 summary: "Jak najít a načíst dokumentaci přes llms.txt a JSON index."
-updatedAt: "2026-09-15"
+updatedAt: "2026-12-29"
 reviewedAt: "2026-09-15"
 reviewOwner: Matej Suchanek
 sourceRefs:
-  - lazurio-readme
+  - lazurio-platform-readme-release
   - lazurio-architecture
 audience:
   - builder

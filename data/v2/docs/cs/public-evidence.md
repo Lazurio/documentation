@@ -4,7 +4,7 @@ description: "Veřejné zdroje k produktovým a bezpečnostním tvrzením a hran
 stableId: lazurio-doc-public-evidence
 locale: cs
 summary: "Veřejné zdroje k produktovým a bezpečnostním tvrzením a hranice jejich platnosti."
-updatedAt: "2026-12-24"
+updatedAt: "2026-12-29"
 reviewedAt: "2026-11-06"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
@@ -15,7 +15,7 @@ sourceRefs:
   - lazurio-external-apps-0162
   - lazurio-decision-0162
   - lazurio-platform-folder-manual
-  - lazurio-readme
+  - lazurio-platform-readme-release
   - lazurio-license
   - lazurio-platform-license
   - lazurio-architecture
@@ -23,6 +23,8 @@ sourceRefs:
   - lazurio-external-apps
   - lazurio-secret-custody
   - lazurio-buddy-gen4-folder
+  - lazurio-environment-0266
+  - lazurio-organization-root-standard
 audience:
   - it-admin
   - decision-maker
@@ -30,38 +32,16 @@ audience:
   - agent
 ---
 
-Části o produktu a architektuře vycházejí z revize zdrojů Lazuria
-[`3c5bda5d54c5556a0e54f3c339d988aa911fda60`](https://github.com/HumanAndMachines/Lazurio/tree/3c5bda5d54c5556a0e54f3c339d988aa911fda60).
-Zdrojové dokumenty této revize jsou v češtině. Níže najdete jejich shrnutí
-a odkazy pro kontrolu. Nejde o nezávislý audit ani potvrzení bezpečnosti
-konkrétní instalace.
-
-Popis produktu níže se vztahuje k uvedené revizi, ne automaticky k nejnovějšímu
-vydání. Při nasazení porovnejte tyto podklady s verzí, kterou skutečně používáte.
+Porovnejte tyto veřejné zdroje s vydáním a opatřeními ve svém Prostředí.
+Samotné zdroje nedokládají bezpečnost nasazení ani nenahrazují nezávislý audit.
 
 ## Podoba produktu a jeho zralost
 
-[README](https://github.com/HumanAndMachines/Lazurio/blob/3c5bda5d54c5556a0e54f3c339d988aa911fda60/README.md)
-popisuje Lazurio jako lokální pracovní systém a koordinační vrstvu, nikoli jako
-AI model nebo sdílené cloudové úložiště dat. Projekt je ve vývoji. V této revizi se
-spouští ze zdrojové pracovní kopie pomocí Gitu a Bunu; CLI v0 je experimentální
-a jednoduchá balíčkovaná instalace i generovaný root bez Gitu patří do cílové
-architektury.
+K 29. prosinci 2026 popisuje [README](https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/README.md) jednotlivá vydání a uvádí stav
+„release candidates“ (kandidáti na vydání). Podle [rozhodnutí 0266](https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/docs/decision-register.md#L2209-L2237)
+běží Lazurio v Prostředí s Linuxem. Podrobnosti najdete v [Nasazení a provozu](/cs/deployment-operations/).
 
-Repozitář používá licenci
-[FSL-1.1-Apache-2.0](https://github.com/HumanAndMachines/Lazurio/blob/3c5bda5d54c5556a0e54f3c339d988aa911fda60/LICENSE.md).
-Povoluje interní použití, nekomerční vzdělávání a výzkum i profesionální služby
-pro držitele odpovídající licence. Při povoleném použití lze software kopírovat,
-měnit a šířit, pokud zůstane odkaz na licenci a autorská oznámení. „Competing
-Use“ znamená komerční produkt nebo službu, která Lazurio, jiný produkt či službu
-poskytovatele nahrazuje nebo nabízí stejnou či podstatně podobnou funkci.
-Každá vydaná verze přechází po dvou letech na Apache 2.0 a software je
-poskytován bez záruky. Licenční oznámení uvádí HumanAndMachine s.r.o. jako
-držitele autorských práv. Samotná licence neslibuje hosting, podporu ani úroveň
-služeb pro konkrétní nasazení.
-
-Vydaná Lazurio Platform místo toho používá
-[Elastic License 2.0](https://github.com/Lazurio/LazurioPlatform/blob/fe72f68721e3f9968e8e52cee390af106f4e319c/LICENSE). Na Apache se automaticky nepřevádí.
+Lazurio Platform používá licenci [Elastic License 2.0](https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/LICENSE). Na Apache se automaticky nepřevádí.
 Nabízet třetím stranám hostovanou nebo spravovanou službu, která zpřístupňuje
 podstatnou část funkcí nebo funkcionality softwaru, vyžaduje samostatnou
 smlouvu s poskytovatelem licence, i když je služba zdarma. Popis rozsahu
@@ -86,16 +66,13 @@ pracují agenti s plným přístupem a bez sandboxu: podle
 [rozhodnutí 0172](https://github.com/Lazurio/LazurioPlatform/blob/fe72f68721e3f9968e8e52cee390af106f4e319c/docs/decision-register.md#0172--agents-work-with-full-access-the-environment-is-the-boundary)
 (anglicky) je hranicí Prostředí.
 
-## Hranice zařízení a Organizace
+## Hranice Prostředí a Organizace
 
-[README](https://github.com/HumanAndMachines/Lazurio/blob/3c5bda5d54c5556a0e54f3c339d988aa911fda60/README.md)
-a [architektura](https://github.com/HumanAndMachines/Lazurio/blob/3c5bda5d54c5556a0e54f3c339d988aa911fda60/ARCHITECTURE.md)
-pracují s jedním zařízením jako s jednou doménou důvěry. Organizace představuje
-jednu firmu, jednu GitHub organizaci a samostatnou hranici repozitářů a
-přístupů. Na jednom zařízení může být více Organizací, jejich adresáře však
-nejsou oddělená prostředí operačního systému: proces se stejným účinným přístupem k souborům
-může hranici adresářů překročit. Kde firmy nemají sdílet hranici operačního
-systému, je potřeba oddělené zařízení nebo rovnocenná infrastruktura.
+Podle [rozhodnutí 0266](https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/docs/decision-register.md#L2209-L2237) se přístup vztahuje na celé Prostředí.
+Každá Organizace má vlastní organizaci na GitHubu a oprávnění k repozitářům.
+Když více Organizací sdílí jedno Prostředí, proces se stejnými právy k souborům může
+číst napříč jejich adresáři. Kde to nesmí být možné, použijte samostatná
+Prostředí nebo rovnocenné oddělení.
 
 Personalspace patří jednomu uživateli. Není to společné úložiště Organizace
 ani zkratka pro přesun firemních dat přes přístupové hranice. Jde o hranici
@@ -104,7 +81,7 @@ jako kryptografické oddělení.
 
 ## Návrh a zveřejnění
 
-[Model spolupráce](https://github.com/HumanAndMachines/Lazurio/blob/3c5bda5d54c5556a0e54f3c339d988aa911fda60/AGENTS.md)
+[Pravidlo Publikace](https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/docs/decision-register.md#L343-L349)
 rozlišuje Návrh — vratnou, upravitelnou práci — a Zveřejnění, tedy okamžik, kdy
 se výsledek stává účinným navenek nebo se těžko vrací. Agent smí vytvořit větev,
 commit a pull request, pokud mu to dovolují práva repozitáře. Zveřejnění do
@@ -135,30 +112,18 @@ Přístup k zápisu není souhlas se zveřejněním. OAuth token může použít
 který na něj dosáhne; schvalování v MCP neomezuje automaticky CLI ani shell.
 Podrobnosti a otevřené otázky uvádí [návod k propojení aplikací](/cs/environment-app-connections/).
 
-[Standard úschovy tajných údajů](https://github.com/HumanAndMachines/Lazurio/blob/3c5bda5d54c5556a0e54f3c339d988aa911fda60/manual/security/local-secret-custody.md)
-udržuje skutečné přihlašovací údaje mimo Git. Netvrdí, že Lazurio samo šifruje
-zařízení, obměňuje všechny údaje nebo nahrazuje zálohy a reakci na incident.
+Přihlašovací údaje udržujte mimo Git. Ověřte [identitu Prostředí v trezoru](https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/docs/decision-register.md#L903-L909)
+a [standard kořenového repozitáře Organizace](https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/docs/organization-root-standard.md). Zvlášť prověřte
+šifrování, obměnu údajů, zálohy a reakci na incident.
 
 ## Lokální a hostované služby
 
-Zdrojová pracovní kopie obsahuje lokální root, Launchpad, Guide, CLI/Core,
-Doctor a připojené moduly Organizací. Launchpad a spustitelné moduly používají
-lokální HTTP listenery na loopbacku s dynamicky zvoleným nebo modulem vlastněným
-portem. Vazba na loopback není ověření volajícího: jiné procesy na stejném
-zařízení se k těmto službám mohou dostat. Lokální Guide obsažený v této revizi
-Lazuria nabízí i zápis souborů; nejde o tento veřejný web dokumentace ani
-o bezpečnostní kontrolu. Doctor v popsané revizi předpokládá Git,
-GitHub CLI a Codex CLI; nasazení s jiným klientem agenta musí otestovat vlastní
-cestu přes Doctor a repair, nemá předpokládat stejnou funkčnost.
+Naslouchání na adrese místní smyčky (loopback) neověřuje totožnost volajícího.
+Ke službě se mohou dostat další procesy v Prostředí. U každé zapnuté služby
+zapište provozovatele, identitu, úložiště, síťovou cestu, zpracovatele, logy,
+dobu uchování, zálohy a pravidla mazání.
 
-Mezi volitelné části architektury patří Dashboard a hostované týmové
-workspaces. Samotná přítomnost ve zdroji neznamená aktivaci. Nasazení, které
-některou z těchto služeb zapne, ji musí uvést jako samostatnou službu s
-vlastním provozovatelem, identitou, úložištěm, sítí, zpracovateli, logy,
-retencí, zálohami a pravidly mazání.
-
-Buddy v současném produktu takovou službou není. Běží uvnitř Lazuria Osobního
-Prostředí: je to vlákno v Chatu, které pracuje ve složce `~/Buddy` s nástroji
+Buddy běží v Osobním Prostředí jako vlákno v Chatu, které pracuje ve složce `~/Buddy` s nástroji
 tohoto Prostředí
 ([zdroj v Lazurio Platform 0.1.24-rc.10](https://github.com/Lazurio/LazurioPlatform/blob/4b42340a72078150340eb9d08e1f8ef325ffee6d/src/folder/buddy-gen4.ts), anglicky).
 Uveďte ho jako součást tohoto Prostředí, pod jeho provozovatelem a jeho
@@ -170,7 +135,7 @@ kontrolami.
   zapnuté.
 - Nedávají univerzální příslib retence, trénování modelů ani regionu zpracování.
 - Nezaznamenávají každé přečtení lokálního souboru, prompt ani volání API.
-- Nemění adresáře Organizací na jednom zařízení v tvrdě oddělené tenancy.
+- Nemění adresáře Organizací v jednom Prostředí v tvrdě oddělené tenancy.
 - Neztotožňují procesní schválení s technickou kontrolou poskytovatele.
 
 Pro promítnutí těchto podkladů do schválení konkrétního nasazení použijte

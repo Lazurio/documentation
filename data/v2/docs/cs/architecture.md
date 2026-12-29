@@ -4,7 +4,7 @@ description: "Jak do sebe zapadají lidé, zařízení, Prostředí, Organizace,
 stableId: lazurio-doc-architecture
 locale: cs
 summary: "Jak do sebe zapadají lidé, zařízení, Prostředí, Organizace, moduly a služby okolo, co jde na GitHub a kde má modul data."
-updatedAt: "2026-11-29"
+updatedAt: "2026-12-29"
 reviewedAt: "2026-11-05"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
@@ -26,22 +26,22 @@ sourceRefs:
   - lazurio-platform-app-database-connection-question
   - lazurio-documentation-readme
   - lazurio-decision-register-admin-ai
+  - lazurio-environment-0266
+  - lazurio-environment-kinds-0207
 audience:
   - it-admin
   - decision-maker
   - agent
 ---
 
-Tato stránka je pro IT a Adminy Organizace. Člověk vstupuje do **Prostředí**
-ze schváleného zařízení. Prostředí je počítač, na kterém pracují agenti.
-**Organizace** je jedna GitHub organizace a každý **modul** v ní má vlastní
-repozitář. Stejný model bez technických pojmů vysvětluje stránka
-[Moduly](/cs/guide/modules/).
+Člověk se připojuje ze schváleného počítače nebo telefonu. Lazurio běží jen
+v **Prostředí**, tedy ve virtuálním počítači s Linuxem na serveru. Možnosti
+připojení popisuje [Telefon a počítač](/cs/guide/phone-and-computer/).
 
 <figure class="lz-diagram">
   <picture>
     <source media="(max-width: 640px)" srcset="/diagrams/lazurio-architecture-cs-mobile.svg" />
-    <img src="/diagrams/lazurio-architecture-cs.svg" alt="Člověk na zařízení v tailnetu vstupuje do Prostředí, počítače, na kterém pracují agenti. Prostředí drží kopie modulů Organizace, tedy GitHub organizace s kořenovým repozitářem a repozitářem každého modulu. Okolo Prostředí jsou Integrace, trezor a poskytovatel AI. Služby serveru s databází pro moduly jsou rozhodnuté, ale nenasazené." />
+    <img src="/diagrams/lazurio-architecture-cs.svg" alt="Člověk na zařízení v tailnetu vstupuje do Prostředí, virtuálního počítače s Linuxem, na kterém pracují agenti. Prostředí drží kopie modulů Organizace, tedy GitHub organizace s kořenovým repozitářem a repozitářem každého modulu. Okolo Prostředí jsou Integrace, trezor a poskytovatel AI. Služby serveru s databází pro moduly jsou rozhodnuté, ale nenasazené." />
   </picture>
   <figcaption>Plné části fungují dnes. Přerušované části jsou rozhodnuté, ale nenasazené.</figcaption>
 </figure>
@@ -65,8 +65,9 @@ zpátky ve svém tailnetu (rozhodnutí 0204) a veřejný vstup Osobních Prostř
 odstraněn 12. listopadu 2026. Veřejný vstup jako součást Lazuria tím skončil
 a standardní cesta do Prostředí vede jen přes tailnet.
 
-**Prostředí.** Počítač, na kterém pracují agenti: Osobní, Pracovní nebo Týmové
-Prostředí. Agenti v něm pracují s plným přístupem, bez sandboxu a bez
+**Prostředí.** [Slovníček](/cs/guide/glossary/) popisuje Osobní, Pracovní,
+Týmové a Autonomní Prostředí i Pracovní stanici, která může jedno z nich rozšířit.
+Agenti v Prostředí pracují s plným přístupem, bez sandboxu a bez
 schvalování jednotlivých příkazů (rozhodnutí 0172). Hranicí je Prostředí, takže užší práva
 znamenají samostatné Prostředí s vlastními přihlášeními a GitHub granty. Běží
 tu aplikace modulů a **Soubory** jsou složka Dokumenty tohoto Prostředí.
@@ -128,7 +129,7 @@ Odebrání přístupu zastaví operace s repozitářem. Co se stane s kopií, z�
 Prostředí. V Pracovním Prostředí přiřazeném člověku Lazurio kopii modulu smaže
 i s neuloženou prací, jakmile dvě synchronizace po sobě, nejméně 30 minut od
 sebe, prokážou, že přístup skončil (rozhodnutí F72). V Týmovém Prostředí,
-v Henrym, ve Službách serveru a na vlastním počítači člověka kopie zůstane: agent
+v Henrym a ve Službách serveru kopie zůstane. Agent
 s přístupem do tohoto Prostředí ji přečte a přestane se aktualizovat. Manifest
 Organizace uvádí všechny moduly, takže samotné jméno skryté není.
 
@@ -146,7 +147,7 @@ uvnitř, jsou vlastní pravidla Organizace v jejím kódu a datech (rozhodnutí 
 | Řádky modulu `v4` | Databáze ve Službách serveru | Ne, po nasazení |
 | Tajné údaje | Trezor | Ne |
 | Soubory | Složka Dokumenty jednoho Prostředí | Ne |
-| Přihlášení nástrojů | Počítač, na kterém Prostředí běží | Ne |
+| Přihlášení nástrojů | Prostředí | Ne |
 | Data v připojených aplikacích | Tyto aplikace | Ne, pokud je agent nezkopíruje do modulu |
 
 ## Kde má modul data

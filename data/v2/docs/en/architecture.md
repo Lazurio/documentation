@@ -4,7 +4,7 @@ description: "How people, devices, Environments, Organizations, modules and outs
 stableId: lazurio-doc-architecture
 locale: en
 summary: "How people, devices, Environments, Organizations, modules and outside services fit together, what goes to GitHub and where a module keeps its data."
-updatedAt: "2026-11-29"
+updatedAt: "2026-12-29"
 reviewedAt: "2026-11-05"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
@@ -26,22 +26,22 @@ sourceRefs:
   - lazurio-platform-app-database-connection-question
   - lazurio-documentation-readme
   - lazurio-decision-register-admin-ai
+  - lazurio-environment-0266
+  - lazurio-environment-kinds-0207
 audience:
   - it-admin
   - decision-maker
   - agent
 ---
 
-This page is for IT and Organization Admins. A person reaches an
-**Environment** from an approved device. The Environment is the computer where
-agents work. An **Organization** is one GitHub organization, and each **module**
-in it is a repository of its own. [Modules](/en/guide/modules/) explains the
-same model without technical terms.
+A person connects from an approved computer or phone. Lazurio runs only in an
+**Environment**, a Linux virtual machine on a server. For connection options,
+see [Phone and computer](/en/guide/phone-and-computer/).
 
 <figure class="lz-diagram">
   <picture>
     <source media="(max-width: 640px)" srcset="/diagrams/lazurio-architecture-mobile.svg" />
-    <img src="/diagrams/lazurio-architecture.svg" alt="A person on a device in the tailnet reaches an Environment, the computer where agents work. The Environment keeps copies of the modules of an Organization, which is a GitHub organization with a root repository and a repository for each module. Around the Environment are Integrations, the vault and the AI provider. Server services with a database for modules are decided and not deployed." />
+    <img src="/diagrams/lazurio-architecture.svg" alt="A person on a device in the tailnet reaches an Environment, the Linux virtual machine where agents work. The Environment keeps copies of the modules of an Organization, which is a GitHub organization with a root repository and a repository for each module. Around the Environment are Integrations, the vault and the AI provider. Server services with a database for modules are decided and not deployed." />
   </picture>
   <figcaption>Solid parts run today. Dashed parts are decided and not deployed.</figcaption>
 </figure>
@@ -66,8 +66,9 @@ Personal Environments was removed on 12 November 2026. Public entry as part of
 Lazurio has thereby ended, and the standard way into an Environment is only
 through the tailnet.
 
-**Environment.** The computer where agents work: a Personal, Work or Team
-Environment. Agents work there with full access, without a sandbox or approval of
+**Environment.** The [glossary](/en/guide/glossary/) describes Personal, Work,
+Team and Autonomous Environments and the workstation that can extend one of them.
+Agents work in the Environment with full access, without a sandbox or approval of
 single commands (decision 0172). The Environment is the boundary, so narrower rights
 mean a separate Environment with its own sign-ins and GitHub grants. The apps of
 modules run here, and **Files** is this Environment's Documents folder.
@@ -131,8 +132,8 @@ Revoking access stops the operations on that repository. What happens to the
 checkout depends on the Environment. On a Work Environment assigned to a person,
 Lazurio deletes the module's checkout, unsaved work included, once two
 synchronizations in a row, at least 30 minutes apart, prove that the access has
-ended (decision F72). On a Team Environment, in Henry, in Server services and on
-a person's own computer the checkout stays: an agent with access to that
+ended (decision F72). In a Team Environment, in Henry and in Server services
+the checkout stays. An agent with access to that
 Environment can still read it, and it stops updating. The Organization's
 manifest names every module, so a name alone is not hidden.
 
@@ -151,7 +152,7 @@ person may do inside is the Organization's own rules in its code and data
 | Rows of a `v4` module | The database in the Server services | No, once deployed |
 | Secrets | The vault | No |
 | Files | The Documents folder of one Environment | No |
-| Sign-ins of tools | The Machine under the Environment | No |
+| Sign-ins of tools | The Environment | No |
 | Data in connected apps | Those apps | No, unless an agent copies it into a module |
 
 ## Where a module keeps its data
