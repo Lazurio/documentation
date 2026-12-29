@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict'
-import { copyFile, mkdir, mkdtemp, rm, symlink, writeFile } from 'node:fs/promises'
+import { copyFile, mkdir, mkdtemp, readFile, rm, symlink, writeFile } from 'node:fs/promises'
 import { tmpdir } from 'node:os'
 import path from 'node:path'
 import { spawnSync } from 'node:child_process'
@@ -59,4 +59,12 @@ test('an editorial update cannot renew expired source evidence', async (t) => {
   const result = validate()
   assert.equal(result.status, 1)
   assert.match(result.stderr, /Evidence source fixture expired/)
+})
+
+test('the 404 page cites a registered source outside the Markdown collection', async () => {
+  const component = await readFile(path.join(scripts, '../src/components/NotFoundPage.astro'), 'utf8')
+  const { sources } = JSON.parse(await readFile(path.join(scripts, '../../../data/v2/source-map.json'), 'utf8'))
+  const citation = component.match(/sourceRefs:\s*\[\s*['"]([^'"]+)['"]\s*,?\s*\]/)
+  assert.ok(citation, 'Expected one source reference on the 404 page')
+  assert.ok(sources.some(({ id }) => id === citation[1]), `Unknown 404 source reference ${citation[1]}`)
 })
