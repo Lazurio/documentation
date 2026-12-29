@@ -2011,6 +2011,36 @@
       "reviewOwner": "Matej Suchanek",
       "reviewedAt": "2026-12-20",
       "reviewDueAt": "2027-01-19"
+    },
+    {
+      "id": "lazurio-decisions-values",
+      "title": "Lazurio decision register on main of 2026-12-29: decisions 0266 (where Lazurio runs, a person's computer as a client, access decides what an agent can do, trust inside the Organization), 0172 (full access inside an Environment), 0240 (Devices and Lazurio App) and 0103 (Publication)",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/547407e0aed6099cac71b733231d51a68c851d7f/docs/decision-register.md",
+      "reviewOwner": "Matej Suchanek",
+      "reviewedAt": "2026-12-29",
+      "reviewDueAt": "2027-01-28"
+    },
+    {
+      "id": "lazurio-app-systems",
+      "title": "Lazurio App README on main of 2026-12-29: the desktop client for macOS and Windows, the phone app for iPhone, iPad and Android in preparation",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/lazurio-app/blob/1378e3a5792694c7b49e7a8ff689fd4bfcafdd15/README.md",
+      "reviewOwner": "Matej Suchanek",
+      "reviewedAt": "2026-12-29",
+      "reviewDueAt": "2027-01-28"
+    },
+    {
+      "id": "lazurio-app-linux-question",
+      "title": "Lazurio App issue 369 (open on 2026-12-29): releases carry macOS and Windows only, a release for Linux is missing",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/lazurio-app/issues/369",
+      "reviewOwner": "Matej Suchanek",
+      "reviewedAt": "2026-12-29",
+      "reviewDueAt": "2027-01-28"
     }
   ]
 }
