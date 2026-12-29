@@ -1753,6 +1753,16 @@
       "reviewDueAt": "2027-01-19"
     },
     {
+      "id": "lazurio-platform-integrations-states-v0-1-41",
+      "title": "LazurioPlatform release v0.1.41 (published 2026-12-27, commit 92cba8f4e07baa6c8a945e98e0ed1088d42a0600): Apps → Integrations card states and actions in English and Czech (Connect, The sign-in expired, Finish the connection in the browser, Can't verify right now, Sign in again, Check connections)",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/92cba8f4e07baa6c8a945e98e0ed1088d42a0600/src/launchpad/messages.ts",
+      "reviewOwner": "Anna Blazickova",
+      "reviewedAt": "2026-12-29",
+      "reviewDueAt": "2027-01-28"
+    },
+    {
       "id": "lazurio-platform-release-v0-1-20",
       "title": "LazurioPlatform release v0.1.20 (published 2026-11-04, commit 5edbc2b7ebf53aec4e116663db60021d24593dbe): content synchronization clones a declared module once it is readable",
       "publisher": "Lazurio",
