@@ -25,6 +25,7 @@ export const sidebar = [
           { label: '9. When something does not work', translations: { cs: '9. Když něco nefunguje' }, slug: 'guide/course/when-stuck' },
         ],
       },
+      { label: 'The new Lazurio Chat', translations: { cs: 'Nový Lazurio Chat' }, slug: 'guide/new-chat' },
       { label: 'First steps with an agent', translations: { cs: 'První kroky s agentem' }, slug: 'guide/first-steps' },
       { label: 'Modules', translations: { cs: 'Moduly' }, slug: 'guide/modules' },
       { label: 'Glossary', translations: { cs: 'Slovníček pojmů' }, slug: 'guide/glossary' },

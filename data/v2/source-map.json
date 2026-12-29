@@ -2031,6 +2031,56 @@
       "reviewOwner": "Matej Suchanek",
       "reviewedAt": "2026-12-20",
       "reviewDueAt": "2027-01-19"
+    },
+    {
+      "id": "lazurio-chat-environment",
+      "title": "Lazurio Chat (Beta) in a Lazurio Environment: an ordinary update of its own data, its chats stay, one way, and the previous version returns when the new one does not start",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/lazurio-chat/blob/3f3842e982409785769a91652aeb174213b23123/docs/README.md#in-a-lazurio-environment",
+      "reviewOwner": "Matej Suchanek",
+      "reviewedAt": "2026-12-29",
+      "reviewDueAt": "2027-01-28"
+    },
+    {
+      "id": "lazurio-chat-texts-cs",
+      "title": "The Czech texts of Lazurio Chat (Beta) 0.1.18, each beside its English source text's key",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/lazurio-chat/blob/3f3842e982409785769a91652aeb174213b23123/apps/web/src/i18n/translations/cs.json",
+      "reviewOwner": "Matej Suchanek",
+      "reviewedAt": "2026-12-29",
+      "reviewDueAt": "2027-01-28"
+    },
+    {
+      "id": "lazurio-chat-environment-browser",
+      "title": "The Browser in the right panel of Lazurio Chat (Beta) is the Environment's one browser, with its sign-ins",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/lazurio-chat/blob/3f3842e982409785769a91652aeb174213b23123/docs/internals/lazurio-environment-browser.md",
+      "reviewOwner": "Matej Suchanek",
+      "reviewedAt": "2026-12-29",
+      "reviewDueAt": "2027-01-28"
+    },
+    {
+      "id": "lazurio-chat-approvals",
+      "title": "Approvals in Lazurio Chat (Beta): what approving does, and the notice when automatic merging is on",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/lazurio-chat/blob/3f3842e982409785769a91652aeb174213b23123/apps/web/src/lazurio/ApprovalDetail.tsx",
+      "reviewOwner": "Matej Suchanek",
+      "reviewedAt": "2026-12-29",
+      "reviewDueAt": "2027-01-28"
+    },
+    {
+      "id": "lazurio-chat-full-access",
+      "title": "Lazurio Chat (Beta) runs with full access and shows the permission choice only where something runs with less",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/lazurio-chat/blob/3f3842e982409785769a91652aeb174213b23123/apps/web/src/lazurio/fullAccess.ts",
+      "reviewOwner": "Matej Suchanek",
+      "reviewedAt": "2026-12-29",
+      "reviewDueAt": "2027-01-28"
     }
   ]
 }
