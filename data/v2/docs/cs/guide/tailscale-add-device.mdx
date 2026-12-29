@@ -4,7 +4,7 @@ description: "Nastavte Tailscale ve Windows, na Macu, iPhonu, iPadu nebo Android
 stableId: lazurio-doc-guide-tailscale-add-device
 locale: cs
 summary: "Nastavte Tailscale ve Windows, na Macu, iPhonu, iPadu nebo Androidu. Zjistěte, co znamená Node registered a kdy požádat Admina Organizace o schválení."
-updatedAt: "2026-12-25"
+updatedAt: "2026-12-29"
 reviewedAt: "2026-11-05"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
@@ -38,6 +38,7 @@ sourceRefs:
   - tailscale-status-auth-url
   - microsoft-powershell-call-operator
   - microsoft-windows-terminal-interaction
+  - lazurio-host-administration
 audience:
   - builder
   - it-admin
@@ -499,12 +500,10 @@ jeho, a postup podání schválení si vyžádejte od provozovatele sítě.
 zařízení, které nikam nedosáhne, dokud ho Admin Organizace neschválí
 v Přehledu Organizace; schválení provede služba na Conglomerate Hostu během
 desítek sekund. Vlastní ztracené zařízení může člověk odebrat hned sám.
-V GEN3 se schválení zapisuje jako auditní záznam do konfigurace Organizace.
-Pro GEN4 je rozhodnuto, že jediným záznamem schválení je vlastní auditní
-záznam této služby, Lazurio Auth si drží jeho kopii pro přehledy a aplikace
-a záznam GEN3 v konfiguraci se do GEN4 nepřenáší (rozhodnutí 0245 ve znění
-ze 17. listopadu 2026). To se teprve staví (`issue-2026-11-03-002`).
-Návod netvrdí, že to už pro vaši Organizaci běží.
+Podle rozhodnutí 0245 ve znění ze 17. listopadu 2026 povede služba jediný
+směrodatný auditní záznam. Lazurio Auth bude mít kopii pro přehledy a aplikace.
+Tento postup se připravuje (`issue-2026-11-03-002`). Ověřte si, jak schválení
+probíhá ve vaší Organizaci.
 
 **Jméno zařízení.** Pravidlo Lazuria pro jméno zařízení v síti je
 `<login>-<zařízení>`, například `jannovak-macbook`:

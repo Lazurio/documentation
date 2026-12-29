@@ -4,7 +4,7 @@ description: "Co je modul, kde ho najdete, jak vzniká, kdo ho dostane a kde le�
 stableId: lazurio-doc-guide-modules
 locale: cs
 summary: "Co je modul, kde ho najdete, jak vzniká, kdo ho dostane a kde leží jeho data."
-updatedAt: "2026-11-17"
+updatedAt: "2026-12-29"
 reviewedAt: "2026-11-05"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
@@ -26,6 +26,7 @@ sourceRefs:
   - lazurio-platform-register-modules
   - lazurio-platform-folder-manual
   - lazurio-decision-0234-role-names
+  - lazurio-environment-0266
 audience:
   - decision-maker
   - builder
@@ -130,9 +131,9 @@ Jméno modulu ale agent vidět může v manifestu Organizace.
 Rozhoduje, co v Prostředí opravdu leží. Kdo má plný přístup do sdíleného Prostředí,
 pracuje i s jeho moduly, i když sám přístup k modulu nemá. Co se stane po odebrání přístupu, záleží na Prostředí. V Pracovním Prostředí
 přiřazeném člověku Lazurio kopii modulu smaže i s neuloženou prací, jakmile
-dvě kontroly po sobě potvrdí, že přístup skončil. V Týmovém Prostředí,
-v Henrym a na vašem počítači kopie zůstane: agent v něm ji přečte a jen se
-přestane aktualizovat.
+dvě kontroly po sobě potvrdí, že přístup skončil. V Týmovém Prostředí
+a v Henrym kopie zůstane. Agent ji tam dál přečte, ale už se
+neaktualizuje.
 
 Od verze 0.1.20 k vám modul dorazí sám, jakmile k němu máte přístup. Lazurio se ho
 pokusí stáhnout do vašeho Prostředí při startu a potom každou hodinu, takže se

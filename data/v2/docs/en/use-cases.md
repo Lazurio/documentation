@@ -4,12 +4,12 @@ description: "How teams prepare meetings, update applications and review work ac
 stableId: lazurio-doc-use-cases
 locale: en
 summary: "How teams prepare meetings, update applications and review work across tools. Choose a first task and see what access it needs."
-updatedAt: "2026-11-23"
+updatedAt: "2026-12-29"
 reviewedAt: "2026-09-15"
 reviewOwner: Matej Suchanek
 sourceRefs:
   - lazurio-user-roles-current
-  - lazurio-readme
+  - lazurio-platform-readme-release
   - lazurio-architecture
   - lazurio-collaboration-model
   - lazurio-external-apps-0162
@@ -44,14 +44,12 @@ A colleague asks how to prepare next week's meeting. Send them the approved proc
 
 If an agent regularly prepares a list of open tasks, record where it should look, how to tell when a task is closed and who reviews the list before it is shared. Link to the approved procedure next time. You can check the new list against the same rules.
 
-### Work across several companies
+### Several Organizations in one Environment
 
-A founder, consultant or operator can mount several authorized Organizations
-while keeping their repositories and GitHub access separate. This is an
-exception inside one shared machine trust domain, not hard tenant isolation.
-Keep provider sessions separately named and revocable. Use separate machines
-or equivalent infrastructure when a compromise must not cross company
-boundaries.
+You can work for several Organizations in one Environment if you have access to
+each. Their GitHub permissions are separate, but the working copies share an
+operating system. Keep provider sessions separately named and revocable. See
+[Data access and security](/en/data-access-security/) for when to separate Environments.
 
 ## Use cases that need additional controls
 

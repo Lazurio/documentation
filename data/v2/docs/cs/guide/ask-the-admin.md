@@ -4,7 +4,7 @@ description: "Co ve vaší Organizaci dělá jen Admin Organizace, jak ho dnes p
 stableId: lazurio-doc-guide-ask-the-admin
 locale: cs
 summary: "Co ve vaší Organizaci dělá jen Admin Organizace, jak ho dnes požádat a co do žádosti patří a co nikdy."
-updatedAt: "2026-11-26"
+updatedAt: "2026-12-29"
 reviewedAt: "2026-11-05"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
@@ -86,8 +86,8 @@ Heslo, token, párovací ani ověřovací kód do žádosti **nikdy** nepatří.
 
 Na vaše žádosti odpovídá a ostatní správní úkony dělá jen jmenovaný Admin
 Organizace. Vlastník Organizace ho nezastupuje; když je chce dělat sám,
-jmenuje Adminem sebe (od 18. 11. 2026). Pro GEN4 je Admin Organizace rozhodnutý jako role
-Lazuria, kterou jmenuje Vlastník Organizace
+jmenuje Adminem sebe (od 18. 11. 2026). Podle plánu bude tuto roli
+v Lazuriu přidělovat Vlastník Organizace
 ([rozhodnutí 0245](https://github.com/Lazurio/LazurioPlatform/blob/25c72bcf6428cdb321d26b8b8d792a526c97c20b/docs/decision-register.md#0245--who-is-who-in-an-organization-its-deployment-repo-holds-the-boundaries-of-trust-and-lazurio-auth-holds-their-use),
 zatím nenasazené). Názvy rolí určuje
 [rozhodnutí 0234](https://github.com/Lazurio/LazurioPlatform/blob/7db84856de0181645884f18893aa9579804c20eb/docs/decision-register.md#0234--the-names-of-access-roles-one-vocabulary-for-every-text-screen-and-agent)

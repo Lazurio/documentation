@@ -4,7 +4,7 @@ description: "What an Environment is, which kind you work in and how you get in.
 stableId: lazurio-doc-guide-course-first-sign-in
 locale: en
 summary: "What an Environment is, which kind you work in and how you get in."
-updatedAt: "2026-12-20"
+updatedAt: "2026-12-29"
 reviewedAt: "2026-11-01"
 reviewOwner: Anna Blazickova
 secondReviewOwner: Pablo AI
@@ -21,6 +21,8 @@ sourceRefs:
   - lazurio-platform-shell-column-head
   - lazurio-platform-launchpad-texts
   - lazurio-platform-shell-texts
+  - lazurio-environment-0266
+  - lazurio-environment-kinds-0207
 audience:
   - decision-maker
   - builder
@@ -30,10 +32,9 @@ audience:
 **In this lesson:** what an Environment is, which kind you work in and how
 you get in.
 
-An **Environment** is the computer on which agents work for you. Lazurio is
-your window into it: in the browser you see its Chat, Apps and Automate,
-while the agents, their files and the sign-ins stay on the Environment.
-People see three kinds of hosted Environment:
+Your computer or phone connects to an **Environment** on a Linux server.
+Lazurio, the agents, their files and their sign-ins stay there. In your
+browser you see Chat, Apps and Automate. You may work in any of these Environments:
 
 - **Work Environment.** Your Organization owns it and assigns it to you.
   Agents in it act for you, within your rights. It serves only work:
@@ -44,9 +45,8 @@ People see three kinds of hosted Environment:
 - **Personal Environment.** It belongs to you alone. Every new one comes
   with Buddy, your personal representative.
 
-Lazurio on your own computer has no kind; it is simply **your computer**.
-An Environment with automations is an ordinary Work Environment, named Henry
-where it needs a name. This course uses a Work Environment.
+This course uses a Work Environment. The [glossary](/en/guide/glossary/)
+also explains the Autonomous Environment an Organization assigns to an agent.
 
 ## How you get in
 

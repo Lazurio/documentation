@@ -4,7 +4,7 @@ description: "Co musí mít GitHub Organization, než v ní začne pracovat Lazu
 stableId: lazurio-doc-github-baseline
 locale: cs
 summary: "Nastavení GitHubu, které Vlastník Organizace připraví a ověří před prvním Přispěvatelem modulu: aplikace, výchozí oprávnění none, Team builders, infra jen pro Vlastníky Organizace, chráněná main a merge."
-updatedAt: "2026-12-27"
+updatedAt: "2026-12-29"
 reviewedAt: "2026-11-05"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
@@ -19,8 +19,8 @@ sourceRefs:
   - lazurio-decision-0234-role-names
   - lazurio-decision-0236-mission-control-readers
   - lazurio-first-organization-rollout
-  - lazurio-organization-install
-  - lazurio-root-agent-rules
+  - lazurio-organization-root-standard
+  - lazurio-collaboration-model
   - lazurio-platform-folder-release
   - lazurio-platform-folder-roles
   - lazurio-platform-decision-f31
@@ -44,7 +44,7 @@ O přístupu ke zdrojovému kódu Organizace rozhoduje v Lazuriu jen GitHub.
 Členství, Teamy, granty k repozitářům a pravidla větví určují, kdo čte,
 zapisuje, schvaluje a merguje; Lazurio žádný druhý seznam přístupů nevede.
 Jedna Organizace v Lazuriu je jedna GitHub Organization a jedna hranice
-přístupů. Než první Přispěvatel modulu nainstaluje Lazurio pro novou
+přístupů. Než první Přispěvatel modulu začne pracovat pro novou
 Organizaci, Vlastník Organizace nastaví základ popsaný níže a ověří ho proti
 manifestu Organizace (rozhodnutí 0150).
 
@@ -75,13 +75,13 @@ moduly a udělovat přístup, i když na GitHubu nemá roli owner.
 | Položka | Požadovaný stav | Co ho vynucuje |
 | --- | --- | --- |
 | GitHub Organization | Jedna pro každou Organizaci v Lazuriu. Samotné vlastnictví nedává přístup do Prostředí. | Lazurio ověřuje roli owner na GitHubu. |
-| Kořenový repozitář | Kořenový repozitář Organizace na `main`, podle konvence `<login>/<login>_GEN4`, před převodem Organizace `<login>/<login>_GEN3`, s manifestem `lazurio.organization.json`. Když existují oba, kořenem je ten, který se jako kořen deklaruje; přípona sama nerozhoduje. | Lazurio ho čte, přístup řídí GitHub |
+| Kořenový repozitář | Na větvi `main` ověřte Organizaci a repozitář uvedené v `lazurio.organization.json`. Samotná přípona názvu kořen neurčuje. | Lazurio údaje čte. Přístup řídí GitHub. |
 | Lazurio for GitHub | Vlastník Organizace aplikaci nainstaluje s přístupem ke **All repositories**. „Only select repositories“ je podporovaná výjimka; musí zahrnout kořenový repozitář a každý repozitář, který Lazurio obsluhuje, a nikdy se nevydává za celou Organizaci. | Rozsah instalace v GitHubu |
 | Výchozí oprávnění k repozitářům | `none` (v API `default_repository_permission`). Samotné členství neotevře žádný soukromý repozitář. | GitHub |
 | Team `builders` | Zápis do repozitářů Organizace dává schváleným lidem právě jeden Team. Jeho úplný seznam členů se rovná schválenému seznamu a každý je aktivním členem GitHub Organization, ne čekající pozvánkou. | Členství v GitHubu |
 | Granty Teamu `builders` | Výslovný zápis (Write, v API `push`) do kořenového repozitáře a do každého aktivního repozitáře, který není omezený. Nový repozitář dostane grant ve stejném kroku, ve kterém vznikne nebo se aktivuje. | Granty v GitHubu |
 | Omezené repozitáře | Žádný grant pro `builders` k `infra` ani k žádnému repozitáři, který manifest deklaruje jako `default_access: restricted` nebo `private`. Repozitář `infra`, Deployment Repo Organizace, patří jejím Vlastníkům Organizace: vidí a mění ho jen oni a vedle nich jmenované stroje podle rozhodnutí 0245 (rozhodnutí 0093 a 0245). Změny Admina Organizace v něm mají jít přes Přehled Organizace; do nasazení si Admin Organizace, který v repozitáři pracuje, ponechá grant, který má dnes. | Granty v GitHubu |
-| Design Systemy | Každý člověk i účet v Organizaci včetně účtů Prostředí s automatizacemi má k Design Systemům Organizace alespoň Read. | Proces: pravidlo šablony Organizace a Lazurio Rootu GEN3, které kontroluje Admin Organizace; žádné rozhodnutí Lazuria ho nevyžaduje |
+| Design Systemy | Každý člověk i účet v Organizaci včetně účtů Prostředí s automatizacemi má k Design Systemům Organizace alespoň Read. | Proces: pravidlo šablony Organizace, které kontroluje Admin Organizace; žádné rozhodnutí Lazuria ho nevyžaduje |
 
 GitHub neumí vyjádřit „všechny současné i budoucí repozitáře kromě `infra`“,
 proto každý nový běžný repozitář potřebuje vlastní grant pro `builders`. Zda je
@@ -126,7 +126,7 @@ přístup, ne jeho původ. Porovnejte ho s rolí každého člověka v Organizac
 kdo není Vlastník Organizace, se v něm objevit nesmí, kromě přímého zápisu
 persony do `infra` popsaného výše.
 
-Když Organizaci instaluje Pracovní Prostředí nebo počítač člověka, příkaz
+Při instalaci Organizace v Pracovním Prostředí člověka příkaz
 `lazurio organization install <login>` nejdřív ověří živou roli tohoto
 člověka na GitHubu. Přispěvatel modulu i Správce modulu přeskočí repozitáře
 jen pro Adminy Organizace a role, kterou nejde ověřit, instalaci zastaví
@@ -162,8 +162,8 @@ identifikátor i nasazenou hodnotu, na kterou se mapuje, určuje rozhodnutí 023
 
 Slugy Teamů `builders` a `steward` jsou identifikátory a jména si nechávají;
 role už neoznačují. Volba instalace bere `--role module-contributor`,
-`--role module-maintainer` a v GEN4 i `--role module-reader`; dřívější hodnoty
-`builder`, `steward` a v GEN4 i `reader` fungují už jen jako zastaralé aliasy
+`--role module-maintainer` a `--role module-reader`; dřívější hodnoty
+`builder`, `steward` a `reader` fungují už jen jako zastaralé aliasy
 s varováním.
 
 ## Ochrana `main` a kdo merguje
@@ -281,11 +281,7 @@ samostatná úzká aplikace Lazurio Administration Access s jednorázovým token
 Lazurio for GitHub ani broker přístupy měnit nemohou. Změna, o kterou požádá
 Správce modulu, je žádost, kterou schvaluje Admin Organizace.
 
-V GEN3 spouští počítač Přispěvatele modulu `lazurio organization install <login> --role module-contributor`,
-který odmítne klonovat, když chybí zápis do kořenového repozitáře nebo do
-některého repozitáře Teamu `builders`, a na GitHubu nic nemění (rozhodnutí 0141).
-
 ## Zdroje
 
-- Lazurio: [rejstřík rozhodnutí](https://github.com/Lazurio/LazurioPlatform/blob/fe72f68721e3f9968e8e52cee390af106f4e319c/docs/decision-register.md) (rozhodnutí 0060, 0062, 0093, 0095, 0103, 0141, 0143, 0147, 0148, 0150, 0165, 0169, 0186, 0188, 0218 a 0222, anglicky), [rozhodnutí 0245](https://github.com/Lazurio/LazurioPlatform/blob/25c72bcf6428cdb321d26b8b8d792a526c97c20b/docs/decision-register.md#0245--who-is-who-in-an-organization-its-deployment-repo-holds-the-boundaries-of-trust-and-lazurio-auth-holds-their-use) pro Vlastníka Organizace, Admina Organizace a repozitář `infra` a pro názvy rolí [rozhodnutí 0234](https://github.com/Lazurio/LazurioPlatform/blob/7db84856de0181645884f18893aa9579804c20eb/docs/decision-register.md#0234--the-names-of-access-roles-one-vocabulary-for-every-text-screen-and-agent) s 0231 a 0232 (anglicky), runbooky GEN3 [zavedení Organizace](https://github.com/HumanAndMachines/Lazurio/blob/31028d51893b2f7caa4a723dbe0081b4f17fbada/manual/first-client-organization-rollout.md#L293-L434) a [instalace Organizace](https://github.com/HumanAndMachines/Lazurio/blob/31028d51893b2f7caa4a723dbe0081b4f17fbada/manual/organization-install.md#L131-L275), [pravidla pro agenty](https://github.com/HumanAndMachines/Lazurio/blob/31028d51893b2f7caa4a723dbe0081b4f17fbada/AGENTS.md) Rootu GEN3, [role přístupu ve Folderu](https://github.com/Lazurio/LazurioPlatform/blob/fe72f68721e3f9968e8e52cee390af106f4e319c/src/folder/manual.ts#L1095-L1206) a jeho [pravidlo pro Release](https://github.com/Lazurio/LazurioPlatform/blob/8c11468b8f7d90c91ea3a6c618af4b38563c3a56/src/folder/manual.ts#L691-L694) (anglicky), [rozhodnutí F31](https://github.com/Lazurio/LazurioPlatform/blob/a2927744b5a87113425f93f5e1517ac97b2f6c06/docs/decisions.md#f31--a-team-environment-publishes-under-the-teams-identity), [gh v Týmovém Prostředí](https://github.com/Lazurio/LazurioPlatform/blob/a2927744b5a87113425f93f5e1517ac97b2f6c06/docs/environment-tools.md#gh-on-a-team-environment) a [broker Lazurio for GitHub](https://github.com/Lazurio/github-app/blob/56975c96615887520dddc20db60a4b647d4d344d/README.md).
+- Lazurio: [rejstřík rozhodnutí](https://github.com/Lazurio/LazurioPlatform/blob/fe72f68721e3f9968e8e52cee390af106f4e319c/docs/decision-register.md) (rozhodnutí 0060, 0062, 0093, 0095, 0103, 0141, 0143, 0147, 0148, 0150, 0165, 0169, 0186, 0188, 0218 a 0222, anglicky), [rozhodnutí 0245](https://github.com/Lazurio/LazurioPlatform/blob/25c72bcf6428cdb321d26b8b8d792a526c97c20b/docs/decision-register.md#0245--who-is-who-in-an-organization-its-deployment-repo-holds-the-boundaries-of-trust-and-lazurio-auth-holds-their-use) pro Vlastníka Organizace, Admina Organizace a repozitář `infra` a pro názvy rolí [rozhodnutí 0234](https://github.com/Lazurio/LazurioPlatform/blob/7db84856de0181645884f18893aa9579804c20eb/docs/decision-register.md#0234--the-names-of-access-roles-one-vocabulary-for-every-text-screen-and-agent) s 0231 a 0232 (anglicky), [standard kořenového repozitáře Organizace](https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/docs/organization-root-standard.md), [role přístupu ve Folderu](https://github.com/Lazurio/LazurioPlatform/blob/fe72f68721e3f9968e8e52cee390af106f4e319c/src/folder/manual.ts#L1095-L1206) a jeho [pravidlo pro Release](https://github.com/Lazurio/LazurioPlatform/blob/8c11468b8f7d90c91ea3a6c618af4b38563c3a56/src/folder/manual.ts#L691-L694) (anglicky), [rozhodnutí F31](https://github.com/Lazurio/LazurioPlatform/blob/a2927744b5a87113425f93f5e1517ac97b2f6c06/docs/decisions.md#f31--a-team-environment-publishes-under-the-teams-identity), [gh v Týmovém Prostředí](https://github.com/Lazurio/LazurioPlatform/blob/a2927744b5a87113425f93f5e1517ac97b2f6c06/docs/environment-tools.md#gh-on-a-team-environment) a [broker Lazurio for GitHub](https://github.com/Lazurio/github-app/blob/56975c96615887520dddc20db60a4b647d4d344d/README.md).
 - GitHub, přečteno 1. 11. 2026 a znovu 17. 11. 2026: [role v organizaci](https://docs.github.com/en/organizations/managing-peoples-access-to-your-organization-with-roles/roles-in-an-organization), [výchozí oprávnění](https://docs.github.com/en/organizations/managing-user-access-to-your-organizations-repositories/managing-repository-roles/setting-base-permissions-for-an-organization), [instalace GitHub App](https://docs.github.com/en/apps/using-github-apps/installing-a-github-app-from-a-third-party), [chráněné větve](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches), [rulesety](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets), [code owneři](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners), [collaboratoři repozitáře](https://docs.github.com/en/rest/collaborators/collaborators) a [Draft pull requesty podle plánu](https://docs.github.com/en/rest/pulls/pulls).

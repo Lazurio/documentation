@@ -4,14 +4,12 @@ description: "What Lazurio needs from a Microsoft 365 tenant, what IT decides, t
 stableId: lazurio-doc-microsoft-365
 locale: en
 summary: "One single-tenant Entra app with delegated Graph permissions and no secret: what IT approves, the Organization Admin's steps, Conditional Access, audit and revocation."
-updatedAt: "2026-12-28"
+updatedAt: "2026-12-29"
 reviewedAt: "2026-11-01"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
-  - lazurio-microsoft-365-company-app
-  - lazurio-microsoft-365-for-it
   - lazurio-platform-microsoft-365-company-app
   - lazurio-platform-decision-f45
   - lazurio-platform-release-v0-1-9
@@ -128,7 +126,7 @@ By default the app does not have `Mail.Send`: sending mail stays off until the
 Organization turns on `send_mail` and adds `Mail.Send` with admin consent; an
 agent then sends only a draft already in the signed-in user's own mailbox.
 The app does not request `MailboxSettings.ReadWrite` or shared-mailbox
-permissions (`.Shared`). Lazurio's runbook (since 10 December 2026) adds
+permissions (`.Shared`). The [company app specification](https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/docs/integrations.md#the-microsoft-365-company-app) includes
 Teams for reading only: teams, channels, chats and their messages and meeting
 transcripts (`Team.ReadBasic.All`, `Channel.ReadBasic.All`,
 `ChannelMessage.Read.All`, `Chat.Read`, `OnlineMeetings.Read`,
@@ -329,10 +327,6 @@ admin consent the label changes nothing.
   Environment they stay on Composio. See
   [connecting an Environment to apps](/en/environment-app-connections/).
 
-In GEN3, the Lazurio Root on a person's computer, there is no company app card;
-the GEN3 runbook connects an account through Executor only on the user's
-explicit instruction, against the same app registration.
-
 ## Sources
 
 Microsoft Learn pages were read on 1 November 2026 and again on 17 November
@@ -341,4 +335,4 @@ Microsoft Learn pages were read on 1 November 2026 and again on 17 November
 - Microsoft: [permissions and consent](https://learn.microsoft.com/en-us/entra/identity-platform/permissions-consent-overview), [Graph permissions reference](https://learn.microsoft.com/en-us/graph/permissions-reference), [app consent policies](https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/manage-app-consent-policies), [tenant-wide admin consent](https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/grant-admin-consent), [assigning users and groups](https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/assign-user-or-group-access-portal), [who can register apps](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/delegate-app-roles), [registering an app](https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-register-app), [adding a redirect URI](https://learn.microsoft.com/en-us/entra/identity-platform/how-to-add-redirect-uri), [enterprise application properties](https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/application-properties), [redirect URI rules](https://learn.microsoft.com/en-us/entra/identity-platform/reply-url), [public client flows](https://learn.microsoft.com/en-us/entra/identity-platform/scenario-desktop-app-configuration), [authorization code flow](https://learn.microsoft.com/en-us/entra/identity-platform/v2-oauth2-auth-code-flow).
 - Microsoft: [access tokens](https://learn.microsoft.com/en-us/entra/identity-platform/access-tokens), [refresh tokens](https://learn.microsoft.com/en-us/entra/identity-platform/refresh-tokens), [revoking user access](https://learn.microsoft.com/en-us/entra/identity/users/users-revoke-access), [`revokeSignInSessions`](https://learn.microsoft.com/en-us/graph/api/user-revokesigninsessions), [sign-in frequency](https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-session-lifetime), [error codes](https://learn.microsoft.com/en-us/entra/identity-platform/reference-error-codes), [non-interactive sign-ins](https://learn.microsoft.com/en-us/entra/identity/monitoring-health/concept-noninteractive-sign-ins), [Purview auditing](https://learn.microsoft.com/en-us/purview/audit-solutions-overview), [publisher verification](https://learn.microsoft.com/en-us/entra/identity-platform/publisher-verification-overview).
 - Microsoft: [creating events](https://learn.microsoft.com/en-us/graph/api/user-post-events), [cancelling events](https://learn.microsoft.com/en-us/graph/api/event-cancel), [sharing links](https://learn.microsoft.com/en-us/graph/api/driveitem-createlink), [inviting people to a file](https://learn.microsoft.com/en-us/graph/api/driveitem-invite), [Work IQ overview](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/work-iq/) and [Work IQ permissions](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/work-iq/permissions).
-- Lazurio: the GEN3 [Microsoft 365 runbook](https://github.com/HumanAndMachines/Lazurio/blob/66e437f7e563574ea35b79dd1bdd193fd0f6b4b6/manual/integrations/microsoft-365.md) and the [page for IT](https://github.com/HumanAndMachines/Lazurio/blob/66e437f7e563574ea35b79dd1bdd193fd0f6b4b6/manual/integrations/microsoft-365-for-it.md) (both in Czech), Lazurio Platform's [Organization contract](https://github.com/Lazurio/LazurioPlatform/blob/8c11468b8f7d90c91ea3a6c618af4b38563c3a56/docs/organization-contract.md#organization-settings) for the setting's shape and readers first, its [company app](https://github.com/Lazurio/LazurioPlatform/blob/8c11468b8f7d90c91ea3a6c618af4b38563c3a56/docs/integrations.md#the-microsoft-365-company-app) and [decision F45](https://github.com/Lazurio/LazurioPlatform/blob/a2927744b5a87113425f93f5e1517ac97b2f6c06/docs/decisions.md#f45--organization-settings-reach-the-environment-asked-through-its-relay-recorded-in-the-folder-reported-back), the [test on Lazurio's test tenant](https://github.com/Lazurio/LazurioPlatform/blob/8c11468b8f7d90c91ea3a6c618af4b38563c3a56/docs/decisions.md#f42--integrace-one-catalog-for-the-environment-one-path-per-app-executors-api-behind-the-launchpad) in decision F42 (addendum (c), point 10) with issues [596](https://github.com/Lazurio/LazurioPlatform/issues/596#issuecomment-6344936802) and [598](https://github.com/Lazurio/LazurioPlatform/issues/598), and the [decision register](https://github.com/Lazurio/LazurioPlatform/blob/fe72f68721e3f9968e8e52cee390af106f4e319c/docs/decision-register.md) (decisions 0162, 0172 and 0194).
+- Lazurio: Lazurio Platform’s [Organization contract](https://github.com/Lazurio/LazurioPlatform/blob/8c11468b8f7d90c91ea3a6c618af4b38563c3a56/docs/organization-contract.md#organization-settings) for the setting's shape and readers first, its [company app](https://github.com/Lazurio/LazurioPlatform/blob/8c11468b8f7d90c91ea3a6c618af4b38563c3a56/docs/integrations.md#the-microsoft-365-company-app) and [decision F45](https://github.com/Lazurio/LazurioPlatform/blob/a2927744b5a87113425f93f5e1517ac97b2f6c06/docs/decisions.md#f45--organization-settings-reach-the-environment-asked-through-its-relay-recorded-in-the-folder-reported-back), the [test on Lazurio's test tenant](https://github.com/Lazurio/LazurioPlatform/blob/8c11468b8f7d90c91ea3a6c618af4b38563c3a56/docs/decisions.md#f42--integrace-one-catalog-for-the-environment-one-path-per-app-executors-api-behind-the-launchpad) in decision F42 (addendum (c), point 10) with issues [596](https://github.com/Lazurio/LazurioPlatform/issues/596#issuecomment-6344936802) and [598](https://github.com/Lazurio/LazurioPlatform/issues/598), and the [decision register](https://github.com/Lazurio/LazurioPlatform/blob/fe72f68721e3f9968e8e52cee390af106f4e319c/docs/decision-register.md) (decisions 0162, 0172 and 0194).

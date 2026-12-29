@@ -4,16 +4,17 @@ description: "Kdo zadává práci, jak agent připraví návrh a kdo schvaluje z
 stableId: lazurio-doc-how-it-works
 locale: cs
 summary: "Kdo zadává práci, jak agent připraví návrh a kdo schvaluje zveřejnění."
-updatedAt: "2026-12-02"
+updatedAt: "2026-12-29"
 reviewedAt: "2026-11-05"
 reviewOwner: Matej Suchanek
 sourceRefs:
   - lazurio-platform-readme-release
   - lazurio-user-roles-current
   - lazurio-onboarding-decision-register
-  - lazurio-readme
   - lazurio-architecture
   - lazurio-collaboration-model
+  - lazurio-environment-0266
+  - lazurio-decision-register-gen4
 audience:
   - it-admin
   - decision-maker
@@ -26,15 +27,11 @@ výsledek. Agent může připravit dokument, změnu aplikace nebo jinou práci.
 Zveřejnění či nasazení pak schvaluje ten, kdo k tomu má oprávnění.
 Agent si tuto pravomoc nemůže udělit sám.
 
-Model v odkazované revizi popisuje [architektura Lazuria](https://github.com/HumanAndMachines/Lazurio/blob/3c5bda5d54c5556a0e54f3c339d988aa911fda60/ARCHITECTURE.md)
-a [pravidla spolupráce s Agenty](https://github.com/HumanAndMachines/Lazurio/blob/3c5bda5d54c5556a0e54f3c339d988aa911fda60/AGENTS.md).
-
-Uživatel, Buddy a Task Agent níže odpovídají současnému názvosloví uživatele
-a agentů; Organizace, Workspace modul a Personalspace dál popisují starší model
-zdrojů. Aktuální názvy Prostředí a Aplikací najdete ve
-[slovníčku](/cs/guide/glossary/). Co je modul dnes, vysvětluje
-stránka [Moduly](/cs/guide/modules/) a jak do sebe části zapadají, stránka
-[Architektura](/cs/architecture/).
+Organizace určuje, které nástroje a účty mohou agenti v Prostředí použít.
+Nástroj může umožnit i nevratné kroky. Má-li agent zprávu jen připravit,
+odeberte možnost odesílání celému Prostředí a odeslání svěřte člověku.
+Pokyny určují, kdy žádat o souhlas. Přístup odebrat nemohou.
+Viz [Architektura](/cs/architecture/).
 
 ## Kdo co dělá
 
@@ -51,21 +48,18 @@ oprávněních a v mandátech, které mu dá; sám není dalším uživatelem.
 uživatele a nemá vlastní oprávnění. Umí navrhnout a připravit práci; prompt z
 něj administrátora neudělá.
 
-**Organizace** je hranice repozitářů a přístupů jedné firmy. V popsaném modelu
-odpovídá GitHub organizaci a samostatnému kořeni repozitářů. Více Organizací
-může být na jednom zařízení, zařízení je však stále jedna sdílená doména
-důvěry, nikoli sada oddělených operačních prostředí.
+**Organizace** má vlastní repozitáře a pravidla přístupu. Organizace v jednom
+Prostředí sdílejí operační systém a hranici důvěry.
 
-**Workspace modul** je aplikace nebo jasně vymezená pracovní oblast uvnitř
-Organizace. Má vlastní pravidla pro spuštění, testy a nasazení. Lze jej
-samostatně upravovat a vrátit na předchozí verzi.
+**Aplikace** spojuje práci, data a repozitář pro jednu oblast. Samotný přístup
+do Aplikace nedává přístup ke zdrojovému kódu.
 
 **Personalspace** je soukromý prostor jednoho uživatele. Neslouží ke sdílení
 firemních informací ani k obcházení hranic mezi Organizacemi.
 
 ## Od zadání ke zveřejněnému výsledku
 
-1. **Vymezte práci:** určete Organizaci, modul a očekávaný výsledek.
+1. **Vymezte práci:** určete Organizaci, Aplikaci a očekávaný výsledek.
 2. **Ověřte oprávnění:** pracujte se skutečným přístupem uživatele. Textové
    zadání nová práva nevytváří.
 3. **Vyberte kontext:** načtěte jen repozitáře a nástroje potřebné pro úkol.
@@ -97,10 +91,8 @@ samo nic neomezí.
 
 ## Co běží dnes
 
-Lazurio Platform nainstalujete jako vydanou verzi. Jeden program obsahuje
-CLI a Aplikace a vytváří pokyny, které agenti čtou ve složce Lazurio.
-Při práci používáte tuto instalaci a samostatné pracovní kopie Organizace
-a modulů. Podrobnosti najdete v [nasazení a provozu](/cs/deployment-operations/).
+Lazurio a agenti běží v Prostředí. Instalaci popisuje [Nasazení a provoz](/cs/deployment-operations/),
+připojení najdete na stránce [Telefon a počítač](/cs/guide/phone-and-computer/).
 
 Vybraný klient AI a poskytovatel modelu zpracovávají požadavky podle svých
 podmínek. Hostované služby mají vlastní provozní požadavky. Co ověřit
