@@ -15,6 +15,7 @@ sourceRefs:
   - lazurio-chat-environment-browser
   - lazurio-chat-approvals
   - lazurio-chat-full-access
+  - lazurio-chat-source-control
 audience:
   - builder
   - decision-maker
@@ -55,6 +56,7 @@ později.
 | Nastavení | Klikněte vlevo dole na své jméno. |
 | Uklizené Chaty (**Settled**) | **Vyřízená** dole v seznamu Chatů. Místo **Settle** je teď **Vyřídit**. |
 | Prohlížeč, terminál, soubory projektu a změny v kódu | Tlačítko **Přepnout pravý panel** vpravo nahoře otevře **Novou kartu** s rychlými volbami a pod nimi vaše Aplikace. |
+| Tlačítka Gitu (commit, push, pull request) | Nová verze je neukazuje, dokud si je nezapnete: **Nastavení → Vzhled → Podrobnosti vlákna → Akce Gitu**. Agenti je k práci nepotřebují. |
 | Kolik zbývá z limitu AI | Kroužek vpravo vedle vašeho jména |
 
 ## Co je nové

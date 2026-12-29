@@ -15,6 +15,7 @@ sourceRefs:
   - lazurio-chat-environment-browser
   - lazurio-chat-approvals
   - lazurio-chat-full-access
+  - lazurio-chat-source-control
 audience:
   - builder
   - decision-maker
@@ -55,6 +56,7 @@ the move is repeated later.
 | Settings | Click your name at the bottom left. |
 | Settled threads | **Settled** at the bottom of the list, as today. |
 | The browser, a terminal, project files and code changes | The **Toggle right panel** button at the top right opens a **New tab** with quick choices, and your apps below them. |
+| Git buttons (commit, push, pull request) | Hidden until you turn them on: **Settings → Appearance → Thread details → Git actions**. Agents work without them. |
 | How much of the AI limit is left | The ring beside your name |
 
 ## What is new
