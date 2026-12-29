@@ -4,7 +4,7 @@ description: "Zkontrolujte, co agent uložil, řekněte si o úpravy a rozhodně
 stableId: lazurio-doc-guide-course-review
 locale: cs
 summary: "Zkontrolujte, co agent uložil, řekněte si o úpravy a rozhodněte, kdo změnu publikuje."
-updatedAt: "2026-12-13"
+updatedAt: "2026-12-29"
 reviewedAt: "2026-11-01"
 reviewOwner: Anna Blazickova
 secondReviewOwner: Pablo AI
@@ -16,6 +16,7 @@ sourceRefs:
   - lazurio-onboarding-decision-register
   - github-reviewing-pull-requests
   - github-protected-branches
+  - lazurio-platform-message-approval-f14
 audience:
   - decision-maker
   - builder
@@ -48,9 +49,13 @@ GitHubu.
 **Publikace** je krok, kterým se práce stane těžko vratnou nebo viditelnou
 pro ostatní: merge pull requestu, odeslání e-mailu nebo zprávy, odeslání
 formuláře, platba. Do té doby je práce návrh, který jde ještě změnit nebo
-zahodit. Agent publikuje, jen když mu to dovolíte: volbou **Publikovat vaším
-jménem** v jeho závěrečné otázce, slovem „publikuj“, nebo předem pro úkol či
-celé vlákno. Platí vaše poslední slovo.
+zahodit. Publikaci můžete povolit volbou **Publikovat vaším jménem**
+v závěrečné otázce agenta nebo slovem „publikuj“. Souhlas můžete dát
+i předem pro úkol či celé vlákno. Platí váš poslední pokyn.
+
+**Na zprávy lidem se souhlas předem nevztahuje.** K 29. prosinci 2026
+vám agent před odesláním standardně ukáže adresáta a přesné znění zprávy
+a počká, až toto znění schválíte.
 
 Účet, který změnu sloučí, k tomu musí mít na GitHubu oprávnění a splnit
 pravidla větve. Vlastní změnu schválit nesmíte. Pokud ji nemůžete sloučit

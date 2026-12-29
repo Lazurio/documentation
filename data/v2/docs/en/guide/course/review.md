@@ -4,7 +4,7 @@ description: "Check what an agent saved, ask for changes and decide who publishe
 stableId: lazurio-doc-guide-course-review
 locale: en
 summary: "Check what an agent saved, ask for changes and decide who publishes it."
-updatedAt: "2026-12-13"
+updatedAt: "2026-12-29"
 reviewedAt: "2026-11-01"
 reviewOwner: Anna Blazickova
 secondReviewOwner: Pablo AI
@@ -16,6 +16,7 @@ sourceRefs:
   - lazurio-onboarding-decision-register
   - github-reviewing-pull-requests
   - github-protected-branches
+  - lazurio-platform-message-approval-f14
 audience:
   - decision-maker
   - builder
@@ -49,9 +50,14 @@ GitHub.
 **Publication** is the step that makes work hard to take back or visible to
 others: merging a pull request, sending an email or a message, submitting a
 form, a payment. Until then the work is a draft that can still change or be
-discarded. The agent publishes only when you allow it: when you choose
-**Publish in your name** in its closing question, write "publish", or allow
-it in advance for a task or a whole thread. Your last word applies.
+discarded. You can allow Publication by choosing **Publish in your name**
+in the agent's closing question or by writing "publish". You can also give
+permission in advance for a task or a whole thread. Your latest instruction
+applies.
+
+**Advance permission does not cover messages to people.** As of 29 December
+2026, the agent shows you the recipient and exact wording by default
+and waits for your approval before sending the message.
 
 A merge requires permission for the account that will perform it and
 compliance with the branch rules. You cannot approve your own change.

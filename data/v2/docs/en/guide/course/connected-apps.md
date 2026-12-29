@@ -4,7 +4,7 @@ description: "What an Integration is, who connects it and what agents may do wit
 stableId: lazurio-doc-guide-course-connected-apps
 locale: en
 summary: "What an Integration is, who connects it and what agents may do with your mail or calendar."
-updatedAt: "2026-11-17"
+updatedAt: "2026-12-29"
 reviewedAt: "2026-11-01"
 reviewOwner: Anna Blazickova
 secondReviewOwner: Pablo AI
@@ -14,6 +14,9 @@ sourceRefs:
   - lazurio-platform-folder-agent-rules
   - lazurio-platform-onboarding-decisions
   - lazurio-platform-launchpad-texts
+  - lazurio-decision-0162
+  - lazurio-platform-microsoft-365-company-app
+  - lazurio-platform-message-approval-f14
 audience:
   - decision-maker
   - builder
@@ -32,16 +35,23 @@ Organization allows it.
 
 **You connect apps yourself.** Signing in is your consent, so an agent never
 connects an app on its own; it sends you a link to the app's card instead.
-Once an app is connected, every agent and bot of this Environment can read,
-write and delete there until you narrow it.
+
+**What agents can access.** For most apps, agents and bots in this
+Environment get access to the whole app within the permissions of the
+connected account. If the account can change and delete data, agents
+usually can too.
+
+As of 29 December 2026, the Microsoft 365 company connection gives agents
+read-only access to Teams. Your Organization can leave sending disabled
+for Outlook. Agents can then use this connection to draft emails but not
+to send them.
 
 **Being able to write is not consent to publish.** Sending an email or a
 message, inviting people to a meeting or submitting a form is Publication.
-An agent prepares such a step, for example as a draft in your mailbox, and
-finishes it only when you allow it. "Reply to that email" asks for a draft,
-not for sending. Today this is a rule that agents follow; no Lazurio mechanism
-blocks a write through a connected app
-([Connecting an Environment to apps](/en/environment-app-connections/)).
+"Reply to that email" asks for a draft. Even when sending is enabled, the
+agent's default rule is to show you the recipient and exact wording and
+wait for your approval. See
+[Writes and Publication](/en/environment-app-connections/#writes-and-publication).
 
 Never paste passwords, tokens or verification codes into a chat. If the
 Environment has a vault and an agent needs a password or a key, it asks for
