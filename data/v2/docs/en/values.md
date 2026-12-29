@@ -97,5 +97,3 @@ As of 29 December 2026:
   cannot work on your computer through Lazurio App yet. Some other apps, such as
   ChatGPT, can run an agent directly on your computer. We want to end that way of
   working with Lazurio.
-- **Public code (principle 10).** The code of sign-in, server management and the
-  Organization overview is not public.

@@ -95,5 +95,3 @@ Stav k 29. prosinci 2026:
   vašem počítači přes Lazurio App pracovat nemohou. Některé jiné aplikace,
   třeba ChatGPT, umějí spustit agenta přímo na vašem počítači. Tento způsob práce
   s Lazuriem chceme ukončit.
-- **Veřejný kód (zásada 10).** Kód přihlašování, správy serverů a Přehledu
-  Organizace veřejný není.
