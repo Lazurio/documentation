@@ -1263,6 +1263,16 @@
       "reviewDueAt": "2027-01-19"
     },
     {
+      "id": "lazurio-platform-message-approval-f14",
+      "title": "Decision F14 on approving messages to people and the limits of advance consent",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/38771ef69336d4cbb2f28374e9c920e4b82c7fd5/docs/decisions.md#L2606-L2654",
+      "reviewOwner": "Pablo AI",
+      "reviewedAt": "2026-12-29",
+      "reviewDueAt": "2027-01-28"
+    },
+    {
       "id": "lazurio-platform-folder-agent-rules",
       "title": "LazurioPlatform Folder generator on main (19 December 2026): the agent instructions (AGENTS.md) on worktrees, Draft pull requests, Publication only with the user's consent, the question tool, Files links and Integrations",
       "publisher": "Lazurio",

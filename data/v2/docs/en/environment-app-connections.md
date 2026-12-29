@@ -35,6 +35,8 @@ sourceRefs:
   - composio-pricing
   - composio-pricing-for-you
   - lazurio-environment-0266
+  - lazurio-platform-microsoft-365-company-app
+  - lazurio-platform-message-approval-f14
 audience:
   - builder
   - it-admin
@@ -44,8 +46,8 @@ audience:
 
 You decide which external apps your Environment reaches. Agents in that
 Environment act wherever the sign-ins in that Environment reach. An Organization can
-switch Composio off for its Environments; beyond that, Lazurio enforces nothing
-centrally. Before you connect the first app, read
+switch Composio off for its Environments and leave mail sending off in its
+Microsoft 365 company connection. Before you connect the first app, read
 [what you accept](#what-you-accept-before-the-first-connection) and check
 [what is available today](#what-is-available-today).
 
@@ -337,21 +339,27 @@ user connects an Environment.
 
 ## Writes and Publication
 
-A connected app is available to agents in full, including writing and deleting,
-until you narrow it. A capability to write is not consent to publish. An agent
-makes an externally visible write, such as sending an email or changing a shared
-calendar, only on your instruction. Full access inside the Environment does not
-change this.
+For most apps, agents have full access within the permissions of the
+connected account, often including writes and deletions. As of 29 December
+2026, the Microsoft 365 company connection gives agents read-only access to Teams.
 
-Today this is a working rule that agents follow. Lazurio does not block a write
-through a connected app. Executor can pause a call for approval, but the agent
-itself resumes it, under the same rule. Whether Composio's own filters hold on
-every path is an [open question](https://github.com/Lazurio/LazurioPlatform/issues/39).
+Being able to write is not consent to publish. Agents make changes visible
+to others, such as updating a shared calendar, only on your instruction.
+This rule applies even with full access. Agents follow it, but Lazurio does
+not automatically block a write through a connected app if your approval
+is missing. The Microsoft 365 limits described in this section apply
+regardless of your approval.
+
+Executor can pause a call for approval, but the agent itself resumes it
+under the same rule. Whether Composio's own filters hold on every path is
+an [open question](https://github.com/Lazurio/LazurioPlatform/issues/39).
+
 The Microsoft 365 company app sends mail only where the Organization turns
 sending on (`send_mail` in its Microsoft 365 setting, with the tenant admin's
-consent to `Mail.Send`). Even then the agent prepares the mail as a draft, shows
-it to you and sends exactly that draft only after your consent to send. Where
-sending is off, the agent can prepare a draft but cannot send it.
+consent to `Mail.Send`). Even then, by default the agent shows you the
+recipient and exact wording of the draft and sends only what you approve.
+With sending off, agents can use this connection to draft emails but not
+to send them.
 
 ## What you accept before the first connection
 
