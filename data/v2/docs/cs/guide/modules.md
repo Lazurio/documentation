@@ -4,7 +4,7 @@ description: "Co je modul, kde ho najdete, jak vzniká, kdo ho dostane a kde le�
 stableId: lazurio-doc-guide-modules
 locale: cs
 summary: "Co je modul, kde ho najdete, jak vzniká, kdo ho dostane a kde leží jeho data."
-updatedAt: "2026-11-17"
+updatedAt: "2026-12-17"
 reviewedAt: "2026-11-05"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
@@ -26,6 +26,11 @@ sourceRefs:
   - lazurio-platform-register-modules
   - lazurio-platform-folder-manual
   - lazurio-decision-0234-role-names
+  - lazurio-platform-apps-tile
+  - lazurio-platform-module-data-mounts
+  - lazurio-platform-preview-data
+  - lazurio-module-kit-data-writer
+  - lazurio-platform-module-save
 audience:
   - decision-maker
   - builder
@@ -73,9 +78,12 @@ pracují.
 
 ## Kde modul najdete
 
-Otevřete **Aplikace**. V části **Workspace** vidíte každý modul své Organizace, ke
-kterému se vaše Prostředí dostane, a to každý jednou. Dlaždice otevře aplikaci
-modulu v prohlížeči; samotná aplikace běží ve vašem Prostředí.
+Otevřete **Apps**. V části **Workspace** najdete moduly, ke kterým má vaše
+Prostředí přístup. Pokud máte přístup k vydané aplikaci Organizace (PROD),
+dlaždice ji otevře. Jinak může otevřít aplikaci z vašeho Prostředí.
+
+I ve STAGING a DEV můžete změnit skutečná data. Jak poznat jednotlivé verze,
+vysvětluje stránka [Verze aplikace: DEV, STAGING a PROD](/cs/guide/app-versions/).
 
 Když Kolega zmíní modul, který nevidíte, možná k němu nemáte přístup. Zeptejte
 se Admina Organizace.
