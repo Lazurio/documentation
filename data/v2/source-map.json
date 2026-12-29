@@ -2047,7 +2047,7 @@
       "title": "The Czech texts of Lazurio Chat (Beta) 0.1.18, each beside its English source text's key",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/lazurio-chat/blob/3f3842e982409785769a91652aeb174213b23123/apps/web/src/i18n/translations/cs.json",
+      "url": "https://github.com/Lazurio/lazurio-chat/blob/d080b1355f79292a122448c87436e3d05e017b31/apps/web/src/i18n/translations/cs.json",
       "reviewOwner": "Matej Suchanek",
       "reviewedAt": "2026-12-29",
       "reviewDueAt": "2027-01-28"

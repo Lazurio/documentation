@@ -54,9 +54,9 @@ později.
 | Aplikace, Soubory a Napojení | Vlevo pod hledáním. Otevřou se přímo v Chatu a rozepsaná zpráva vás počká. |
 | Automatizace | Vlevo pod Napojením, jen tam, kde ve vašem Prostředí běží. Otevřou se na vlastní stránce. |
 | Nastavení | Klikněte vlevo dole na své jméno. |
-| Uklizené Chaty (**Settled**) | **Vyřízená** dole v seznamu Chatů. Místo **Settle** je teď **Vyřídit**. |
+| Uklizené Chaty (**Settled**) | **Vyřízené** dole v seznamu Chatů. Místo **Settle** je teď **Vyřídit**. |
 | Prohlížeč, terminál, soubory projektu a změny v kódu | Tlačítko **Přepnout pravý panel** vpravo nahoře otevře **Novou kartu** s rychlými volbami a pod nimi vaše Aplikace. |
-| Tlačítka Gitu (commit, push, pull request) | Nová verze je neukazuje, dokud si je nezapnete: **Nastavení → Vzhled → Podrobnosti vlákna → Akce Gitu**. Agenti je k práci nepotřebují. |
+| Tlačítka Gitu (commit, push, pull request) | Nová verze je neukazuje, dokud si je nezapnete: **Nastavení → Vzhled → Podrobnosti Chatu → Akce Gitu**. Agenti je k práci nepotřebují. |
 | Kolik zbývá z limitu AI | Kroužek vpravo vedle vašeho jména |
 
 ## Co je nové
