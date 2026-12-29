@@ -17,6 +17,7 @@ sourceRefs:
   - lazurio-decision-0162
   - lazurio-platform-microsoft-365-company-app
   - lazurio-platform-message-approval-f14
+  - lazurio-environment-0266
 audience:
   - decision-maker
   - builder
@@ -49,8 +50,9 @@ to send them.
 **Being able to write is not consent to publish.** Sending an email or a
 message, inviting people to a meeting or submitting a form is Publication.
 "Reply to that email" asks for a draft. Even when sending is enabled, the
-agent's default rule is to show you the recipient and exact wording and
-wait for your approval. See
+agent normally shows you the recipient and exact wording and waits for
+your approval. Agents follow this rule, but Lazurio does not automatically
+block unapproved messages. See
 [Writes and Publication](/en/environment-app-connections/#writes-and-publication).
 
 Never paste passwords, tokens or verification codes into a chat. If the

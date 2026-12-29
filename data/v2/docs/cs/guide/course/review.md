@@ -17,6 +17,7 @@ sourceRefs:
   - github-reviewing-pull-requests
   - github-protected-branches
   - lazurio-platform-message-approval-f14
+  - lazurio-environment-0266
 audience:
   - decision-maker
   - builder
@@ -55,7 +56,8 @@ i předem pro úkol či celé vlákno. Platí váš poslední pokyn.
 
 **Na zprávy lidem se souhlas předem nevztahuje.** K 29. prosinci 2026
 vám agent před odesláním standardně ukáže adresáta a přesné znění zprávy
-a počká, až toto znění schválíte.
+a počká, až toto znění schválíte. Agenti se tímto pravidlem řídí, ale
+Lazurio ho technicky nevynucuje.
 
 Účet, který změnu sloučí, k tomu musí mít na GitHubu oprávnění a splnit
 pravidla větve. Vlastní změnu schválit nesmíte. Pokud ji nemůžete sloučit

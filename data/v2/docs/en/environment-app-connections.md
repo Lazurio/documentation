@@ -345,10 +345,14 @@ connected account, often including writes and deletions. As of 29 December
 
 Being able to write is not consent to publish. Agents make changes visible
 to others, such as updating a shared calendar, only on your instruction.
-This rule applies even with full access. Executor can pause a call for
-approval, but the agent itself resumes it under the same rule.
-Whether Composio's own filters hold on
-every path is an [open question](https://github.com/Lazurio/LazurioPlatform/issues/39).
+This rule applies even with full access. Agents follow it, but Lazurio does
+not automatically block a write through a connected app if your approval
+is missing. The Microsoft 365 limits described in this section apply
+regardless of your approval.
+
+Executor can pause a call for approval, but the agent itself resumes it
+under the same rule. Whether Composio's own filters hold on every path is
+an [open question](https://github.com/Lazurio/LazurioPlatform/issues/39).
 
 The Microsoft 365 company app sends mail only where the Organization turns
 sending on (`send_mail` in its Microsoft 365 setting, with the tenant admin's

@@ -17,6 +17,7 @@ sourceRefs:
   - github-reviewing-pull-requests
   - github-protected-branches
   - lazurio-platform-message-approval-f14
+  - lazurio-environment-0266
 audience:
   - decision-maker
   - builder
@@ -57,7 +58,8 @@ applies.
 
 **Advance permission does not cover messages to people.** As of 29 December
 2026, the agent shows you the recipient and exact wording by default
-and waits for your approval before sending the message.
+and waits for your approval before sending the message. Agents follow
+this rule, but Lazurio does not automatically block unapproved messages.
 
 A merge requires permission for the account that will perform it and
 compliance with the branch rules. You cannot approve your own change.

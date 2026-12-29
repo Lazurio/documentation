@@ -337,10 +337,14 @@ napojení Teams ve firemním Microsoftu 365 jen čtení.
 
 Možnost zapisovat není souhlas s Publikací. Změnu, kterou uvidí ostatní,
 třeba úpravu sdíleného kalendáře, agent provede jen na váš pokyn.
-Toto pravidlo platí i při plném přístupu. Executor umí volání pozastavit
-ke schválení, ale znovu ho spustí sám agent podle stejného pravidla.
-Zda vlastní filtry Composia platí na
-všech cestách, je [otevřená otázka](https://github.com/Lazurio/LazurioPlatform/issues/39).
+Toto pravidlo platí i při plném přístupu. Agenti se jím řídí, ale Lazurio
+zápis přes připojenou aplikaci technicky nezablokuje, když váš souhlas
+chybí. Omezení firemního Microsoftu 365 popsaná v tomto oddílu platí
+nezávisle na vašem souhlasu.
+
+Executor umí volání pozastavit ke schválení, ale znovu ho spustí sám agent
+podle stejného pravidla. Zda vlastní filtry Composia platí na všech cestách,
+je [otevřená otázka](https://github.com/Lazurio/LazurioPlatform/issues/39).
 
 Přes napojení firemního Microsoftu 365 může agent odeslat poštu, jen když
 Organizace odesílání zapne (`send_mail`) a správce tenantu schválí oprávnění

@@ -17,6 +17,7 @@ sourceRefs:
   - lazurio-decision-0162
   - lazurio-platform-microsoft-365-company-app
   - lazurio-platform-message-approval-f14
+  - lazurio-environment-0266
 audience:
   - decision-maker
   - builder
@@ -48,7 +49,8 @@ vypnuté. Agent pak přes toto napojení připraví koncept, ale neodešle ho.
 zprávy, pozvánka na schůzku nebo odeslání formuláře je Publikace.
 „Odpověz na ten e-mail“ znamená připravit koncept. I když je odesílání
 povolené, agent vám standardně ukáže adresáta a přesné znění a počká
-na schválení. Podrobnosti najdete v části
+na schválení. Agenti se tímto pravidlem řídí, ale Lazurio ho technicky
+nevynucuje. Podrobnosti najdete v části
 [Zápisy a Publikace](/cs/environment-app-connections/#zápisy-a-publikace).
 
 Hesla, tokeny ani ověřovací kódy nikdy nevkládejte do chatu. Když má
