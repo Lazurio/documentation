@@ -51,6 +51,7 @@ the move is repeated later.
 | --- | --- |
 | Start a thread | **New Chat** at the top left |
 | Apps, Files and Integrations | On the left below search. They open inside Chat and your unfinished message waits for you. |
+| Automate | On the left below Integrations, only where it runs in your Environment. It opens on its own page. |
 | Settings | Click your name at the bottom left. |
 | Settled threads | **Settled** at the bottom of the list, as today. |
 | The browser, a terminal, project files and code changes | The **Toggle right panel** button at the top right opens a **New tab** with quick choices, and your apps below them. |

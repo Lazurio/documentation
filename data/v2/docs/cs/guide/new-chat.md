@@ -51,6 +51,7 @@ později.
 | --- | --- |
 | Založit vlákno | **Nový Chat** vlevo nahoře |
 | Aplikace, Soubory a Napojení | Vlevo pod hledáním. Otevřou se přímo v Chatu a rozepsaná zpráva vás počká. |
+| Automatizace | Vlevo pod Napojením, jen tam, kde ve vašem Prostředí běží. Otevřou se na vlastní stránce. |
 | Nastavení | Klikněte vlevo dole na své jméno. |
 | Uklizené Chaty (**Settled**) | **Vyřízená** dole v seznamu Chatů. Místo **Settle** je teď **Vyřídit**. |
 | Prohlížeč, terminál, soubory projektu a změny v kódu | Tlačítko **Přepnout pravý panel** vpravo nahoře otevře **Novou kartu** s rychlými volbami a pod nimi vaše Aplikace. |
