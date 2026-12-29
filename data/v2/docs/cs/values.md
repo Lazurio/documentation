@@ -87,8 +87,8 @@ dostane i ten, kdo spravuje server pod ním.
 Stav k 29. prosinci 2026:
 
 - **Připojené aplikace (zásady 2 a 3).** V napojení firemního Microsoftu 365 jde
-  odesílání pošty nepovolit. Jiné aplikace dostane agent celé, nebo vůbec. Volba
-  „jen číst, jen koncepty, vše“ u nich zatím chybí.
+  odesílání pošty nepovolit. Většinu ostatních aplikací dostane agent celou, nebo
+  vůbec. Volba „jen číst, jen koncepty, vše“ u nich zatím chybí.
 - **Lazurio App (zásada 5).** Vychází pro macOS a Windows. Verzi pro iPhone,
   iPad a Android připravujeme, pro Linux zatím nevychází.
 - **Práce na vašem počítači (zásada 5).** Agenti z Osobního Prostředí zatím na

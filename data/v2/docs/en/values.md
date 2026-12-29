@@ -88,7 +88,7 @@ As of 29 December 2026:
 
 - **Connected apps (principles 2 and 3).** The connection to a company's
   Microsoft 365 can be set up without the right to send mail. An agent gets
-  other apps whole or not at all. The choice "read only, drafts only,
+  most other apps whole or not at all. The choice "read only, drafts only,
   everything" is still missing there.
 - **Lazurio App (principle 5).** It is released for macOS and Windows. The
   version for iPhone, iPad and Android is in preparation, and there is no release
