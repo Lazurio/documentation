@@ -293,7 +293,7 @@ chtít širší přístup: jestli je zdroj v tomto Prostředí připojený, ve k
 agent hledal a jestli tento účet soubor otevře. Agent dosáhne jen tam, kam
 dosáhne připojený účet.
 
-| Co vidíte na kartě aplikace v Apps → Integrace | Co to znamená | Co udělat |
+| Co vidíte na kartě aplikace v Aplikace → Napojení | Co to znamená | Co udělat |
 | --- | --- | --- |
 | **Připojit** a žádný účet | Zdroj v tomto Prostředí připojený není. | Připojte ho účtem, ve kterém soubor je. |
 | **Přihlášení vypršelo** nebo **Dokončete připojení v prohlížeči, nebo účet odpojte** | Připojení přestalo fungovat nebo se nedokončilo. | Zvolte **Přihlásit znovu**, nebo připojení dokončete. |
