@@ -35,6 +35,8 @@ sourceRefs:
   - composio-pricing
   - composio-pricing-for-you
   - lazurio-environment-0266
+  - lazurio-platform-microsoft-365-company-app
+  - lazurio-platform-message-approval-f14
 audience:
   - builder
   - it-admin
@@ -44,8 +46,9 @@ audience:
 
 Vy rozhodujete, ke kterým aplikacím se vaše Prostředí připojí. Agenti v něm
 jednají všude, kam sahají přihlášení v tomto Prostředí. Organizace může pro svá
-Prostředí vypnout Composio; nic dalšího Lazurio centrálně nevynucuje. Před
-prvním připojením si přečtěte [podmínky a rizika](#co-přijímáte-před-prvním-připojením)
+Prostředí vypnout Composio a ve firemním Microsoftu 365 nechat odesílání
+pošty vypnuté. Před prvním připojením si přečtěte
+[podmínky a rizika](#co-přijímáte-před-prvním-připojením)
 a ověřte [stav popsaných funkcí](#co-je-dostupné-dnes).
 
 Každou službu připojte v **Prostředí**, kde ji agenti potřebují. Je to virtuální
@@ -328,20 +331,26 @@ Prostředí připojuje.
 
 ## Zápisy a Publikace
 
-Připojená aplikace je agentům dostupná celá, včetně zápisu a mazání, dokud ji
-neomezíte. Možnost zapisovat není souhlas s publikací. Navenek viditelný zápis,
-třeba odeslání e-mailu nebo změnu sdíleného kalendáře, agent udělá jen na váš
-pokyn. Plný přístup uvnitř Prostředí na tom nic nemění.
+Většinu aplikací mohou agenti používat v plném rozsahu práv připojeného
+účtu, často včetně zápisu a mazání. K 29. prosinci 2026 nabízí
+napojení Teams ve firemním Microsoftu 365 jen čtení.
 
-Dnes je to pracovní pravidlo, které agenti dodržují. Lazurio zápis přes připojenou
-aplikaci neblokuje. Executor umí volání pozastavit ke schválení, ale znovu ho
-spustí sám agent, podle stejného pravidla. Zda vlastní filtry Composia platí na
-všech cestách, je [otevřená otázka](https://github.com/Lazurio/LazurioPlatform/issues/39).
-Firemní aplikace Microsoft 365 odesílá poštu jen tam, kde Organizace odesílání
-zapne (`send_mail` v jejím nastavení Microsoftu 365, se souhlasem správce tenantu
-s oprávněním `Mail.Send`). I pak agent připraví e-mail jako koncept, ukáže vám ho
-a odešle právě tento koncept až po vašem souhlasu s odesláním. Kde odesílání
-zapnuté není, agent koncept připraví, ale neodešle.
+Možnost zapisovat není souhlas s Publikací. Změnu, kterou uvidí ostatní,
+třeba úpravu sdíleného kalendáře, agent provede jen na váš pokyn.
+Toto pravidlo platí i při plném přístupu. Agenti se jím řídí, ale Lazurio
+zápis přes připojenou aplikaci technicky nezablokuje, když váš souhlas
+chybí. Omezení firemního Microsoftu 365 popsaná v tomto oddílu platí
+nezávisle na vašem souhlasu.
+
+Executor umí volání pozastavit ke schválení, ale znovu ho spustí sám agent
+podle stejného pravidla. Zda vlastní filtry Composia platí na všech cestách,
+je [otevřená otázka](https://github.com/Lazurio/LazurioPlatform/issues/39).
+
+Přes napojení firemního Microsoftu 365 může agent odeslat poštu, jen když
+Organizace odesílání zapne (`send_mail`) a správce tenantu schválí oprávnění
+`Mail.Send`. I pak vám agent standardně ukáže adresáta a přesné znění
+konceptu a odešle jen to, co schválíte. Když je odesílání vypnuté, agent
+přes toto napojení koncept připraví, ale neodešle.
 
 ## Co přijímáte před prvním připojením
 
