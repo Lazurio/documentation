@@ -4,7 +4,7 @@ description: "Jak vybrat propojení, schválit oprávnění a později přístup
 stableId: lazurio-doc-environment-app-connections
 locale: cs
 summary: "Jak vybrat propojení, schválit oprávnění a později přístup odvolat."
-updatedAt: "2026-12-13"
+updatedAt: "2026-12-29"
 reviewedAt: "2026-11-06"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
@@ -22,6 +22,7 @@ sourceRefs:
   - lazurio-platform-release-v0-1-7
   - lazurio-platform-release-v0-1-8-rc-35
   - lazurio-platform-release-v0-1-22
+  - lazurio-platform-integrations-states-v0-1-41
   - lazurio-platform-release-v0-1-9
   - lazurio-platform-tools-screen-review
   - lazurio-platform-composio-write-gate-question
@@ -284,6 +285,35 @@ patří celému Prostředí. Může je používat každý člen Teamu i každý 
   kalendář, které smí používat celý Team. Osobní účty připojujte ve svém
   Prostředí. Lazurio na to před přihlášením upozorní a agent se před připojením
   aplikace zeptá, který týmový účet připojit.
+
+## Proč agent nenajde soubor
+
+Když agent napíše, že soubor nenašel, ověřte tři věci dřív, než budete po někom
+chtít širší přístup: jestli je zdroj v tomto Prostředí připojený, ve kterém účtu
+agent hledal a jestli tento účet soubor otevře. Agent dosáhne jen tam, kam
+dosáhne připojený účet.
+
+| Co vidíte na kartě aplikace v Apps → Integrace | Co to znamená | Co udělat |
+| --- | --- | --- |
+| **Připojit** a žádný účet | Zdroj v tomto Prostředí připojený není. | Připojte ho účtem, ve kterém soubor je. |
+| **Přihlášení vypršelo** nebo **Dokončete připojení v prohlížeči, nebo účet odpojte** | Připojení přestalo fungovat nebo se nedokončilo. | Zvolte **Přihlásit znovu**, nebo připojení dokončete. |
+| **Nelze teď ověřit** | Lazurio nepřečetlo stav. Aplikace může být dál připojená. | Zvolte **Zkontrolovat připojení**, ikonu obnovení nahoře na stránce. Aplikaci znovu nepřipojujte. |
+| Několik účtů | Agent mohl hledat v jiném účtu. | Řekněte agentovi, ve kterém účtu soubor je. |
+| Správný účet, připojený | Zdroj i účet jsou v pořádku. | Otevřete soubor přímo v aplikaci stejným účtem. Když ho neotevřete ani tam, požádejte o přístup vlastníka souboru. |
+
+**Příklad.** Agent nenajde nabídku v SharePointu. Zeptejte se ho: „Ve které
+aplikaci a ve kterém účtu jsi hledal? Nic dalšího neotevírej ani neměň. Když
+jsi připojení nemohl ověřit, řekni to.“ Když odpoví, že SharePoint připojený
+není, otevřete jeho kartu. Když hledal jen v Outlooku nebo v jiném účtu,
+řekněte mu správný. Když je účet správný a soubor neotevřete ani v
+SharePointu, nasdílí vám ho jeho vlastník. Agenti postupují stejně: aplikaci,
+jejíž stav se jen nepodařilo ověřit, neoznačí za nepřipojenou, a když není
+jasné, který účet Microsoftu použít, zeptají se.
+
+U firemní aplikace Microsoft 365 pokrývá připojení navíc jen části, které
+Organizace vybrala. [Jak připojit Outlook a
+SharePoint](/cs/microsoft-365/#jak-připojit-outlook-a-sharepoint-v-lazuriu)
+ukazuje, jak je ověří uživatel, Admin Organizace a IT.
 
 ## Doporučení pro Adminy Organizace
 

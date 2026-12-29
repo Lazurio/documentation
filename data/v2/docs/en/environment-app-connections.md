@@ -4,7 +4,7 @@ description: "Choose a connection, approve its permissions and revoke access whe
 stableId: lazurio-doc-environment-app-connections
 locale: en
 summary: "Choose a connection, approve its permissions and revoke access when needed."
-updatedAt: "2026-12-13"
+updatedAt: "2026-12-29"
 reviewedAt: "2026-11-06"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
@@ -22,6 +22,7 @@ sourceRefs:
   - lazurio-platform-release-v0-1-7
   - lazurio-platform-release-v0-1-8-rc-35
   - lazurio-platform-release-v0-1-22
+  - lazurio-platform-integrations-states-v0-1-41
   - lazurio-platform-release-v0-1-9
   - lazurio-platform-tools-screen-review
   - lazurio-platform-composio-write-gate-question
@@ -292,6 +293,35 @@ agent there can use them.
   calendar, that everyone in the Team may use. Connect personal accounts in your
   own Environment. Lazurio warns about this before a sign-in, and an agent
   asks which team account to connect before it connects an app.
+
+## Why an agent cannot find a file
+
+When an agent says it cannot find a file, check three things before you ask
+anyone for wider access: whether the source is connected in this Environment,
+which account the agent searched, and whether that account can open the file.
+An agent reaches only what the connected account can reach.
+
+| What you see on the app's card in Apps → Integrations | What it means | What to do |
+| --- | --- | --- |
+| **Connect**, and no account | The source is not connected in this Environment. | Connect it with the account that has the file. |
+| **The sign-in expired**, or **Finish the connection in the browser, or disconnect the account** | The connection stopped working or was never finished. | Choose **Sign in again**, or finish the connection. |
+| **Can't verify right now** | Lazurio could not read the state. The app may still be connected. | Choose **Check connections**, the refresh icon at the top of the page. Do not connect the app again. |
+| Several accounts | The agent may have searched a different account. | Tell the agent which account holds the file. |
+| The right account, connected | The source and the account are fine. | Open the file in the app itself with the same account. If you cannot open it there either, ask the file's owner for access. |
+
+**Example.** An agent cannot find a quote in SharePoint. Ask it: "Which app and
+which account did you search? Do not open or change anything else. If you
+could not verify the connection, say so." If it answers that SharePoint is not
+connected, open its card. If it searched Outlook only, or a different account,
+name the right one. If the account is right and you cannot open the file in
+SharePoint either, the file's owner shares it with you. Agents follow the same
+order: they do not tell you an app is disconnected when its state only could
+not be verified, and when it is not clear which Microsoft account to use, they ask.
+
+With the Microsoft 365 company app, the connection also covers only the parts
+your Organization chose. [How to connect Outlook and
+SharePoint](/en/microsoft-365/#how-to-connect-outlook-and-sharepoint-in-lazurio)
+shows how the user, the Organization Admin and IT check them.
 
 ## Guidance for Organization Admins
 
