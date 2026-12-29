@@ -4,11 +4,11 @@ description: "Find and read documentation through llms.txt and the JSON index."
 stableId: lazurio-doc-agents
 locale: en
 summary: "Find and read documentation through llms.txt and the JSON index."
-updatedAt: "2026-09-15"
+updatedAt: "2026-12-29"
 reviewedAt: "2026-09-15"
 reviewOwner: Matej Suchanek
 sourceRefs:
-  - lazurio-readme
+  - lazurio-platform-readme-release
   - lazurio-architecture
 audience:
   - builder

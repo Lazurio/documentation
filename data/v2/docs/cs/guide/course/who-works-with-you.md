@@ -4,7 +4,7 @@ description: "Vy jako uživatel, agenti, Kolegové a jejich role, Henry a Buddy:
 stableId: lazurio-doc-guide-course-who-works-with-you
 locale: cs
 summary: "Vy jako uživatel, agenti, Kolegové a jejich role, Henry a Buddy: kdo o čem rozhoduje."
-updatedAt: "2026-12-24"
+updatedAt: "2026-12-29"
 reviewedAt: "2026-11-01"
 reviewOwner: Anna Blazickova
 secondReviewOwner: Pablo AI
@@ -43,9 +43,8 @@ Každá role říká, na jaké úrovni platí (rozhodnutí 0234):
   a každý další je **Člen Organizace**. Správní úkony Admina Organizace, třeba
   schvalování zařízení a odpovědi na žádosti, dělá jen jmenovaný Admin
   Organizace; Vlastník Organizace, který je chce dělat, jmenuje Adminem sám
-  sebe (rozhodnutí 0245). Pro GEN4 je Admin Organizace rozhodnutý jako role
-  Lazuria, kterou jmenuje Vlastník Organizace (role v Lazurio Auth zatím
-  nenasazená).
+  sebe (rozhodnutí 0245). Podle plánu bude tuto roli přidělovat Vlastník
+  Organizace v Lazurio Auth. Tato změna zatím není nasazená.
 - **Modul:** **Čtenář modulu** ho čte a nic nemění, **Přispěvatel modulu**
   ho staví a navrhuje změny a **Správce modulu** navíc smí mergovat jeho
   chráněnou `main` podle pravidel repozitáře; publikace potřebuje samostatné

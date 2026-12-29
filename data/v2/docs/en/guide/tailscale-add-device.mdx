@@ -4,7 +4,7 @@ description: "Set up Tailscale on Windows, macOS, iPhone, iPad or Android. Check
 stableId: lazurio-doc-guide-tailscale-add-device
 locale: en
 summary: "Set up Tailscale on Windows, macOS, iPhone, iPad or Android. Check what Node registered means and when to ask your Organization Admin for approval."
-updatedAt: "2026-12-25"
+updatedAt: "2026-12-29"
 reviewedAt: "2026-11-05"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
@@ -38,6 +38,7 @@ sourceRefs:
   - tailscale-status-auth-url
   - microsoft-powershell-call-operator
   - microsoft-windows-terminal-interaction
+  - lazurio-host-administration
 audience:
   - builder
   - it-admin
@@ -517,13 +518,10 @@ operator how to submit the approval.
 device that reaches nothing until the Organization Admin approves it in the
 Organization overview; a service on the Conglomerate Host applies the
 approval within tens of seconds. A person can remove their own lost device
-immediately. In GEN3 an approval is recorded as an audit entry in the
-Organization's configuration. For GEN4 it is decided that the service's own
-audit entry is the only record of an approval, Lazurio Auth keeps a copy of it
-for overviews and applications, and the GEN3 entry in the configuration does
-not carry over (decision 0245 as amended on 17 November 2026). That is still
-being built (`issue-2026-11-03-002`). This guide does not claim that it
-already runs for your Organization.
+immediately. Under decision 0245 (17 November 2026 amendment), the service
+will keep the authoritative audit record and Lazurio Auth will hold a copy
+for overviews and applications. Implementation is pending
+(`issue-2026-11-03-002`). Check the process your Organization uses.
 
 **Device name.** Lazurio's rule for a device's name in the network is
 `<login>-<device>`, for example `jannovak-macbook`:

@@ -4,7 +4,7 @@ description: "Which data an agent can use and how to test access restrictions."
 stableId: lazurio-doc-data-access-security
 locale: en
 summary: "Which data an agent can use and how to test access restrictions."
-updatedAt: "2026-12-24"
+updatedAt: "2026-12-29"
 reviewedAt: "2026-10-24"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
@@ -21,6 +21,8 @@ sourceRefs:
   - lazurio-collaboration-model
   - lazurio-external-apps
   - lazurio-secret-custody
+  - lazurio-environment-0266
+  - lazurio-organization-root-standard
 audience:
   - it-admin
   - decision-maker
@@ -51,14 +53,13 @@ When removing access, check active sessions, tokens and SSH keys. Removing
 someone's access to one Environment does not revoke [separate permissions
 on GitHub](/en/github-baseline/).
 
-### Machine and Organization
+### Environment and Organization
 
-An Organization is one company's GitHub and repository boundary. Company data,
-secrets and strategy must not cross into another Organization. One machine,
-however, is one trust domain. Directory and repository boundaries are not
-kernel or cryptographic isolation from another process with the same OS access.
-Use separate machines or equivalent infrastructure when a compromise must not
-cross company boundaries.
+Each Organization has its own GitHub permissions. Company data, secrets and
+strategy must not cross into another Organization. Within one Environment,
+separate directories and repositories do not isolate processes with the same
+OS access. Use separate Environments or equivalent isolation when a compromise
+must not cross Organization boundaries.
 
 ### Personalspace
 
@@ -88,8 +89,9 @@ the machine.
 A workflow that writes may need read-and-write provider scopes. A draft stored
 at the provider can already transfer data. Check account scope, token custody
 and write restrictions in [Connecting an Environment to apps](/en/environment-app-connections/).
-Real credentials stay outside Git in scoped ignored paths or approved provider
-stores. Endpoint, backup, rotation and incident controls must protect them.
+Keep credentials outside Git in scoped ignored paths or approved provider
+stores. See the [Organization root standard](https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/docs/organization-root-standard.md). Protect them on the
+endpoint and in backups, plan rotation and test incident response.
 
 ### Secrets for agents
 
@@ -124,9 +126,8 @@ model provider. Lazurio does not handle those model requests itself. The operato
 authentication, telemetry, retention and region where relevant. This site
 makes no universal training or retention claim across providers.
 
-Dashboard, hosted team workspaces and hosted Personal Environments are
-optional or separately deployed. Buddy runs inside the Personal Environment's
-Lazurio rather than as a separate service. If enabled, each needs its own
+Buddy runs inside a Personal Environment. Inventory separately hosted services.
+If enabled, each needs its own
 operator, identity, storage, network path, processor list, logs, retention,
 backup, deletion and incident controls. Source code being present does not
 prove that a service is active.

@@ -4,7 +4,7 @@ description: "Jak vybrat AI pro tým podle modelů, aplikací a práce, kterou c
 stableId: lazurio-doc-copilot-comparison
 locale: cs
 summary: "Jak vybrat AI pro tým podle modelů, aplikací a práce, kterou chcete předat kolegům."
-updatedAt: "2026-11-24"
+updatedAt: "2026-12-29"
 reviewedAt: "2026-11-05"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
@@ -13,7 +13,7 @@ sourceRefs:
   - lazurio-decision-register-admin-ai
   - lazurio-platform-launchpad-texts-pairing
   - lazurio-user-roles-current
-  - lazurio-readme
+  - lazurio-platform-readme-release
   - lazurio-architecture
   - lazurio-collaboration-model
   - lazurio-external-apps

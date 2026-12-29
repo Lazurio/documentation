@@ -4,13 +4,12 @@ description: "Answers about the product, access, data and approval of results."
 stableId: lazurio-doc-faq
 locale: en
 summary: "Answers about the product, access, data and approval of results."
-updatedAt: "2026-11-17"
+updatedAt: "2026-12-29"
 reviewedAt: "2026-09-15"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
-  - lazurio-readme
   - lazurio-platform-readme-release
   - lazurio-license
   - lazurio-platform-license
@@ -20,6 +19,7 @@ sourceRefs:
   - lazurio-secret-custody
   - lazurio-onboarding-decision-register
   - microsoft-copilot-architecture
+  - lazurio-environment-0266
 audience:
   - it-admin
   - decision-maker
@@ -39,21 +39,11 @@ security and data terms separately.
 
 <details>
 
-<summary>Is Lazurio a finished, packaged product?</summary>
+<summary>Do I install Lazurio on my computer?</summary>
 
-It is packaged. The current Platform is distributed as installable releases:
-version v0.1.21 was published on 13 November 2026 and includes CLI, Apps and
-generated agent instructions. Its
-[README](https://github.com/Lazurio/LazurioPlatform/blob/8c11468b8f7d90c91ea3a6c618af4b38563c3a56/README.md)
-still describes the status as release candidates, and a released package does
-not imply a universal SLA or a certified deployment. At revision `3c5bda5` of
-the earlier Lazurio root repository, which some pages still cite, Lazurio ran
-from a source checkout using Git and Bun and a packaged installation was still
-planned. Lazurio Platform, the released product, is source-available under
-[Elastic License 2.0](https://github.com/Lazurio/LazurioPlatform/blob/fe72f68721e3f9968e8e52cee390af106f4e319c/LICENSE), and the earlier Lazurio root repository under
-[FSL-1.1-Apache-2.0](https://github.com/HumanAndMachines/Lazurio/blob/3c5bda5d54c5556a0e54f3c339d988aa911fda60/LICENSE.md);
-the [security and control evidence](/en/public-evidence/#product-form-and-maturity) explains
-the license and maturity details.
+No. Lazurio runs in an Environment on a Linux server. Use your browser or
+[Lazurio App](/en/guide/phone-and-computer/) to connect. For the release
+status and license, see [security and control evidence](/en/public-evidence/#product-form-and-maturity).
 
 </details>
 
@@ -83,12 +73,11 @@ nor removes existing ones. Test what should be allowed and what should be denied
 
 <details>
 
-<summary>Is all Lazurio data stored locally?</summary>
+<summary>Does all data stay in the Environment?</summary>
 
-No. Working checkouts are local, while Git repositories, model requests,
-external applications and deployed modules may use provider infrastructure.
-Optional hosted Lazurio services add further stores when enabled. The concrete
-data-flow and processor map belongs to the deployment.
+No. Working copies stay in the Environment, but Git repositories, model requests,
+connected applications and deployed services can use provider infrastructure.
+Map the data flows for your deployment.
 
 </details>
 
@@ -96,11 +85,8 @@ data-flow and processor map belongs to the deployment.
 
 <summary>How are secrets handled?</summary>
 
-Real secrets stay outside Git in scoped ignored paths or approved provider
-stores. Tracked files contain only standard paths, pointers to the local location,
-names of required variables, instructions without secrets and checks that read
-metadata only. Endpoint, backup, rotation and incident controls must protect the
-actual custody location.
+Keep credentials out of Git and chat. See [Data access and security](/en/data-access-security/)
+for storage, backups, rotation and incident handling.
 
 </details>
 
@@ -118,10 +104,10 @@ interlock exists.
 
 <details>
 
-<summary>Are Organizations isolated from each other on one machine?</summary>
+<summary>Are Organizations isolated from each other in one Environment?</summary>
 
 They are separate GitHub and repository boundaries, not isolated operating-system environments. One
-machine is one trust domain. Use separate machines or equivalent infrastructure
+Environment is one trust domain. Use separate Environments or equivalent infrastructure
 when a process compromise must not cross company boundaries.
 
 </details>

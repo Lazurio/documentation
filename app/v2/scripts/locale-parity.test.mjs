@@ -53,15 +53,15 @@ const safetyClaims = [
   ],
   [
     "deployment-operations",
-    "experimental CLI",
-    "| CLI v0 | Experimental | Pin versions and test any production automation that depends on it. |",
-    "| CLI v0 | Experimentální | Používejte pevně určené verze a otestujte produkční automatizaci, která na CLI závisí. |"
+    "Linux Environment",
+    "As of 29 December 2026, Lazurio runs only in a Linux virtual machine on a server.",
+    "K 29. prosinci 2026 běží Lazurio jen ve virtuálním počítači s Linuxem na serveru."
   ],
   [
     "deployment-operations",
-    "target of the earlier revision",
-    "| Packaged CLI and generated non-Git root | Target at that revision | They were not part of an installation at that revision. The released Lazurio Platform now installs a packaged CLI and generates the Lazurio Folder; list the installed release in a current bill of materials. |",
-    "| Balíčkované CLI a generovaný root bez Gitu | Cíl v této revizi | V této revizi nebyly součástí instalace. Vydaná Lazurio Platform dnes instaluje balíčkované CLI a generuje Lazurio Folder; do seznamu dnes nasazovaných součástí zapište instalované vydání. |"
+    "customer-provided virtual machines are planned",
+    "Running Environments on virtual machines supplied by the Organization’s IT team is planned",
+    "Provoz Prostředí na virtuálních počítačích, které dodá IT Organizace, se připravuje"
   ],
   [
     "deployment-operations",

@@ -4,7 +4,7 @@ description: "Otevřete Prostředí v prohlížeči telefonu, nainstalujte Lazur
 stableId: lazurio-doc-guide-phone-and-computer
 locale: cs
 summary: "Otevřete Prostředí v prohlížeči telefonu, nainstalujte Lazurio App na počítači nebo zjistěte, kdy můžete spárovat Codex s ChatGPT."
-updatedAt: "2026-12-25"
+updatedAt: "2026-12-29"
 reviewedAt: "2026-11-05"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
@@ -16,6 +16,7 @@ sourceRefs:
   - lazurio-client-access
   - lazurio-decision-register-admin-ai
   - lazurio-platform-launchpad-texts-pairing
+  - lazurio-environment-0266
 audience:
   - builder
   - decision-maker
@@ -23,7 +24,9 @@ audience:
   - agent
 ---
 
-Na telefonu otevřete adresu svého Prostředí ve vlastním prohlížeči. Na počítači můžete použít i Lazurio App. V obou případech se přihlaste účtem, který má do Prostředí přístup.
+Na telefonu nebo počítači otevřete v prohlížeči adresu Prostředí. Přihlaste se účtem, který do něj má přístup. Lazurio běží v Prostředí na serveru s Linuxem.
+
+K 29. prosinci 2026 má [Lazurio App 0.1.15](https://github.com/Lazurio/lazurio-app/releases/tag/v0.1.15) stabilní instalátory pro Windows a macOS. Na Androidu, iOS a Linuxu použijte prohlížeč. Podpora těchto systémů v aplikaci a připojení ze všech druhů Prostředí se připravují.
 
 ## Lazurio App na počítači
 
@@ -72,6 +75,8 @@ Spárovaný telefon najdete v seznamu **Spárované telefony**. Pokud ho ztratí
 ## Počítač
 
 ### ChatGPT Desktop
+
+Když přidáte Prostředí jako vzdálený projekt, agent běží v Prostředí. Lazurio na svůj počítač neinstalujete.
 
 Když **Nastavení → Připojení → Počítač** nabízí **Připojit počítač**, dá vám
 stránka prompt: zkopírujte ho, otevřete ChatGPT Desktop, vložte ho agentovi

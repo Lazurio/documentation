@@ -4,7 +4,7 @@ description: "Conventions for an Organization that runs its own servers: names, 
 stableId: lazurio-doc-servers-conglomerate-host
 locale: en
 summary: "Server and services names, one IPv4 prefix per Conglomerate Host, the Organization Owner's administration path with named identities, exact grants and a recovery route, and the two separate outcomes of handing over a Remote Environment."
-updatedAt: "2026-12-13"
+updatedAt: "2026-12-29"
 reviewedAt: "2026-11-02"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
@@ -13,12 +13,13 @@ sourceRefs:
   - lazurio-github-identity
   - lazurio-entry-and-access
   - lazurio-decision-register-access-0245-0247
-  - lazurio-root-operator-machine-access
-  - lazurio-root-conglomerate-owner-administration
-  - lazurio-root-hosted-machine-handover
+  - lazurio-network-boundaries
+  - lazurio-host-administration
+  - lazurio-machine-handover
   - lazurio-decision-register-gen4
   - lazurio-decision-register-network-0246
   - lazurio-decision-0234-role-names
+  - lazurio-environment-kinds-0207
 audience:
   - it-admin
   - agent
@@ -31,12 +32,12 @@ Where a rule below is a convention, nothing checks it: it grants nothing, and ex
 ## Names
 
 - **Virtualization host:** `<org>-proxmox-NN`, for example `example-proxmox-01`. `<org>` is a short label the Organization Owner chooses once. It does not change when the Organization's GitHub login or DNS name changes, so whoever administers several Organizations can tell their hosts apart in the provider's console, in SSH and in the tailnet. Numbering starts at `01` and may grow past two digits. This is a convention.
-- **Services Environment:** each server of an Organization has exactly one `services-NN`, numbered after its server (`<org>-proxmox-01` has `services-01`). It appears as a Work Environment and is for Organization Admins only (decided for GEN4 in decision 0245, not yet deployed), and each service runs in its own container. Decision 0209 as amended on 16 December 2026 (migration pending) moves server services to a separate general container host, `containers-01`, beside the application host `apps-01`; until that migration, existing servers can still differ.
+- **Server services** belong to the server and take no Environment slot. Only Organization Admins may enter. As of 29 December 2026, the interface may still list `services-NN` under Work. Decision 0209 places the services in separate containers on `containers-01`, beside the application host `apps-01`. The migration is pending.
 - **People's devices in the tailnet:** `<login>-<device>`, for example `<login>-macbook`. `<login>` is the label of the person's network user: for an account linked to GitHub, their GitHub login in lowercase, frozen, so a later rename on GitHub does not rename the network user. `<device>` is a short label chosen once and used in every tailnet. A second, headless client on the same device is `<login>-<device>-cli`, and a person's hosted Personal Environment is `<login>-personal-vm`. The owner sets the name on the device itself. The name grants nothing.
 
 ## The tailnet's address range
 
-- Every Conglomerate Host gets its own range inside `100.64.0.0/10` that overlaps no other Conglomerate the same operator uses (the GEN3 manual on access between one person's Environments, under Sources). Otherwise every tailnet hands out the same `100.64.0.x` addresses, and the computer of whoever administers them cannot tell them apart.
+- Choose a range within `100.64.0.0/10` for each Conglomerate Host. Avoid overlap with other tailnets you administer so that your computer can distinguish their addresses.
 - The operator that founds Conglomerates keeps the list of ranges it has assigned, as an aid for itself. The list is not a central authority or a registry of other operators' networks.
 - A new Conglomerate Host must declare its range when it is created. An existing one keeps its range until a managed migration renumbers it.
 
@@ -95,4 +96,4 @@ Waiting for a person's sign-in is `onboarding pending`, not a provisioning failu
 
 ## Sources
 
-- Lazurio: the [decision register](https://github.com/Lazurio/LazurioPlatform/blob/fe72f68721e3f9968e8e52cee390af106f4e319c/docs/decision-register.md) (decisions 0147 and 0209; [decision 0245](https://github.com/Lazurio/LazurioPlatform/blob/25c72bcf6428cdb321d26b8b8d792a526c97c20b/docs/decision-register.md#0245--who-is-who-in-an-organization-its-deployment-repo-holds-the-boundaries-of-trust-and-lazurio-auth-holds-their-use) for the Organization Admin and the holder of the host, [decision 0246](https://github.com/Lazurio/LazurioPlatform/blob/7db84856de0181645884f18893aa9579804c20eb/docs/decision-register.md#0246--the-network-every-environment-in-one-tailnet-conglomerates-lazurios-personal-tailnet-and-one-way-edges) for people's network users and a Personal Environment, which is not a device, [decision 0247](https://github.com/Lazurio/LazurioPlatform/blob/25c72bcf6428cdb321d26b8b8d792a526c97c20b/docs/decision-register.md#0247--entry-into-an-environment-and-its-record-normal-service-and-break-glass-entries-and-what-is-not-guaranteed) for the administrative station, and [decision 0234](https://github.com/Lazurio/LazurioPlatform/blob/7db84856de0181645884f18893aa9579804c20eb/docs/decision-register.md#0234--the-names-of-access-roles-one-vocabulary-for-every-text-screen-and-agent) for the names of roles) and three GEN3 manuals, in Czech, which are GEN3 records; where they differ from decisions 0245 to 0247, the decisions apply: [access between one person's Environments](https://github.com/HumanAndMachines/Lazurio/blob/31028d51893b2f7caa4a723dbe0081b4f17fbada/manual/operator-machine-access.md) with the names, the services Environment and the IPv4 ranges, whose rules of access, formerly decision 0155, decisions 0245 and 0246 have superseded; [administration of a Conglomerate Host by the Organization's Owners](https://github.com/HumanAndMachines/Lazurio/blob/31028d51893b2f7caa4a723dbe0081b4f17fbada/manual/conglomerate-owner-administration.md); and [handover of a hosted Environment and the user's onboarding](https://github.com/HumanAndMachines/Lazurio/blob/31028d51893b2f7caa4a723dbe0081b4f17fbada/manual/hosted-machine-handover.md) with the two separate outcomes.
+- [Lazurio decision register](https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/docs/decision-register.md) (0147, 0207, 0209, 0234 and 0245–0247), [host administration](https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/docs/decision-register.md#L1524-L1554), [network boundaries](https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/docs/decision-register.md#L1555-L1581) and [Linux Environment handover](https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/docs/machine-handover.md).

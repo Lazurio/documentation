@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title description">
   <title id="title">Lazurio deployment and data-flow overview</title>
-  <desc id="description">The user's machine is one trust domain. It contains the Lazurio root, Organization checkouts, a task agent client, and local integrations. Data can leave the machine for GitHub, a selected model provider, approved application providers, and optional Lazurio-hosted services, which sit outside this boundary.</desc>
+  <desc id="description">The Linux Environment is one trust domain. It contains Lazurio, Organization checkouts, a task agent client, and local integrations. Data can leave the Environment for GitHub, a selected model provider, approved application providers, and optional Lazurio-hosted services, which sit outside this boundary.</desc>
   <defs>
     <marker id="arrow" viewBox="0 0 11 11" refX="10" refY="5.5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto">
       <path d="M 1 1 L 10 5.5 L 1 10 z" fill="#6f77ff"/>
@@ -12,17 +12,17 @@
   <rect class="bg" width="1200" height="720" rx="18"/>
   <text class="title" x="48" y="55">Lazurio: deployment and data flow</text>
   <rect class="boundary" x="42" y="90" width="650" height="568" rx="18"/>
-  <text class="label" x="72" y="132">User's machine — one trust domain</text>
+  <text class="label" x="72" y="132">Linux Environment on a server</text>
   <text class="note" x="72" y="158">
-    <tspan x="72">OS, disk and agent processes are shared unless the operator</tspan>
-    <tspan x="72" dy="22">adds stronger isolation.</tspan>
+    <tspan x="72">People connect from a computer or phone.</tspan>
+    <tspan x="72" dy="22">Agents share the accounts available in this Environment.</tspan>
   </text>
 
-  <g data-node="lazurio-root">
+  <g data-node="lazurio">
     <rect class="box" x="78" y="198" width="270" height="118" rx="12"/>
-    <text class="label" x="100" y="235">Lazurio root</text>
-    <text class="copy" x="100" y="265">Launchpad, CLI/Core, Doctor</text>
-    <text class="copy" x="100" y="290">and reviewed operating rules</text>
+    <text class="label" x="100" y="235">Lazurio</text>
+    <text class="copy" x="100" y="265">Apps, CLI and the Folder</text>
+    <text class="copy" x="100" y="290">with agent instructions</text>
   </g>
 
   <g data-node="task-agent-client">
@@ -63,7 +63,7 @@
     <rect class="external" x="770" y="245" width="370" height="105" rx="12"/>
     <text class="label" x="794" y="279">Selected model provider</text>
     <text class="copy" x="794" y="307">Prompts and selected task context</text>
-    <text class="copy" x="794" y="331">leave the machine</text>
+    <text class="copy" x="794" y="331">leave the Environment</text>
   </g>
 
   <g data-node="application-providers">
@@ -75,9 +75,9 @@
 
   <g data-node="hosted-surfaces">
     <rect class="external optional" x="770" y="525" width="370" height="105" rx="12"/>
-    <text class="label" x="794" y="559">Optional hosted surfaces</text>
-    <text class="copy" x="794" y="587">Dashboard, hosted workspace and</text>
-    <text class="copy" x="794" y="611">hosted Personal Environment</text>
+    <text class="label" x="794" y="559">Optional hosted services</text>
+    <text class="copy" x="794" y="587">Record the provider and data flow</text>
+    <text class="copy" x="794" y="611">for each enabled service</text>
   </g>
 
   <path class="flow" d="M656 257 C720 257 720 157 770 157"/>
