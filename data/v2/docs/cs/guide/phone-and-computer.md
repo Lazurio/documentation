@@ -1,9 +1,9 @@
 ---
 title: "Jak otevřít Lazurio na telefonu a počítači"
-description: "Otevřete Prostředí v prohlížeči telefonu, nainstalujte Lazurio App na počítači zjistěte, kde běží vaše úloha, nebo kdy můžete spárovat Codex s ChatGPT."
+description: "Otevřete Prostředí v prohlížeči telefonu, nainstalujte Lazurio App na počítači, zjistěte, kde běží vaše úloha, nebo kdy můžete spárovat Codex s ChatGPT."
 stableId: lazurio-doc-guide-phone-and-computer
 locale: cs
-summary: "Otevřete Prostředí v prohlížeči telefonu, nainstalujte Lazurio App na počítači zjistěte, kde běží vaše úloha, nebo kdy můžete spárovat Codex s ChatGPT."
+summary: "Otevřete Prostředí v prohlížeči telefonu, nainstalujte Lazurio App na počítači, zjistěte, kde běží vaše úloha, nebo kdy můžete spárovat Codex s ChatGPT."
 updatedAt: "2026-12-30"
 reviewedAt: "2026-11-05"
 reviewOwner: Matej Suchanek

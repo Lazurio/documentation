@@ -1,9 +1,9 @@
 ---
 title: "Open Lazurio on your phone or computer"
-description: "Open your Environment in a phone browser, install Lazurio App on a computer check where your task runs or see when you can pair Codex with ChatGPT."
+description: "Open your Environment in a phone browser, install Lazurio App on a computer, check where your task runs or see when you can pair Codex with ChatGPT."
 stableId: lazurio-doc-guide-phone-and-computer
 locale: en
-summary: "Open your Environment in a phone browser, install Lazurio App on a computer check where your task runs or see when you can pair Codex with ChatGPT."
+summary: "Open your Environment in a phone browser, install Lazurio App on a computer, check where your task runs or see when you can pair Codex with ChatGPT."
 updatedAt: "2026-12-30"
 reviewedAt: "2026-11-05"
 reviewOwner: Matej Suchanek
