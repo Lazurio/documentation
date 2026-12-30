@@ -4,8 +4,8 @@ description: "What stays after the move to the new Lazurio Chat, what to do befo
 stableId: lazurio-doc-guide-new-chat
 locale: en
 summary: "What stays after the move to the new Lazurio Chat, what to do before it and where to find what you use today."
-updatedAt: "2026-12-29"
-reviewedAt: "2026-12-29"
+updatedAt: "2026-12-30"
+reviewedAt: "2026-12-30"
 reviewOwner: Anna Blazickova
 secondReviewOwner: Pablo AI
 trustCritical: true
@@ -16,6 +16,9 @@ sourceRefs:
   - lazurio-chat-approvals
   - lazurio-chat-full-access
   - lazurio-chat-source-control
+  - lazurio-chat-phone-composer
+  - lazurio-platform-chat-pages
+  - lazurio-platform-bots-switch
 audience:
   - builder
   - decision-maker
@@ -33,6 +36,8 @@ Environments move one after another. Until yours does, nothing changes for you.
 - The address of your Environment, your sign-in and who has access to what.
 - All your chats, including the settled ones.
 - Files, modules, connected services and your AI sign-in.
+- Links you saved to Apps, Files, Integrations and Settings. They open right in
+  Chat.
 
 ## Before your Environment moves
 
@@ -48,12 +53,14 @@ the move is repeated later.
 
 ## Where to find things
 
+The table is for a computer. A phone has a layout of its own, described below.
+
 | What you look for | In the new Chat |
 | --- | --- |
 | Start a thread | **New Chat** at the top left |
 | Apps, Files and Integrations | On the left below search. They open inside Chat and your unfinished message waits for you. |
-| Automate | On the left below Integrations, only where it runs in your Environment. It opens on its own page. |
-| Settings | Click your name at the bottom left. |
+| Automate | It is now called **Lazurio Bots**. Find it in the menu under the name **Lazurio Chat** at the top left, only where it runs in your Environment. |
+| Settings, Skills and the Vault | Click your name at the bottom left. |
 | Settled threads | **Settled** at the bottom of the list, as today. |
 | The browser, a terminal, project files and code changes | The **Toggle right panel** button at the top right opens a **New tab** with quick choices, and your apps below them. |
 | Git buttons (commit, push, pull request) | Hidden until you turn them on: **Settings → Appearance → Thread details → Git actions**. Agents work without them. |
@@ -61,21 +68,29 @@ the move is repeated later.
 
 ## What is new
 
+**Integrations, Settings and the Vault are right in Chat.** When you are to enter
+a password or give your consent, a browser tab of its own opens for it. Do not
+write passwords into the conversation with an agent.
+
 **Approvals** shows the work on GitHub that waits for your decision. The number
 beside it says how much there is. Approving does not merge the work by itself.
 When the pull request has automatic merging turned on in GitHub, you see it
 before you approve.
 
 **The browser in the right panel** is the one your agents work in, with its
-sign-ins. You see what an agent does there and can go on in the same tab.
+sign-ins. You see what an agent does there and can go on in the same tab. When a
+person has to sign in somewhere, choose **Take control**, sign in and give the page
+back to the agent with **Release control**.
 
 **Agents always have full access in Chat**, as they had by default until now, so
 the message field has no permission choice. What an agent may publish does not
 change: it asks you before a Publication.
 
 **On a phone** Chat is laid out for one hand. At the bottom you switch between
-**Home** and **More**, and in a Personal Environment also to Buddy. The list of
-chats opens at the top left.
+**Home** and **More**, and in a Personal Environment also to Buddy. In **More**
+you find Apps, Files, Integrations, Approvals, Usage, Settings and Lazurio Bots.
+The list of chats opens at the top left, the right panel under **…** at the top
+right. The message field rests as a single row and opens with a tap.
 
 ## When you cannot find something
 

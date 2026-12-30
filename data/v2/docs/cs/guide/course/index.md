@@ -4,7 +4,7 @@ description: "Devět krátkých lekcí od prvního přihlášení po první úko
 stableId: lazurio-doc-guide-course
 locale: cs
 summary: "Devět krátkých lekcí od prvního přihlášení po první úkol, který agent uloží a vy zkontrolujete."
-updatedAt: "2026-12-20"
+updatedAt: "2026-12-29"
 reviewedAt: "2026-11-01"
 reviewOwner: Anna Blazickova
 secondReviewOwner: Pablo AI
@@ -15,6 +15,7 @@ sourceRefs:
   - lazurio-onboarding-decision-register
   - lazurio-platform-launchpad-texts
   - lazurio-platform-folder-agent-rules
+  - lazurio-desktop-release
 audience:
   - decision-maker
   - builder
@@ -32,7 +33,7 @@ Budete potřebovat:
 
 - **Prostředí přiřazené vám** a jeho adresu. Přiřazuje ho vaše Organizace;
   když adresu nemáte, požádejte Admina Organizace.
-- **Připojení k Prostředí.** Na počítači můžete použít
+- **Připojení k Prostředí.** Ve Windows a macOS můžete použít
   [Lazurio App](/cs/guide/phone-and-computer/) s vlastním připojením.
   Pro prohlížeč na telefonu nebo počítači [nastavte Tailscale](/cs/guide/tailscale-add-device/).
   U zvoleného připojení si ověřte [schválení zařízení](/cs/guide/device-approval/).
@@ -58,10 +59,7 @@ zkontrolujete. Použijte skutečnou, ale necitlivou práci.
 
 ## Co kurz popisuje
 
-Kurz popisuje Lazurio Platform tak, jak vypadá ve vydání v0.1.21
-z 13. listopadu 2026. Novější verze může mít jiné popisky. Pokud vaše Organizace ještě
-pracuje s Lazurio Rootem na vašem počítači (GEN3), některé obrazovky
-a kroky se liší.
+Kurz ukazuje Lazurio ve verzi v0.1.21 z 13. listopadu 2026. V novější verzi se popisky mohou lišit.
 
 Prompty jsou příklady: zkopírujte je do Chatu a upravte podle své práce.
 Prompt sám žádný přístup nedává. Agenti mohou použít jen to, co je ve vašem

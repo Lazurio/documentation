@@ -65,6 +65,7 @@ export const sidebar = [
     translations: { cs: 'Jak Lazurio funguje' },
     items: [
       { label: 'How Lazurio works', translations: { cs: 'Princip fungování' }, slug: 'how-lazurio-works' },
+      { label: 'Values', translations: { cs: 'Hodnoty' }, slug: 'values' },
       { label: 'Data access and security', translations: { cs: 'Přístup k datům a bezpečnost' }, slug: 'data-access-security' },
       { label: 'Deployment and operations', translations: { cs: 'Nasazení a provoz' }, slug: 'deployment-operations' },
       { label: 'Connecting an Environment to apps', translations: { cs: 'Napojení Prostředí na aplikace' }, slug: 'environment-app-connections' },

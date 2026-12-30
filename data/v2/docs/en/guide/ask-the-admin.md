@@ -4,7 +4,7 @@ description: "What only your Organization Admin does, how to ask them today and 
 stableId: lazurio-doc-guide-ask-the-admin
 locale: en
 summary: "What only your Organization Admin does, how to ask them today and what a request must and must never contain."
-updatedAt: "2026-12-12"
+updatedAt: "2026-12-29"
 reviewedAt: "2026-11-05"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
@@ -89,9 +89,8 @@ request.
 Only an appointed Organization Admin answers your requests and performs
 the other administrative acts. An Organization Owner does not stand in for
 the Admin; an Owner who wants to do this appoints themselves an Admin
-(since 18 November 2026). For GEN4 the
-Organization Admin is decided as a role of Lazurio that an Organization
-Owner appoints
+(since 18 November 2026). The plan is for an Organization Owner to assign
+the Organization Admin role in Lazurio
 ([decision 0245](https://github.com/Lazurio/LazurioPlatform/blob/25c72bcf6428cdb321d26b8b8d792a526c97c20b/docs/decision-register.md#0245--who-is-who-in-an-organization-its-deployment-repo-holds-the-boundaries-of-trust-and-lazurio-auth-holds-their-use),
 not yet deployed).
 The role names follow

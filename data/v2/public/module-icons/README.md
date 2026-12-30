@@ -1,12 +1,8 @@
-# Launchpad module icons
+# Lazurio icons
 
-Unmodified public Lazurio Launchpad assets from
-`HumanAndMachines/Lazurio`, `launchpad/public/app-icons/lazurio/`, source commit
-`b85c511ca4da9965a7e40b9bbc52d901849ee97f`.
-
-The documentation uses these 96px PNGs as a decorative composition. The
-Launchpad set remains the canonical source; replace these copies from that
-source when the shared visual set changes. Do not edit the icons here.
+The seven original 96px PNGs here are byte-for-byte copies of the
+[LazurioPlatform artwork at revision 3cc3696](https://github.com/Lazurio/LazurioPlatform/tree/3cc3696100bd59e6cc3ba701e4114d8153262d76/src/shell/vendor/stones).
+The documentation uses them as decoration. Keep the originals unchanged.
 
 ## Transparent documentation variants
 
@@ -16,4 +12,4 @@ documentation. The original PNGs above remain unchanged. Run
 Pillow) to reproduce them. The script removes only the edge-connected canvas,
 preserves white details inside the drawings, and writes source/output digests
 to `transparent/provenance.json`. Do not substitute these derivatives into the
-canonical Launchpad asset set.
+original Lazurio asset set.

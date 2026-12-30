@@ -4,16 +4,17 @@ description: "Who assigns work, how an agent prepares a draft and who approves p
 stableId: lazurio-doc-how-it-works
 locale: en
 summary: "Who assigns work, how an agent prepares a draft and who approves publication."
-updatedAt: "2026-12-02"
+updatedAt: "2026-12-29"
 reviewedAt: "2026-11-05"
 reviewOwner: Matej Suchanek
 sourceRefs:
   - lazurio-platform-readme-release
   - lazurio-user-roles-current
   - lazurio-onboarding-decision-register
-  - lazurio-readme
   - lazurio-architecture
   - lazurio-collaboration-model
+  - lazurio-environment-0266
+  - lazurio-decision-register-gen4
 audience:
   - it-admin
   - decision-maker
@@ -26,15 +27,11 @@ the result. The agent may prepare a document, an application change or other
 work. Publishing or deploying that result requires approval from someone
 authorized to make the decision. The agent cannot authorize itself.
 
-The model at the referenced revision is described in the [Lazurio architecture](https://github.com/HumanAndMachines/Lazurio/blob/3c5bda5d54c5556a0e54f3c339d988aa911fda60/ARCHITECTURE.md)
-and the [rules for working with agents](https://github.com/HumanAndMachines/Lazurio/blob/3c5bda5d54c5556a0e54f3c339d988aa911fda60/AGENTS.md).
-
-User, Buddy and task agent below follow the current user and agent
-vocabulary; Organization, Workspace module and Personalspace still describe
-the older source model. For current Environment and Apps names, see the
-[glossary](/en/guide/glossary/). What a module is
-today is explained in [Modules](/en/guide/modules/), and how the parts fit
-together in [Architecture](/en/architecture/).
+The Organization determines which tools and accounts agents can use in an
+Environment. A tool can allow irreversible actions. If an agent must only draft
+a message, withhold the ability to send it across the whole Environment and
+have a person send it. Instructions say when to ask for approval. They cannot
+remove access. See [Architecture](/en/architecture/).
 
 ## Who does what
 
@@ -53,14 +50,11 @@ user.
 no independent authority. It can propose and prepare; a prompt does not make it
 an administrator.
 
-**Organization** is one company's repository and access boundary. In the
-documented model it maps to a GitHub organization and a separate repository
-root. Several Organizations can be mounted on one machine, but that machine
-remains one shared trust domain rather than a set of isolated operating-system environments.
+An **Organization** has its own repositories and access rules. Organizations
+that share an Environment share one operating system and trust boundary.
 
-**Workspace module** is an application or bounded work area inside an
-Organization. It has its own rules for running, testing and deployment.
-You can change it or restore a previous version independently.
+An **Application** brings together the work, data and repository for one area.
+Access to the application alone does not grant access to its source code.
 
 **Personalspace** is private to one user. It is not an organizational
 collaboration store and is never a shortcut for moving company data across
@@ -68,7 +62,7 @@ access boundaries.
 
 ## From request to published result
 
-1. **Scope:** identify the Organization, module and intended outcome.
+1. **Scope:** identify the Organization, Application and intended outcome.
 2. **Authority:** use the user's live access; do not invent permissions
    in prose.
 3. **Context:** load only the repositories and tools needed for the task.
@@ -80,7 +74,7 @@ access boundaries.
    temporary workspaces.
 
 Preparing a draft can already transfer data. The diagram shows approval of
-the result; it does not mean that all preceding work stays on your machine.
+the result; it does not mean that all preceding work stays in the Environment.
 
 <figure class="lz-diagram">
   <picture>
@@ -113,10 +107,8 @@ does not restrict anything by itself.
 
 ## What runs today
 
-Install Lazurio Platform as a versioned release. One program includes the
-CLI and Apps and generates the instructions agents read in your Lazurio Folder.
-Day-to-day work uses that installation and the separate working copies of your
-Organization and modules. See [deployment and operations](/en/deployment-operations/).
+Lazurio and the agents run in the Environment. See [deployment and operations](/en/deployment-operations/)
+for the installation and [Phone and computer](/en/guide/phone-and-computer/) for ways to connect.
 
 Your chosen AI client and model provider process requests under their own
 terms. Hosted services have their own operating requirements. The

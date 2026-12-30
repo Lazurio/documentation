@@ -4,14 +4,13 @@ description: "Provider behaviour Lazurio met while connecting apps that holds fo
 stableId: lazurio-doc-provider-notes
 locale: en
 summary: "Dated notes on Google Workspace, Slack, Atlassian, Canva, LinkedIn, GitHub and Composio, each checked against the provider's own documentation."
-updatedAt: "2026-11-17"
+updatedAt: "2026-12-29"
 reviewedAt: "2026-11-01"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
-  - lazurio-external-apps-org-steps
-  - lazurio-provider-runbooks
+  - lazurio-provider-catalog
   - lazurio-platform-integrations-catalog
   - lazurio-github-app-broker
   - lazurio-github-app-public-issues
@@ -57,8 +56,7 @@ Environment can connect to them directly, without Composio.
 
 ## Google Workspace
 
-Lazurio recorded these on 7 August 2026; the seven-day expiry is the problem
-its runbook names as the most frequent one.
+Lazurio recorded these observations on 7 August 2026.
 
 - **Seven-day sign-ins.** In a Google Cloud project whose OAuth consent screen
   has the user type External and the publishing status Testing, a test user's
@@ -103,8 +101,7 @@ enough.
 
 ## Atlassian: Jira and Confluence
 
-Lazurio recorded these on 2 September 2026. On 17 November 2026 Atlassian
-still documents a different endpoint than Lazurio's runbook.
+Lazurio recorded these observations on 2 September 2026 and checked the endpoint on 17 November 2026.
 
 - Atlassian's guide now gives `https://mcp.atlassian.com/v2/mcp`. Take the
   address from Atlassian's current guide, not from an older note.
@@ -185,7 +182,7 @@ Lazurio recorded this on 17 October 2026.
 
 ## Sources
 
-- Lazurio: the [external application standard](https://github.com/HumanAndMachines/Lazurio/blob/66e437f7e563574ea35b79dd1bdd193fd0f6b4b6/manual/external-app-integrations.md) and the [provider runbooks](https://github.com/HumanAndMachines/Lazurio/tree/66e437f7e563574ea35b79dd1bdd193fd0f6b4b6/manual/integrations) (in Czech), the [Lazurio for GitHub broker](https://github.com/Lazurio/github-app/blob/56975c96615887520dddc20db60a4b647d4d344d/README.md#opening-issues-in-public-repositories), and Lazurio Platform's [integrations catalog](https://github.com/Lazurio/LazurioPlatform/blob/8c11468b8f7d90c91ea3a6c618af4b38563c3a56/src/integrations/catalog.json#L713-L726) at release v0.1.21.
+- Lazurio: [the integration rules](https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/docs/integrations.md), [the provider catalog](https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/src/integrations/catalog.json), the [Lazurio for GitHub broker](https://github.com/Lazurio/github-app/blob/56975c96615887520dddc20db60a4b647d4d344d/README.md#opening-issues-in-public-repositories), and Lazurio Platform's [integrations catalog](https://github.com/Lazurio/LazurioPlatform/blob/8c11468b8f7d90c91ea3a6c618af4b38563c3a56/src/integrations/catalog.json#L713-L726) at release v0.1.21.
 - Google: [OAuth audience and publishing status](https://support.google.com/cloud/answer/15549945), [refresh token expiration](https://developers.google.com/identity/protocols/oauth2#expiration), [Workspace MCP servers](https://developers.google.com/workspace/guides/configure-mcp-servers).
 - Slack: [Slack MCP server](https://docs.slack.dev/ai/slack-mcp-server/).
 - Atlassian: [getting started with the Atlassian MCP server](https://support.atlassian.com/atlassian-ai-gateway/docs/get-started-with-the-atlassian-remote-mcp-server/) and [admin settings](https://support.atlassian.com/security-and-access-policies/docs/control-atlassian-mcp-server-settings/).

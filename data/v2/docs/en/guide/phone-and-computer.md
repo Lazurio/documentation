@@ -4,7 +4,7 @@ description: "Open your Environment in a phone browser, install Lazurio App on a
 stableId: lazurio-doc-guide-phone-and-computer
 locale: en
 summary: "Open your Environment in a phone browser, install Lazurio App on a computer or check when you can pair Codex with ChatGPT."
-updatedAt: "2026-12-25"
+updatedAt: "2026-12-29"
 reviewedAt: "2026-11-05"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
@@ -16,6 +16,7 @@ sourceRefs:
   - lazurio-client-access
   - lazurio-decision-register-admin-ai
   - lazurio-platform-launchpad-texts-pairing
+  - lazurio-environment-0266
 audience:
   - builder
   - decision-maker
@@ -23,7 +24,9 @@ audience:
   - agent
 ---
 
-On a phone, open your Environment’s address in your own browser. On a computer, you can also use Lazurio App. Either way, sign in with the account that has access to the Environment.
+Open your Environment’s address in a browser on your phone or computer. Sign in with the account that has access. Lazurio runs in the Environment on a Linux server.
+
+As of 29 December 2026, [Lazurio App 0.1.15](https://github.com/Lazurio/lazurio-app/releases/tag/v0.1.15) has stable installers for Windows and macOS. On Android, iOS and Linux, use the browser. App support for these systems and access from every kind of Environment are planned.
 
 ## Lazurio App on a computer
 
@@ -72,6 +75,8 @@ You can find paired devices under **Paired phones**. If you lose your phone, cho
 ## Computer
 
 ### ChatGPT Desktop
+
+When you add the Environment as a remote project, the agent runs in the Environment. You do not install Lazurio on your computer.
 
 If **Settings → Connections → Computer** offers **Connect a computer**, the
 page gives you a prompt: copy it, open ChatGPT Desktop, paste it to the agent

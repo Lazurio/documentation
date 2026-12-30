@@ -4,7 +4,7 @@ description: "Jak vybrat propojení, schválit oprávnění a později přístup
 stableId: lazurio-doc-environment-app-connections
 locale: cs
 summary: "Jak vybrat propojení, schválit oprávnění a později přístup odvolat."
-updatedAt: "2026-12-13"
+updatedAt: "2026-12-29"
 reviewedAt: "2026-11-06"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
@@ -22,6 +22,7 @@ sourceRefs:
   - lazurio-platform-release-v0-1-7
   - lazurio-platform-release-v0-1-8-rc-35
   - lazurio-platform-release-v0-1-22
+  - lazurio-platform-integrations-states-v0-1-41
   - lazurio-platform-release-v0-1-9
   - lazurio-platform-tools-screen-review
   - lazurio-platform-composio-write-gate-question
@@ -33,6 +34,9 @@ sourceRefs:
   - composio-zero-data-retention
   - composio-pricing
   - composio-pricing-for-you
+  - lazurio-environment-0266
+  - lazurio-platform-microsoft-365-company-app
+  - lazurio-platform-message-approval-f14
 audience:
   - builder
   - it-admin
@@ -41,28 +45,24 @@ audience:
 ---
 
 Vy rozhodujete, ke kterým aplikacím se vaše Prostředí připojí. Agenti v něm
-jednají všude, kam sahají přihlášení na jeho zařízení. Organizace může pro svá
-Prostředí vypnout Composio; nic dalšího Lazurio centrálně nevynucuje. Před
-prvním připojením si přečtěte [podmínky a rizika](#co-přijímáte-před-prvním-připojením)
+jednají všude, kam sahají přihlášení v tomto Prostředí. Organizace může pro svá
+Prostředí vypnout Composio a ve firemním Microsoftu 365 nechat odesílání
+pošty vypnuté. Před prvním připojením si přečtěte
+[podmínky a rizika](#co-přijímáte-před-prvním-připojením)
 a ověřte [stav popsaných funkcí](#co-je-dostupné-dnes).
 
-**Prostředí** je místo, kde pro vás pracují agenti. Může běžet na vašem
-počítači nebo být hostované jako Osobní, Pracovní či Týmové Prostředí.
-**Machine** je technické označení počítače nebo virtuálního počítače, na kterém
-Prostředí běží. **Uživatel** je člověk, pro kterého a se kterým agenti pracují
-a který Prostředí a jeho agenty ovládá. **Integrace** je aplikace nebo služba
-připojená k Prostředí. Pravidla níže platí pro každý druh Prostředí.
+Každou službu připojte v **Prostředí**, kde ji agenti potřebují. Je to virtuální
+počítač s Linuxem na serveru. Z počítače nebo telefonu se k němu připojujete.
+Služba připojená k Prostředí je **Integrace**. Pravidla níže platí pro každý druh Prostředí.
 
 ## Model v kostce
 
-Příkaz `lazurio` a rozhraní Aplikace (ve zdrojích Launchpad) používají stejné
-jádro. Spravují nástroje Prostředí a připravují instrukce pro agenty.
-Codex, Claude Code, `gh`, Composio i další nástroje jsou programy příkazové
-řádky nainstalované a přihlášené na zařízení. Jedno Prostředí může sloužit pro
-práci ve více Organizacích. Agenti v něm pracují s plným přístupem: smějí
-všechno, co jim Prostředí dovolí, bez sandboxu a bez schvalování jednotlivých
-příkazů. Potřebujete-li užší práva nebo oddělené kontexty, založte další
-Prostředí a přihlaste v něm jiné účty.
+Příkaz `lazurio`, Aplikace a Nastavení sdílejí jádro, které spravuje nástroje
+a připravuje pokyny pro agenty. Nástroje se instalují a účty se přihlašují
+v Prostředí. Mohou je využít všichni jeho agenti i při dalších úkolech.
+Pracují bez sandboxu a bez schvalování jednotlivých příkazů. Publikace dál
+vyžaduje souhlas. Potřebujete-li přístup omezit, odeberte ho celému Prostředí
+nebo použijte samostatné Prostředí s jinými účty.
 
 ## Kterou cestou aplikace jde
 
@@ -79,7 +79,7 @@ zůstává zapnutý. To samo neurčuje, čí účet máte použít.
 
 Agenti je používají v tomto pořadí a dostanou je všichni agenti a boti
 Prostředí. Aplikace, která už je připojená, si svou cestu ponechá. Kde Prostředí
-Executor nemá, jako dnes na vašem počítači, jde aplikace další cestou.
+Executor nemá, jde aplikace další cestou.
 
 Agenti Integraci nikdy nepřipojují sami, protože přihlášení je váš souhlas.
 Pošlou vám odkaz na její kartu v **Aplikacích → Napojení**. Vlastní MCP server patří
@@ -139,7 +139,7 @@ Katalog uvádí nástroje, které lze agentům určit k používání. Každý m
 | Composio | `composio` | Doporučený | Nastavení |
 | Bitwarden CLI | `bw` | Doporučený; nabízí se v Prostředí na serveru s Linuxem | Vlastní postup |
 | wacli | `wacli` | Volitelný | Nastavení |
-| gogcli | `gog` | Volitelný; nabízí se na počítači a v Osobním Prostředí na serveru, ne v Pracovním | Agent |
+| gogcli | `gog` | Volitelný v Osobním Prostředí, v Pracovním se nenabízí | Agent |
 | Neon CLI | `neon` | Volitelný | Agent |
 
 - **Nastavení v Lazuriu** má připravenou instalaci a přihlášení, v Nastavení →
@@ -164,7 +164,7 @@ skutečným názvem, jednou větou o tom, k čemu slouží, a stavem: **Připoje
 
 - **Přidat a připojit**, když nástroj ještě není nainstalovaný;
 - **Připojit**, když je nainstalovaný, ale nepřihlášený;
-- **Propojit SSH klíč**, když je `gh` přihlášené, ale klíč zařízení není propojený;
+- **Propojit SSH klíč**, když je `gh` přihlášené, ale klíč Prostředí není propojený;
 - **Povolit změny CI**, když je `gh` přihlášené a klíč propojený, ale přihlášení
   zatím nesmí posílat změny `.github/workflows`; přihlášení obnoví s jedním
   dalším kódem;
@@ -185,7 +185,7 @@ nekopírujete a přihlášení můžete dokončit na libovolném zařízení:
   zkontrolujte účet. Mohou ho používat všichni agenti tohoto Prostředí
   i při dalších úkolech a bězích bez dohledu. Jednají pod jménem účtu
   a nemusíte ho vybírat před každým úkonem. Přihlášením nedáváte souhlas
-  k Publikaci. Po potvrzení kódu z `gh` Lazurio propojí SSH klíč zařízení
+  k Publikaci. Po potvrzení kódu z `gh` Lazurio propojí SSH klíč Prostředí
   s tímto účtem.
 - **`composio`** ukáže odkaz. Otevřete ho a přihlaste se. Prostředí Organizace
   pak pracuje v organizaci Composia pojmenované po této Organizaci: Lazurio ji
@@ -197,14 +197,11 @@ nekopírujete a přihlášení můžete dokončit na libovolném zařízení:
 - **`wacli`** ukáže QR kód, který naskenujete ve WhatsAppu, nebo se místo toho
   spáruje přes vaše telefonní číslo.
 
-Odpojením `gh` nebo `composio` se odhlásíte na tomto zařízení. Ověřte, zda
+Odpojením `gh` nebo `composio` se odhlásíte v tomto Prostředí. Ověřte, zda
 Lazurio odebralo z GitHubu i SSH klíč. Pokud klíč zůstal nebo se odebrání
 nepodařilo ověřit, zkontrolujte ve svém účtu GitHubu [SSH and GPG keys](https://github.com/settings/keys).
 Má-li přístup skončit, zrušte příslušná oprávnění i u poskytovatele.
 Odpojením `wacli` zrušíte spárování zařízení.
-
-Připravené postupy běží na Linuxu a macOS. Na Windows se odmítnou a místo nich
-se nabídne připravený prompt pro agenta.
 
 ## Co dělá přepínač „Používají agenti“
 
@@ -214,7 +211,7 @@ kdykoli. Pro IT a agenty: na příkazové řádce ho ovládají `lazurio tools e
 a `lazurio tools disable`.
 
 Nástroj, který agenti používají, se zapíše do instrukcí pro agenty v Lazurio
-Folderu na tomto zařízení. **Lazurio Folder** je složka, jejíž vygenerované
+Folderu v Prostředí. **Lazurio Folder** je složka, jejíž vygenerované
 instrukce a manuál agenti čtou při startu. Executor spravuje MCP servery
 a zpřístupňuje je agentům. Kde Prostředí Executor nemá, agenti používají MCP
 servery dostupné v jejich klientovi.
@@ -285,6 +282,35 @@ patří celému Prostředí. Může je používat každý člen Teamu i každý 
   Prostředí. Lazurio na to před přihlášením upozorní a agent se před připojením
   aplikace zeptá, který týmový účet připojit.
 
+## Proč agent nenajde soubor
+
+Když agent napíše, že soubor nenašel, ověřte tři věci dřív, než budete po někom
+chtít širší přístup: jestli je zdroj v tomto Prostředí připojený, ve kterém účtu
+agent hledal a jestli tento účet soubor otevře. Agent dosáhne jen tam, kam
+dosáhne připojený účet.
+
+| Co vidíte na kartě aplikace v Aplikace → Napojení | Co to znamená | Co udělat |
+| --- | --- | --- |
+| **Připojit** a žádný účet | Zdroj v tomto Prostředí připojený není. | Připojte ho účtem, ve kterém soubor je. |
+| **Přihlášení vypršelo** nebo **Dokončete připojení v prohlížeči, nebo účet odpojte** | Připojení přestalo fungovat nebo se nedokončilo. | Zvolte **Přihlásit znovu**, nebo připojení dokončete. |
+| **Nelze teď ověřit** | Lazurio nepřečetlo stav. Aplikace může být dál připojená. | Zvolte **Zkontrolovat připojení**, ikonu obnovení nahoře na stránce. Aplikaci znovu nepřipojujte. |
+| Několik účtů | Agent mohl hledat v jiném účtu. | Řekněte agentovi, ve kterém účtu soubor je. |
+| Správný účet, připojený | Zdroj i účet jsou v pořádku. | Otevřete soubor přímo v aplikaci stejným účtem. Když ho neotevřete ani tam, požádejte o přístup vlastníka souboru. |
+
+**Příklad.** Agent nenajde nabídku v SharePointu. Zeptejte se ho: „Ve které
+aplikaci a ve kterém účtu jsi hledal? Nic dalšího neotevírej ani neměň. Když
+jsi připojení nemohl ověřit, řekni to.“ Když odpoví, že SharePoint připojený
+není, otevřete jeho kartu. Když hledal jen v Outlooku nebo v jiném účtu,
+řekněte mu správný. Když je účet správný a soubor neotevřete ani v
+SharePointu, nasdílí vám ho jeho vlastník. Agenti postupují stejně: aplikaci,
+jejíž stav se jen nepodařilo ověřit, neoznačí za nepřipojenou, a když není
+jasné, který účet Microsoftu použít, zeptají se.
+
+U firemní aplikace Microsoft 365 pokrývá připojení navíc jen části, které
+Organizace vybrala. [Jak připojit Outlook a
+SharePoint](/cs/microsoft-365/#jak-připojit-outlook-a-sharepoint-v-lazuriu)
+ukazuje, jak je ověří uživatel, Admin Organizace a IT.
+
 ## Doporučení pro Adminy Organizace
 
 Kromě nastavení Organizace Lazurio nevynucuje ani nesleduje, jak uživatel své
@@ -305,20 +331,26 @@ Prostředí připojuje.
 
 ## Zápisy a Publikace
 
-Připojená aplikace je agentům dostupná celá, včetně zápisu a mazání, dokud ji
-neomezíte. Možnost zapisovat není souhlas s publikací. Navenek viditelný zápis,
-třeba odeslání e-mailu nebo změnu sdíleného kalendáře, agent udělá jen na váš
-pokyn. Plný přístup uvnitř Prostředí na tom nic nemění.
+Většinu aplikací mohou agenti používat v plném rozsahu práv připojeného
+účtu, často včetně zápisu a mazání. K 29. prosinci 2026 nabízí
+napojení Teams ve firemním Microsoftu 365 jen čtení.
 
-Dnes je to pracovní pravidlo, které agenti dodržují. Lazurio zápis přes připojenou
-aplikaci neblokuje. Executor umí volání pozastavit ke schválení, ale znovu ho
-spustí sám agent, podle stejného pravidla. Zda vlastní filtry Composia platí na
-všech cestách, je [otevřená otázka](https://github.com/Lazurio/LazurioPlatform/issues/39).
-Firemní aplikace Microsoft 365 odesílá poštu jen tam, kde Organizace odesílání
-zapne (`send_mail` v jejím nastavení Microsoftu 365, se souhlasem správce tenantu
-s oprávněním `Mail.Send`). I pak agent připraví e-mail jako koncept, ukáže vám ho
-a odešle právě tento koncept až po vašem souhlasu s odesláním. Kde odesílání
-zapnuté není, agent koncept připraví, ale neodešle.
+Možnost zapisovat není souhlas s Publikací. Změnu, kterou uvidí ostatní,
+třeba úpravu sdíleného kalendáře, agent provede jen na váš pokyn.
+Toto pravidlo platí i při plném přístupu. Agenti se jím řídí, ale Lazurio
+zápis přes připojenou aplikaci technicky nezablokuje, když váš souhlas
+chybí. Omezení firemního Microsoftu 365 popsaná v tomto oddílu platí
+nezávisle na vašem souhlasu.
+
+Executor umí volání pozastavit ke schválení, ale znovu ho spustí sám agent
+podle stejného pravidla. Zda vlastní filtry Composia platí na všech cestách,
+je [otevřená otázka](https://github.com/Lazurio/LazurioPlatform/issues/39).
+
+Přes napojení firemního Microsoftu 365 může agent odeslat poštu, jen když
+Organizace odesílání zapne (`send_mail`) a správce tenantu schválí oprávnění
+`Mail.Send`. I pak vám agent standardně ukáže adresáta a přesné znění
+konceptu a odešle jen to, co schválíte. Když je odesílání vypnuté, agent
+přes toto napojení koncept připraví, ale neodešle.
 
 ## Co přijímáte před prvním připojením
 
@@ -352,7 +384,7 @@ Před připojením si projděte tyto podmínky a rizika:
   je [stále otevřené](https://github.com/Lazurio/LazurioPlatform/issues/40).
 - **Přihlášení sahá všude, kam sahá účet.** Agenti mohou použít všechno, co smí
   přihlášený účet, nejen to, co potřebuje aktuální úkol.
-- **Více Organizací na jednom zařízení je jedno Prostředí.** Agenti volí nástroj
+- **Více Organizací může sdílet jedno Prostředí.** Agenti volí nástroj
   té Organizace, pro kterou pracují, a data mezi Organizacemi nepřenášejí. Je to
   pracovní pravidlo, ne technická hranice. Kde hranice platit musí, použijte
   oddělená Prostředí.
@@ -370,14 +402,14 @@ Tabulka byla ověřena 17. 11. 2026 proti vydání
 | Funkce | Stav | Doklad |
 | --- | --- | --- |
 | Katalog s úrovněmi a způsoby nastavení; `lazurio tools list`, `enable`, `disable`, `note` a `prompt`; nástroje v instrukcích Folderu | Vydáno od v0.1.7 (27. 9. 2026) | [Rozhodnutí F18](https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/decisions.md#f18--enabled-tools-of-the-environment), [vydání v0.1.7](https://github.com/Lazurio/LazurioPlatform/releases/tag/v0.1.7) |
-| Připravená instalace a přihlášení nástrojů `gh`, `composio` a `wacli` na Linuxu a macOS | Vydáno od v0.1.7 (27. 9. 2026) | [Rozhodnutí F19](https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/decisions.md#f19--curated-installation-and-login-of-catalog-tools), [nástroje Prostředí](https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/environment-tools.md) |
+| Připravená instalace a přihlášení nástrojů `gh`, `composio` a `wacli` v Prostředí s Linuxem | Vydáno od v0.1.7 (27. 9. 2026) | [Rozhodnutí F19](https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/decisions.md#f19--curated-installation-and-login-of-catalog-tools), [nástroje Prostředí](https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/environment-tools.md) |
 | **Nastavení → Nástroje** s akcemi Připojit a Odpojit, přihlášení, které zapne přepínač **Používají agenti**, propojení SSH klíče zařízení přes `gh`, `gh` v Týmovém Prostředí přes Lazurio for GitHub | Poprvé v kandidátech v0.1.8 (SSH klíč a `gh` v Týmovém Prostředí od [v0.1.8-rc.1](https://github.com/Lazurio/LazurioPlatform/releases/tag/v0.1.8-rc.1), 28. 9. 2026; Připojit, Odpojit a přepínač zapnutý přihlášením od [v0.1.8-rc.27](https://github.com/Lazurio/LazurioPlatform/releases/tag/v0.1.8-rc.27), 5. 10. 2026); ve v0.1.22 | [Sekce Nástroje](https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/launchpad-development.md#tools-section) |
 | **Povolit změny CI** u `gh`, jehož přihlášení nesmí posílat změny `.github/workflows`; přihlášení Composia čeká, dokud se Organizace do Prostředí nestáhne | Od v0.1.21 (13. 11. 2026) | [Nástroje Prostředí](https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/environment-tools.md), [Integrace](https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/integrations.md#the-composio-organization-of-an-environment) |
 | **Aplikace → Napojení**, Executor v Prostředí na serveru, sestavení Composia od Lazuria, nastavení Composia v Organizaci, dvě nastavení Codexu proti aplikacím ChatGPT v Prostředí na serveru, s výjimkami popsanými výše | Ve v0.1.22 | [Integrace](https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/integrations.md) |
 | Firemní aplikace Microsoft 365 (Outlook, OneDrive, SharePoint) bez `Mail.Send`, nastavená pull requestem s review | Podporováno od [v0.1.9](https://github.com/Lazurio/LazurioPlatform/releases/tag/v0.1.9) (19. 10. 2026), s [otevřenými kontrolami](/cs/microsoft-365/) | [Integrace](https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/integrations.md#the-microsoft-365-company-app) |
 | Přepínač aplikací ChatGPT a nastavení Microsoftu 365 v Přehledu Organizace včetně odesílání pošty | Rozhodnuto, zatím nenasazeno | [Rozhodnutí 0162](https://github.com/Lazurio/LazurioPlatform/blob/7db84856de0181645884f18893aa9579804c20eb/docs/decision-register.md#0162--integrations-applications-connected-to-an-environment-one-path-each) |
 | Google Workspace jako firemní aplikace | Rozhodnuto, zatím neimplementováno | [Integrace](https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/integrations.md), [rozhodnutí 0162](https://github.com/Lazurio/LazurioPlatform/blob/7db84856de0181645884f18893aa9579804c20eb/docs/decision-register.md#0162--integrations-applications-connected-to-an-environment-one-path-each) |
-| Předání připraveného promptu nástroje rovnou do chatu s agentem (dnes se ukáže ke zkopírování); připravené postupy na Windows | Plánováno, není postaveno | [Rozhodnutí F19](https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/decisions.md#f19--curated-installation-and-login-of-catalog-tools) |
+| Předání připraveného promptu nástroje rovnou do chatu s agentem (dnes se ukáže ke zkopírování) | Plánováno, není postaveno | [Rozhodnutí F19](https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/decisions.md#f19--curated-installation-and-login-of-catalog-tools) |
 
 Ověřte, kterou verzi vaše Prostředí skutečně používá. Starší verze může tyto akce
 pojmenovávat jinak nebo je nemít: v0.1.7 je nazývá **Nainstalovat a přihlásit**,
@@ -390,6 +422,6 @@ pojmenovávat jinak nebo je nemít: v0.1.7 je nazývá **Nainstalovat a přihlá
 - [Manuál agentů Lazurio Platform](https://github.com/Lazurio/LazurioPlatform/blob/8c11468b8f7d90c91ea3a6c618af4b38563c3a56/src/folder/manual.ts) ve vydání v0.1.21, beze změny ve v0.1.22: agenti Integraci nikdy nepřipojují sami, co dělají, když aplikace cestu nemá, a žádná vlastní integrace.
 - [Rozhodnutí F17, F18 a F19 v LazurioPlatform](https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/decisions.md#f18--enabled-tools-of-the-environment) s jejich dodatky: nástroje uživatele, katalog, instrukce Folderu, poznámka, připravené přihlášení, `gh` v Týmovém Prostředí a týmové účty.
 - [Nástroje Prostředí](https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/environment-tools.md): katalog, kde se nástroj nabízí, co rozhoduje Organizace a příkazy `lazurio tools`.
-- [Sekce Nástroje v Launchpadu](https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/launchpad-development.md#tools-section): co sekce ukazuje a jaké nabízí akce.
+- [Nástroje v Nastavení](https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/launchpad-development.md#tools-section): co sekce ukazuje a jaké nabízí akce.
 - LazurioPlatform [vydání v0.1.22](https://github.com/Lazurio/LazurioPlatform/releases/tag/v0.1.22), [vydání v0.1.7](https://github.com/Lazurio/LazurioPlatform/releases/tag/v0.1.7) a [kandidát vydání v0.1.8-rc.35](https://github.com/Lazurio/LazurioPlatform/releases/tag/v0.1.8-rc.35).
 - [Přihlášení v Composiu](https://docs.composio.dev/docs/authentication), [správa tokenů](https://docs.composio.dev/docs/security/token-custody), [uchování dat](https://docs.composio.dev/docs/security/data-retention), [Zero Data Retention](https://docs.composio.dev/docs/security/zero-data-retention) a ceníky ([platforma](https://composio.dev/pricing/platform), [„For you“](https://composio.dev/pricing/for-you)): jak přihlášení, přihlašovací údaje, logy a podmínky popisuje samo Composio.

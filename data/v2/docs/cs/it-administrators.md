@@ -4,7 +4,7 @@ description: "Co ověřit před pilotem a produkčním nasazením Lazuria."
 stableId: lazurio-doc-it-administrators
 locale: cs
 summary: "Přehled pro správce IT: hranice přístupu, podmínky poskytovatelů a schvalování výsledků před nasazením."
-updatedAt: "2026-12-24"
+updatedAt: "2026-12-29"
 reviewedAt: "2026-09-15"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
@@ -13,7 +13,6 @@ sourceRefs:
   - lazurio-github-identity
   - lazurio-buddy-gen4-folder
   - lazurio-user-roles-current
-  - lazurio-readme
   - lazurio-platform-readme-release
   - lazurio-license
   - lazurio-platform-license
@@ -22,6 +21,7 @@ sourceRefs:
   - lazurio-external-apps
   - lazurio-external-apps-0162
   - lazurio-secret-custody
+  - lazurio-environment-0266
 audience:
   - it-admin
   - decision-maker
@@ -33,18 +33,13 @@ doložit před nasazením. Lazurio používá Git repozitáře pro firemní podk
 a historii změn. Agent připravuje návrhy, jejich zveřejnění se schvaluje
 zvlášť. Přístupy dál určují GitHub, operační systém a připojené služby.
 
-Tento přehled vychází z instalovatelné Lazurio Platform v0.1.21 z 13. listopadu
-2026. CLI a Aplikace sdílejí jeden instalovaný program, který připravuje instrukce
-pro agenty v Lazurio Folderu
-([README](https://github.com/Lazurio/LazurioPlatform/blob/8c11468b8f7d90c91ea3a6c618af4b38563c3a56/README.md)).
-Součástí není předplatné AI ani univerzální sandbox. Starší repozitář Lazurio
-rootu se v revizi `3c5bda5`, na kterou tento přehled u některých pravidel dál
-odkazuje, spouštěl ze zdrojové pracovní kopie s Gitem a Bunem spravované
-technickým provozovatelem a měl experimentální CLI v0; to popisuje tuto revizi,
-ne současné vydání.
+Před schválením určete **účet, Prostředí, zařízení, Organizaci, nástroje
+a dostupná data**. Zvlášť ověřte, kdo smí výsledek zveřejnit. Součástí
+Lazuria není předplatné AI ani univerzální sandbox.
 
-Před schválením určete **účet, zařízení, Organizaci, nástroj a dostupná data**.
-Zvlášť ověřte, kdo smí výsledek zveřejnit.
+V Prostředí s Linuxem jsou Lazurio, pracovní kopie, klient agenta a integrace.
+Data mohou odcházet do GitHubu, k poskytovatelům modelu a aplikací i do dalších
+zapnutých služeb.
 
 Volitelné hostované služby jsou samostatné služby; do seznamu součástí patří
 jen tehdy, když je konkrétní nasazení zapne.
@@ -53,9 +48,8 @@ jen tehdy, když je konkrétní nasazení zapne.
 
 | Položka | Současný stav podle veřejných zdrojů |
 | --- | --- |
-| Podoba produktu | Instalovatelné CLI a Aplikace s generovanými instrukcemi. Kopie zdrojového kódu není podmínkou každodenní práce. Vydání jsou verzovaná; tento přehled je ověřený proti v0.1.21 z 13. listopadu 2026. |
-| Vyspělost prostředí | README Lazurio Platform stav dál označuje jako kandidáty na vydání (release candidates) a stávající instalace zůstávají na své dosavadní implementaci, dokud nebude nasazený hostovaný vstup a synchronizace obsahu. Ověřte instalované vydání a zapnuté služby. Vydání produktu nedokládá nasazení každé volitelné služby. |
-| Licence | Lazurio Platform je dostupná pod [Elastic License 2.0](https://github.com/Lazurio/LazurioPlatform/blob/fe72f68721e3f9968e8e52cee390af106f4e319c/LICENSE) a na Apache se automaticky nepřevádí. Hostovaná nebo spravovaná služba pro třetí strany, která zpřístupňuje podstatnou část funkcí nebo funkcionality softwaru, vyžaduje samostatnou smlouvu, i když je zdarma. Nejde o zákaz každého hostingu: interní použití ve firmě, i na pronajatém serveru nebo v interním cloudu, licence za svých podmínek povoluje ([rozsah](https://github.com/Lazurio/LazurioPlatform/blob/fe72f68721e3f9968e8e52cee390af106f4e319c/docs/licensing.md)). Starší repozitář Lazurio rootu je pod [FSL-1.1-Apache-2.0](https://github.com/HumanAndMachines/Lazurio/blob/3c5bda5d54c5556a0e54f3c339d988aa911fda60/LICENSE.md) a na každou jeho vydanou verzi se po dvou letech začne vztahovat Apache 2.0. |
+| Kde Lazurio běží | Pouze v Prostředí na serveru s Linuxem. Lidé se připojují z [počítačů a telefonů](/cs/guide/phone-and-computer/). |
+| Vydání a licence | Porovnejte [stav vydání a licenci](/cs/public-evidence/#podoba-produktu-a-jeho-zralost) s nainstalovanou verzí a ověřte, které služby jsou zapnuté. |
 | Záruky | Nepřislibujeme certifikaci, univerzální úroveň služby, dobu uchování dat ani jednotné uspořádání nasazení. Podpora a hosting se řeší pro konkrétní nasazení. |
 
 ## Stručně
@@ -63,8 +57,8 @@ jen tehdy, když je konkrétní nasazení zapne.
 | Oblast | Jak je Lazurio navržené | Co má IT ověřit v konkrétním nasazení |
 | --- | --- | --- |
 | Identita | Agent se musí držet oprávnění uživatele. GitHub zaznamená účet, který úkon provedl. | Ověřte použitý účet, práva k repozitáři a vlastníka zařízení. Ze jména u commitu samotného nepoznáte, kdo jednal. |
-| Oddělení firem | Jedna firma odpovídá jedné Organizaci a hranici přístupů v GitHubu; jedno zařízení je však stále jedna doména důvěry. | Připojené jsou jen zamýšlené repozitáře. Kde firmy nemají sdílet hranici operačního systému, použijte oddělená zařízení nebo rovnocennou izolaci. |
-| Lokální pracovní prostředí | Práce vychází z lokálně stažených, verzovaných podkladů na zařízení uživatele. | Zabezpečení zařízení, šifrování disku, dohled nad koncovými zařízeními, zálohování a odebrání přístupů odpovídají interním pravidlům. |
+| Hranice Organizace | Každá Organizace má vlastní oprávnění na GitHubu. Jedno Prostředí je jedna doména důvěry. | Ověřte přítomné repozitáře. Kde Organizace nesmějí sdílet operační systém, použijte samostatná Prostředí nebo rovnocenné oddělení. |
+| Pracovní podklady | Agenti používají pracovní kopie a nástroje v Prostředí. | Ověřte ochranu zařízení, šifrování, dohled, zálohování a odvolání přístupů. |
 | Schválení výsledku | Výstup agenta je nejprve vratný návrh. Sloučení změny, nasazení, odeslání nebo jiné zveřejnění vyžaduje příslušné oprávnění. | Pravidla repozitářů, povinné kontroly a oprávnění k nasazení skutečně vynucují zamýšlený schvalovací postup. |
 | Externí aplikace | Každá připojená aplikace má jednu cestu: nástroj, Executor, nebo Composio, pokud ho Organizace povolí. Přihlášení nástrojů a Executoru zůstávají v Prostředí a lze je samostatně odvolat; připojení přes Composio patří účtu Composia a Composio drží jejich tokeny i obsah volání. | U každého poskytovatele jsou schválené rozsahy oprávnění, datové toky, uchovávání dat i postup odebrání přístupu. |
 | Přihlašovací a tajné údaje | Citlivé údaje patří do vyhrazených úložišť mimo Git a veřejnou dokumentaci. | Zvolené úložiště, obměna údajů, reakce na incident a kontrola úniků fungují i v praxi. |
@@ -87,9 +81,8 @@ Před nasazením zmapujte těchto pět míst:
    uživatele.
 4. Poskytovatele modelu a hostingu, které využívá zvolený klient a jednotlivé
    Moduly.
-5. Volitelné hostované služby Lazuria, například Dashboard, týmový workspace
-   nebo hostované Osobní Prostředí, pokud je konkrétní nasazení skutečně používá.
-   Buddy v něm běží uvnitř Lazuria, ne jako samostatná služba.
+5. Další služby zapnuté v konkrétním nasazení. Buddyho zahrňte do přehledu
+   Osobního Prostředí, ve kterém běží.
 
 To, že Lazurio určitý typ integrace podporuje, ještě neznamená, že je v daném
 prostředí zapnutý. Pro konkrétní nasazení si vyžádejte aktuální seznam
@@ -97,7 +90,7 @@ poskytovatelů, rozsahů oprávnění, vlastníků a postupů pro odebrání př
 
 ## Jak se brání nechtěnému zveřejnění nebo nasazení?
 
-[Pravidla spolupráce v Lazuriu](https://github.com/HumanAndMachines/Lazurio/blob/3c5bda5d54c5556a0e54f3c339d988aa911fda60/AGENTS.md)
+[Pravidla Publikace v Lazuriu](https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/docs/decision-register.md#L343-L349)
 oddělují editovatelný návrh od okamžiku, kdy se výsledek skutečně zveřejní nebo
 nasadí. Při vývoji se běžně pracuje na samostatné větvi a přes pull request.
 Pravidla větví, povinné kontroly, review a oprávnění k merge mohou chránit
@@ -144,8 +137,7 @@ zapnuté.
 
 Začněte omezeným pilotem, pokud lze jednoznačně určit a otestovat identity,
 repozitáře, integrace, poskytovatele modelu a schvalování výsledků. Plošné
-nasazení neschvalujte pouze na základě tohoto přehledu. Pilot ze zdrojové
-pracovní kopie má jiná rizika podpory a správy změn než spravovaný produkt.
+nasazení neschvalujte pouze na základě tohoto přehledu.
 Podrobnosti najdete na
 stránkách [Přístup k datům a bezpečnost](/cs/data-access-security/) a
 [Nasazení a provoz](/cs/deployment-operations/).

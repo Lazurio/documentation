@@ -4,8 +4,8 @@ description: "Co po přechodu na nový Lazurio Chat zůstane, co udělat předem
 stableId: lazurio-doc-guide-new-chat
 locale: cs
 summary: "Co po přechodu na nový Lazurio Chat zůstane, co udělat předem a kde najdete to, co dnes používáte."
-updatedAt: "2026-12-29"
-reviewedAt: "2026-12-29"
+updatedAt: "2026-12-30"
+reviewedAt: "2026-12-30"
 reviewOwner: Anna Blazickova
 secondReviewOwner: Pablo AI
 trustCritical: true
@@ -16,6 +16,9 @@ sourceRefs:
   - lazurio-chat-approvals
   - lazurio-chat-full-access
   - lazurio-chat-source-control
+  - lazurio-chat-phone-composer
+  - lazurio-platform-chat-pages
+  - lazurio-platform-bots-switch
 audience:
   - builder
   - decision-maker
@@ -33,6 +36,8 @@ Prostředí přecházejí postupně. Dokud vaše nepřejde, nic se pro vás nem�
 - Adresa Prostředí, vaše přihlášení a to, kdo má kam přístup.
 - Všechny Chaty, i ty vyřízené.
 - Soubory, moduly, napojené služby a přihlášení k AI.
+- Uložené odkazy na Aplikace, Soubory, Napojení a Nastavení. Otevřou se rovnou
+  v Chatu.
 
 ## Co udělat, než Prostředí přejde
 
@@ -48,12 +53,15 @@ později.
 
 ## Kde co najdete
 
+Tabulka platí pro počítač. Na telefonu je Chat uspořádaný jinak, popisuje to
+oddíl níž.
+
 | Co hledáte | V novém Chatu |
 | --- | --- |
 | Založit vlákno | **Nový Chat** vlevo nahoře |
 | Aplikace, Soubory a Napojení | Vlevo pod hledáním. Otevřou se přímo v Chatu a rozepsaná zpráva vás počká. |
-| Automatizace | Vlevo pod Napojením, jen tam, kde ve vašem Prostředí běží. Otevřou se na vlastní stránce. |
-| Nastavení | Klikněte vlevo dole na své jméno. |
+| Automatizace | Jmenují se teď **Lazurio Bots**. Najdete je v nabídce pod názvem **Lazurio Chat** vlevo nahoře, jen tam, kde ve vašem Prostředí běží. |
+| Nastavení, Skilly a Trezor | Klikněte vlevo dole na své jméno. |
 | Uklizené Chaty (**Settled**) | **Vyřízené** dole v seznamu Chatů. Místo **Settle** je teď **Vyřídit**. |
 | Prohlížeč, terminál, soubory projektu a změny v kódu | Tlačítko **Přepnout pravý panel** vpravo nahoře otevře **Novou kartu** s rychlými volbami a pod nimi vaše Aplikace. |
 | Tlačítka Gitu (commit, push, pull request) | Nová verze je neukazuje, dokud si je nezapnete: **Nastavení → Vzhled → Podrobnosti Chatu → Akce Gitu**. Agenti je k práci nepotřebují. |
@@ -61,20 +69,28 @@ později.
 
 ## Co je nové
 
+**Napojení služeb, Nastavení i Trezor máte přímo v Chatu.** Když máte zadat
+heslo nebo dát souhlas, otevře se vám na to vlastní karta prohlížeče. Do
+rozhovoru s agentem hesla nepište.
+
 **Schvalování** ukazuje práci na GitHubu, která čeká na vaše rozhodnutí. Číslo
 vedle něj říká, kolik toho je. Schválení samo práci nesloučí. Když má pull
 request na GitHubu zapnuté automatické sloučení, uvidíte to předem.
 
 **Prohlížeč v pravém panelu** je tentýž, ve kterém pracují vaši agenti, i s jeho
 přihlášeními. Vidíte v něm, co agent dělá, a můžete pokračovat ve stejné kartě.
+Když se má někde přihlásit člověk, zvolte **Převzít ovládání**, přihlaste se
+a přes **Uvolnit ovládání** stránku agentovi vraťte.
 
 **Agenti mají v Chatu vždy plný přístup**, stejně jako dosud ve výchozím
 nastavení. Volba oprávnění proto u zprávy není. Co smí agent zveřejnit, se tím
 nemění: na Publikaci se vás zeptá.
 
 **Na telefonu** je Chat uspořádaný pro jednu ruku. Dole přepínáte mezi
-**Domů** a **Více**, v Osobním Prostředí i k Buddymu. Seznam Chatů otevřete
-vlevo nahoře.
+**Domů** a **Více**, v Osobním Prostředí i k Buddymu. Ve **Více** najdete
+Aplikace, Soubory, Napojení, Schvalování, Využití, Nastavení i Lazurio Bots.
+Seznam Chatů otevřete vlevo nahoře, pravý panel přes **…** vpravo nahoře. Pole
+pro zprávu je v klidu jeden řádek a klepnutím se rozbalí.
 
 ## Když něco nenajdete
 

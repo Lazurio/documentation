@@ -4,14 +4,12 @@ description: "Co Lazurio potřebuje od tenantu Microsoft 365, o čem rozhoduje I
 stableId: lazurio-doc-microsoft-365
 locale: cs
 summary: "Jedna aplikace Entra pro jediný tenant s delegovanými oprávněními Graphu a bez tajného klíče: co schvaluje IT, postup Admina Organizace, podmíněný přístup, audit a odvolání."
-updatedAt: "2026-12-28"
+updatedAt: "2026-12-29"
 reviewedAt: "2026-11-01"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
-  - lazurio-microsoft-365-company-app
-  - lazurio-microsoft-365-for-it
   - lazurio-platform-microsoft-365-company-app
   - lazurio-platform-decision-f45
   - lazurio-platform-release-v0-1-9
@@ -127,7 +125,7 @@ Ve výchozím stavu aplikace nemá `Mail.Send`: odesílání pošty zůstává v
 dokud ho Organizace nezapne přepínačem `send_mail` a nepřidá `Mail.Send` se
 souhlasem správce; agent pak odešle jen koncept, který už leží ve vlastní
 schránce přihlášeného uživatele. Nežádá `MailboxSettings.ReadWrite` ani
-oprávnění ke sdíleným schránkám (`.Shared`). Runbook Lazuria od 10. 12. 2026
+oprávnění ke sdíleným schránkám (`.Shared`). [Specifikace aplikace Organizace](https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/docs/integrations.md#the-microsoft-365-company-app)
 přidává Teams jen ke čtení: týmy, kanály, chaty a jejich zprávy a přepisy
 schůzek (`Team.ReadBasic.All`, `Channel.ReadBasic.All`,
 `ChannelMessage.Read.All`, `Chat.Read`, `OnlineMeetings.Read`,
@@ -329,10 +327,6 @@ tenant se souhlasem správce tento štítek nic nemění.
   v Osobním Prostředí zůstávají na Composiu. Viz
   [napojení Prostředí na aplikace](/cs/environment-app-connections/).
 
-V GEN3, tedy v Lazurio Rootu na počítači uživatele, karta aplikace Organizace
-není; runbook GEN3 připojí účet přes Executor jen na výslovný pokyn uživatele,
-se stejnou registrací aplikace.
-
 ## Zdroje
 
 Stránky Microsoft Learn byly přečtené 1. 11. 2026 a znovu 17. 11. 2026.
@@ -340,4 +334,4 @@ Stránky Microsoft Learn byly přečtené 1. 11. 2026 a znovu 17. 11. 2026.
 - Microsoft: [oprávnění a souhlas](https://learn.microsoft.com/en-us/entra/identity-platform/permissions-consent-overview), [přehled oprávnění Graphu](https://learn.microsoft.com/en-us/graph/permissions-reference), [zásady souhlasu](https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/manage-app-consent-policies), [souhlas správce za celý tenant](https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/grant-admin-consent), [přiřazení uživatelů a skupin](https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/assign-user-or-group-access-portal), [kdo smí registrovat aplikace](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/delegate-app-roles), [registrace aplikace](https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-register-app), [přidání návratové adresy](https://learn.microsoft.com/en-us/entra/identity-platform/how-to-add-redirect-uri), [vlastnosti podnikové aplikace](https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/application-properties), [pravidla návratových adres](https://learn.microsoft.com/en-us/entra/identity-platform/reply-url), [toky veřejného klienta](https://learn.microsoft.com/en-us/entra/identity-platform/scenario-desktop-app-configuration), [tok autorizačního kódu](https://learn.microsoft.com/en-us/entra/identity-platform/v2-oauth2-auth-code-flow).
 - Microsoft: [přístupové tokeny](https://learn.microsoft.com/en-us/entra/identity-platform/access-tokens), [obnovovací tokeny](https://learn.microsoft.com/en-us/entra/identity-platform/refresh-tokens), [odvolání přístupu uživatele](https://learn.microsoft.com/en-us/entra/identity/users/users-revoke-access), [`revokeSignInSessions`](https://learn.microsoft.com/en-us/graph/api/user-revokesigninsessions), [frekvence přihlášení](https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-session-lifetime), [chybové kódy](https://learn.microsoft.com/en-us/entra/identity-platform/reference-error-codes), [neinteraktivní přihlášení](https://learn.microsoft.com/en-us/entra/identity/monitoring-health/concept-noninteractive-sign-ins), [audit v Purview](https://learn.microsoft.com/en-us/purview/audit-solutions-overview), [ověření vydavatele](https://learn.microsoft.com/en-us/entra/identity-platform/publisher-verification-overview).
 - Microsoft: [vytvoření události](https://learn.microsoft.com/en-us/graph/api/user-post-events), [zrušení události](https://learn.microsoft.com/en-us/graph/api/event-cancel), [odkazy ke sdílení](https://learn.microsoft.com/en-us/graph/api/driveitem-createlink), [pozvání k souboru](https://learn.microsoft.com/en-us/graph/api/driveitem-invite), [přehled Work IQ](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/work-iq/) a [oprávnění Work IQ](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/work-iq/permissions).
-- Lazurio: [runbook Microsoft 365 z GEN3](https://github.com/HumanAndMachines/Lazurio/blob/66e437f7e563574ea35b79dd1bdd193fd0f6b4b6/manual/integrations/microsoft-365.md) a [stránka pro IT](https://github.com/HumanAndMachines/Lazurio/blob/66e437f7e563574ea35b79dd1bdd193fd0f6b4b6/manual/integrations/microsoft-365-for-it.md), v Lazurio Platform [kontrakt Organizace](https://github.com/Lazurio/LazurioPlatform/blob/8c11468b8f7d90c91ea3a6c618af4b38563c3a56/docs/organization-contract.md#organization-settings) pro tvar nastavení a pořadí čtenářů, [aplikace Organizace](https://github.com/Lazurio/LazurioPlatform/blob/8c11468b8f7d90c91ea3a6c618af4b38563c3a56/docs/integrations.md#the-microsoft-365-company-app) a [rozhodnutí F45](https://github.com/Lazurio/LazurioPlatform/blob/a2927744b5a87113425f93f5e1517ac97b2f6c06/docs/decisions.md#f45--organization-settings-reach-the-environment-asked-through-its-relay-recorded-in-the-folder-reported-back) (anglicky), [test na testovacím tenantu Lazuria](https://github.com/Lazurio/LazurioPlatform/blob/8c11468b8f7d90c91ea3a6c618af4b38563c3a56/docs/decisions.md#f42--integrace-one-catalog-for-the-environment-one-path-per-app-executors-api-behind-the-launchpad) v rozhodnutí F42 (dodatek (c), bod 10) s issues [596](https://github.com/Lazurio/LazurioPlatform/issues/596#issuecomment-6344936802) a [598](https://github.com/Lazurio/LazurioPlatform/issues/598) a [rejstřík rozhodnutí](https://github.com/Lazurio/LazurioPlatform/blob/fe72f68721e3f9968e8e52cee390af106f4e319c/docs/decision-register.md) (rozhodnutí 0162, 0172 a 0194, anglicky).
+- Lazurio: v Lazurio Platform [kontrakt Organizace](https://github.com/Lazurio/LazurioPlatform/blob/8c11468b8f7d90c91ea3a6c618af4b38563c3a56/docs/organization-contract.md#organization-settings) pro tvar nastavení a pořadí čtenářů, [aplikace Organizace](https://github.com/Lazurio/LazurioPlatform/blob/8c11468b8f7d90c91ea3a6c618af4b38563c3a56/docs/integrations.md#the-microsoft-365-company-app) a [rozhodnutí F45](https://github.com/Lazurio/LazurioPlatform/blob/a2927744b5a87113425f93f5e1517ac97b2f6c06/docs/decisions.md#f45--organization-settings-reach-the-environment-asked-through-its-relay-recorded-in-the-folder-reported-back) (anglicky), [test na testovacím tenantu Lazuria](https://github.com/Lazurio/LazurioPlatform/blob/8c11468b8f7d90c91ea3a6c618af4b38563c3a56/docs/decisions.md#f42--integrace-one-catalog-for-the-environment-one-path-per-app-executors-api-behind-the-launchpad) v rozhodnutí F42 (dodatek (c), bod 10) s issues [596](https://github.com/Lazurio/LazurioPlatform/issues/596#issuecomment-6344936802) a [598](https://github.com/Lazurio/LazurioPlatform/issues/598) a [rejstřík rozhodnutí](https://github.com/Lazurio/LazurioPlatform/blob/fe72f68721e3f9968e8e52cee390af106f4e319c/docs/decision-register.md) (rozhodnutí 0162, 0172 a 0194, anglicky).
