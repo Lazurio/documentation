@@ -1,0 +1,153 @@
+---
+import { Icon } from '@astrojs/starlight/components'
+
+const cs = Astro.currentLocale === 'cs'
+---
+
+<div id="glossary-filter" class="not-content" data-pagefind-ignore hidden>
+  <div class="summary">
+    <label for="glossary-query">{cs ? 'Hledat ve slovníčku' : 'Find a term'}</label>
+    <span role="status" data-of={cs ? 'z' : 'of'}></span>
+  </div>
+  <div class="field">
+    <Icon name="magnifier" size="1.25rem" />
+    <input id="glossary-query" type="search" autocomplete="off" spellcheck="false"
+      placeholder={cs ? 'Např. Prostředí nebo Buddy' : 'Try Environment or Apps'} />
+    <button type="button" aria-label={cs ? 'Vymazat hledání' : 'Clear search'} hidden>
+      <Icon name="close" size="1.25rem" />
+    </button>
+  </div>
+  <p hidden>{cs ? 'Žádná shoda. Zkuste kratší název.' : 'No matches. Try a shorter name.'}</p>
+</div>
+
+<script>
+  // The rendered names include aliases. Keep the Markdown as the only index.
+  const normalize = (text: string) => text.toLowerCase().normalize('NFD')
+    .replace(/\p{M}/gu, '').trim().replace(/\s+/g, ' ')
+
+  const filter = document.getElementById('glossary-filter')
+  const groups = Array.from(document.querySelectorAll<HTMLElement>('main .lz-glossary'))
+  const heading = groups[0]?.previousElementSibling
+  if (filter && heading) {
+    const input = filter.querySelector('input')!
+    const clear = filter.querySelector('button')!
+    const status = filter.querySelector<HTMLElement>('[role="status"]')!
+    const empty = filter.querySelector('p')!
+    const entries = groups.flatMap(group => Array.from(group.querySelectorAll<HTMLElement>(':scope > p'), row => ({
+      row,
+      name: normalize(row.querySelector('strong:first-child')?.textContent ?? ''),
+    })))
+
+    function update() {
+      const query = normalize(input.value)
+      let count = 0
+      for (const { row, name } of entries) {
+        row.hidden = !name.includes(query)
+        if (!row.hidden) count++
+      }
+      for (const group of groups) {
+        group.hidden = !group.querySelector(':scope > p:not([hidden])')
+        const title = group.previousElementSibling
+        if (title instanceof HTMLElement && title.matches('.sl-heading-wrapper')) {
+          title.hidden = group.hidden
+        }
+      }
+      clear.hidden = !input.value
+      empty.hidden = count > 0
+      status.textContent = `${count} ${status.dataset.of} ${entries.length}`
+    }
+
+    function reset() {
+      input.value = ''
+      update()
+    }
+
+    input.addEventListener('input', update)
+    input.addEventListener('keydown', event => {
+      if (event.key === 'Escape') reset()
+    })
+    clear.addEventListener('click', () => {
+      reset()
+      input.focus()
+    })
+    // Restore a filtered-out section before the browser follows its anchor.
+    for (const link of document.querySelectorAll<HTMLAnchorElement>('a[href^="#"]')) {
+      link.addEventListener('click', () => {
+        if (document.getElementById(decodeURIComponent(link.hash.slice(1)))?.closest('[hidden]')) reset()
+      })
+    }
+    // Back and Forward skip link clicks, and the browser cannot scroll to a hidden heading.
+    window.addEventListener('hashchange', () => {
+      const target = document.querySelector('main .sl-heading-wrapper[hidden] > h2:target')
+      if (!target) return
+      reset()
+      target.scrollIntoView()
+    })
+    heading.before(filter)
+    update()
+    filter.hidden = false
+  }
+</script>
+
+<style>
+  #glossary-filter {
+    margin-top: var(--lz-space-24);
+    color: var(--sl-color-white);
+  }
+  .summary {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: var(--lz-space-4) var(--lz-space-12);
+    margin-bottom: var(--lz-space-8);
+    font-size: var(--lz-size-meta);
+  }
+  label { font-weight: var(--lz-weight-title); }
+  [role="status"] {
+    color: var(--sl-color-gray-3);
+    font-variant-numeric: tabular-nums;
+  }
+  .field {
+    display: flex;
+    align-items: center;
+    gap: var(--lz-space-8);
+    padding-inline: var(--lz-space-16) var(--lz-space-4);
+    border: 1px solid var(--sl-color-gray-4);
+    border-radius: var(--lz-radius-pill);
+    color: var(--sl-color-gray-3);
+  }
+  .field:has(input:focus-visible) {
+    outline: 2px solid var(--sl-color-white);
+    outline-offset: 2px;
+  }
+  input, button {
+    background: transparent;
+    border: 0;
+    color: var(--sl-color-white);
+    padding: 0;
+    min-height: 44px;
+    font: inherit;
+  }
+  /* Draw the keyboard outline around the whole field, including the magnifier. */
+  input:focus-visible { outline: none !important; }
+  button:focus-visible { outline-offset: -4px !important; }
+  input { flex: 1; min-width: 0; font-size: var(--lz-size-body); }
+  p {
+    margin-top: var(--lz-space-16);
+    margin-bottom: var(--lz-space-32);
+    font-weight: var(--lz-weight-medium);
+  }
+  input::placeholder { color: var(--sl-color-gray-3); }
+  input::-webkit-search-cancel-button { display: none; }
+  button:not([hidden]) {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    border-radius: var(--lz-radius-pill);
+    cursor: pointer;
+  }
+  @media (hover: hover) and (pointer: fine) {
+    button:hover { background-color: var(--sl-color-gray-6); }
+  }
+  button:active { background-color: var(--sl-color-gray-5); }
+</style>
