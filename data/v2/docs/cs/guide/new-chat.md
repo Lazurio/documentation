@@ -63,7 +63,8 @@ oddíl níž.
 | Automatizace | Jmenují se teď **Lazurio Bots**. Najdete je v nabídce pod názvem **Lazurio Chat** vlevo nahoře, jen tam, kde ve vašem Prostředí běží. |
 | Nastavení, Skilly a Trezor | Klikněte vlevo dole na své jméno. |
 | Uklizené Chaty (**Settled**) | **Vyřízené** dole v seznamu Chatů. Místo **Settle** je teď **Vyřídit**. |
-| Prohlížeč, terminál, soubory projektu a změny v kódu | Tlačítko **Přepnout pravý panel** vpravo nahoře otevře **Novou kartu** s rychlými volbami a pod nimi vaše Aplikace. |
+| Prohlížeč, soubory projektu a změny v kódu | Tlačítko **Přepnout pravý panel** vpravo nahoře otevře **Novou kartu** s rychlými volbami a pod nimi vaše Aplikace. |
+| Terminál | Je skrytý, dokud ho někdo nezapne: **Nastavení → Obecné → Pro pokročilé → Terminál**. Volba platí pro celé Prostředí. Agenti ho od vás nepotřebují. |
 | Tlačítka Gitu (commit, push, pull request) | Nová verze je neukazuje, dokud si je nezapnete: **Nastavení → Vzhled → Podrobnosti Chatu → Akce Gitu**. Agenti je k práci nepotřebují. |
 | Kolik zbývá z limitu AI | Kroužek vpravo vedle vašeho jména |
 
@@ -90,7 +91,10 @@ nemění: na Publikaci se vás zeptá.
 **Domů** a **Více**, v Osobním Prostředí i k Buddymu. Ve **Více** najdete
 Aplikace, Soubory, Napojení, Schvalování, Využití, Nastavení i Lazurio Bots.
 Seznam Chatů otevřete vlevo nahoře, pravý panel přes **…** vpravo nahoře. Pole
-pro zprávu je v klidu jeden řádek a klepnutím se rozbalí.
+pro zprávu je v klidu jeden řádek a klepnutím se rozbalí. Plus vedle něj nabídne
+fotoaparát, fotky, soubory a **Tajný údaj**, tedy heslo nebo klíč, který se
+v Chatu neukáže. **Využití** je jedna stránka: kolik zbývá z limitů, kdy se
+obnoví a kolik se spotřebovalo.
 
 ## Když něco nenajdete
 

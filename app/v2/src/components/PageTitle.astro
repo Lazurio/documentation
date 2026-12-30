@@ -1,7 +1,11 @@
 ---
 import DefaultPageTitle from '@astrojs/starlight/components/PageTitle.astro'
 import PageDates from './PageDates.astro'
+import GlossaryFilter from './GlossaryFilter.astro'
+
+const isGlossary = Astro.locals.starlightRoute.entry.data.stableId === 'lazurio-doc-guide-glossary'
 ---
 
 <DefaultPageTitle {...Astro.props} />
 <PageDates />
+{isGlossary && <GlossaryFilter />}
