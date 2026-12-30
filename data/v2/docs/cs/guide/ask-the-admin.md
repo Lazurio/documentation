@@ -4,7 +4,7 @@ description: "Co ve vaší Organizaci dělá jen Admin Organizace, jak ho dnes p
 stableId: lazurio-doc-guide-ask-the-admin
 locale: cs
 summary: "Co ve vaší Organizaci dělá jen Admin Organizace, jak ho dnes požádat a co do žádosti patří a co nikdy."
-updatedAt: "2026-12-29"
+updatedAt: "2026-12-30"
 reviewedAt: "2026-11-05"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
@@ -30,6 +30,7 @@ Některé věci ve vaší Organizaci dělá jen Admin Organizace. Požádejte ho
 - Zařizuje místo v týmovém plánu AI Organizace nebo účet AI pro Henryho a oznamuje případný přechod ze staršího nastavení na přímý účet, jakmile je v Organizaci dostupný
   ([Jak se přihlásit k AI](/cs/guide/ai-source/)).
 - Schvaluje a odebírá zařízení ([Schválení zařízení](/cs/guide/device-approval/)).
+- Odebírá přístup člověku, který odešel ([Když z Organizace někdo odejde](/cs/guide/remove-a-person/)).
 - Zařizuje nové Prostředí nebo víc paměti či disku.
 - Zakládá v Organizaci nový modul podle vámi potvrzeného popisu
   ([Moduly](/cs/guide/modules/)).

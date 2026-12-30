@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Add "When somebody leaves the Organization" (cs and en) for the Organization Admin: removing a person from the network with one confirmation, what that closes and what it does not, the steps after it, how access is returned and the order of steps when the network does not answer. Ask the Organization Admin (cs and en) links to it.
 - Add "Where your task runs and whether you can close your laptop" to Open Lazurio on your phone or computer (cs and en): a task started in Chat runs in the Environment and keeps running when the browser or laptop closes, and a table separates Chat, ChatGPT Desktop with a remote project (not verified by Lazurio) and an agent on the person's computer working over SSH (depends on that computer, being phased out under decision 0266). The page description mentions it. No source changes.
 - Review the Environment vault source against current F53 and F54 and stable
   Lazurio v0.1.42. Data access and security (cs and en) now distinguish an
