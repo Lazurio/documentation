@@ -1,0 +1,14 @@
+Wed Dec 30 08:28:50 UTC 2026
+
+    PID    PPID     ELAPSED CMD
+ 927746     872 22-06:28:07 /home/annavesela/.t3/runtime/versions/0.1.10-lazurio.7/t3 __service-launcher
+1291349  927746 19-11:23:35 /home/annavesela/.t3/runtime/versions/0.1.14-lazurio.2/t3 serve
+1291365 1291349 19-11:23:34 /home/annavesela/.t3/runtime/versions/0.1.14-lazurio.2/t3 __process-launcher
+
+State=lingering
+Linger=yes
+login sessions (who): 0
+           │ ├─app-t3code.slice
+           │ │ └─app-t3code-agents.slice
+           │ │   └─app-t3code-agents-5d565dfebd58.slice
+           │ │     ├─t3code-claude-ceb76206.scope
