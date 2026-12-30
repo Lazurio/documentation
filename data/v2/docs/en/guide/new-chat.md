@@ -61,6 +61,7 @@ The table is for a computer. A phone has a layout of its own, described below.
 | Apps, Files and Integrations | On the left below search. They open inside Chat and your unfinished message waits for you. |
 | Automate | It is now called **Lazurio Bots**. Find it in the menu under the name **Lazurio Chat** at the top left, only where it runs in your Environment. |
 | Settings, Skills and the Vault | Click your name at the bottom left. |
+| Which Organization and Environment you are in | At the bottom left under your name. The Organization's mark is on your photo. |
 | Settled threads | **Settled** at the bottom of the list, as today. |
 | The browser, project files and code changes | The **Toggle right panel** button at the top right opens a **New tab** with quick choices, and your apps below them. |
 | The terminal | Hidden until someone turns it on: **Settings → General → For advanced users → Terminal**. The choice holds for the whole Environment. Your agents do not need you to open it. |
@@ -91,7 +92,8 @@ change: it asks you before a Publication.
 **Home** and **More**, and in a Personal Environment also to Buddy. In **More**
 you find Apps, Files, Integrations, Approvals, Usage, Settings and Lazurio Bots.
 The list of chats opens at the top left, the right panel under **…** at the top
-right. The message field rests as a single row and opens with a tap. The plus beside it
+right. Between them stand the Organization and the Environment you are in; tap them
+to switch. The message field rests as a single row and opens with a tap. The plus beside it
 offers the camera, photos, files and a **Secret**, a password or a key that does
 not show in the chat. **Usage** is one page: what is left of the limits, when they
 come back and how much was used.

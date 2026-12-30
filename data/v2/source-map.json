@@ -2127,7 +2127,7 @@
       "title": "Where the Launchpad's own pages are in Lazurio Chat (Beta): a saved address of Apps, Files, Integrations or Settings opens there",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/64a61f4b5f7fc2046717ba972ad3bfa92c6dfe28/src/launchpad/chat-pages.ts",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/8b134238aedc2c4268ad5d96d9091209f411477e/src/launchpad/chat-pages.ts",
       "reviewOwner": "Matej Suchanek",
       "reviewedAt": "2026-12-30",
       "reviewDueAt": "2027-01-29"
@@ -2137,7 +2137,7 @@
       "title": "The switch between Lazurio Chat and Lazurio Bots, and the tile that a phone keeps",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/64a61f4b5f7fc2046717ba972ad3bfa92c6dfe28/src/shell/view.ts",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/8b134238aedc2c4268ad5d96d9091209f411477e/src/shell/view.ts",
       "reviewOwner": "Matej Suchanek",
       "reviewedAt": "2026-12-30",
       "reviewDueAt": "2027-01-29"
