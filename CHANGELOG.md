@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Add "Where your task runs and whether you can close your laptop" to Open Lazurio on your phone or computer (cs and en): a task started in Chat runs in the Environment and keeps running when the browser or laptop closes, and a table separates Chat, ChatGPT Desktop with a remote project (not verified by Lazurio) and an agent on the person's computer working over SSH (depends on that computer, being phased out under decision 0266). The page description mentions it. No source changes.
 - Review the Environment vault source against current F53 and F54 and stable
   Lazurio v0.1.42. Data access and security (cs and en) now distinguish an
   Organization's configured vault from a Personal Environment's separate
