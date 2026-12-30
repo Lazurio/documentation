@@ -487,6 +487,20 @@ test('Czech unknown routes get the Czech not-found page and the closest topic', 
   expect(await feedback.getAttribute('href')).not.toContain('glosary')
 })
 
+for (const [locale, title] of [['cs', '1. Přihlášení'], ['en', '1. Sign in']]) {
+  test(`a misspelled course URL leads to the localized lesson in ${locale}`, async ({ page }) => {
+    const response = await page.goto(`/${locale}/guide/course/first-sign-i/`)
+    expect(response?.status()).toBe(404)
+    const match = page.locator('[data-lz-404-matches] a').first()
+    const lesson = `/${locale}/guide/course/first-sign-in/`
+    await expect(match).toHaveAttribute('href', lesson)
+    await expect(match).toContainText(title)
+    await match.click()
+    await expect(page).toHaveURL(lesson)
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText(locale === 'cs' ? /^Lekce 1:/ : /^Lesson 1:/)
+  })
+}
+
 test('an unrelated unknown route offers starting points instead of a guess', async ({ page }) => {
   await page.goto('/en/pricing/')
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('You will not find this topic in the docs yet.')
