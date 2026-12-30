@@ -2067,27 +2067,27 @@
       "title": "The Czech texts of Lazurio Chat (Beta) 0.1.18, each beside its English source text's key",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/lazurio-chat/blob/b95da300a2ad6e51fbb8748e3b86b22f35bb8d9c/apps/web/src/i18n/translations/cs.json",
+      "url": "https://github.com/Lazurio/lazurio-chat/blob/34c3d9ef379fbb461c89f9c95e17b026cf1559cf/apps/web/src/i18n/translations/cs.json",
       "reviewOwner": "Matej Suchanek",
       "reviewedAt": "2026-12-30",
       "reviewDueAt": "2027-01-29"
     },
     {
       "id": "lazurio-chat-environment-browser",
-      "title": "The Browser in the right panel of Lazurio Chat (Beta) is the Environment's one browser, with its sign-ins",
+      "title": "The Browser in the right panel of Lazurio Chat (Beta) is the Environment's one browser, with its sign-ins, and a page that an agent filled in waits until the next day",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/lazurio-chat/blob/b95da300a2ad6e51fbb8748e3b86b22f35bb8d9c/docs/internals/lazurio-environment-browser.md",
+      "url": "https://github.com/Lazurio/lazurio-chat/blob/34c3d9ef379fbb461c89f9c95e17b026cf1559cf/docs/internals/lazurio-environment-browser.md",
       "reviewOwner": "Matej Suchanek",
       "reviewedAt": "2026-12-30",
       "reviewDueAt": "2027-01-29"
     },
     {
       "id": "lazurio-chat-approvals",
-      "title": "Approvals in Lazurio Chat (Beta): what approving does, and the notice when automatic merging is on",
+      "title": "Approvals in Lazurio Chat (Beta): what approving does, the notice when automatic merging is on, and closing a request that is done",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/lazurio-chat/blob/b95da300a2ad6e51fbb8748e3b86b22f35bb8d9c/apps/web/src/lazurio/ApprovalDetail.tsx",
+      "url": "https://github.com/Lazurio/lazurio-chat/blob/34c3d9ef379fbb461c89f9c95e17b026cf1559cf/apps/web/src/lazurio/ApprovalDetail.tsx",
       "reviewOwner": "Matej Suchanek",
       "reviewedAt": "2026-12-30",
       "reviewDueAt": "2027-01-29"

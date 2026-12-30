@@ -77,12 +77,16 @@ write passwords into the conversation with an agent.
 **Approvals** shows the work on GitHub that waits for your decision. The number
 beside it says how much there is. Approving does not merge the work by itself.
 When the pull request has automatic merging turned on in GitHub, you see it
-before you approve.
+before you approve. Close a request that is done with **Done**. It closes for
+everyone who has it, and you can take it back until you leave Approvals. On a
+computer you make the open item wider by dragging its left edge.
 
 **The browser in the right panel** is the one your agents work in, with its
 sign-ins. You see what an agent does there and can go on in the same tab. When a
 person has to sign in somewhere, choose **Take control**, sign in and give the page
-back to the agent with **Release control**.
+back to the agent with **Release control**. A page that an agent filled in, asking
+whether to send it, waits for you until the next day. An Environment keeps five of
+them at the most, and the site itself may sign you out meanwhile.
 
 **Agents always have full access in Chat**, as they had by default until now, so
 the message field has no permission choice. What an agent may publish does not

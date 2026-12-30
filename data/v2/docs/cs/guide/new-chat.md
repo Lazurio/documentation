@@ -77,12 +77,17 @@ rozhovoru s agentem hesla nepište.
 
 **Schvalování** ukazuje práci na GitHubu, která čeká na vaše rozhodnutí. Číslo
 vedle něj říká, kolik toho je. Schválení samo práci nesloučí. Když má pull
-request na GitHubu zapnuté automatické sloučení, uvidíte to předem.
+request na GitHubu zapnuté automatické sloučení, uvidíte to předem. Požadavek,
+který je vyřízený, zavřete tlačítkem **Hotovo**. Zavře se všem, kdo ho mají,
+a dokud ze Schvalování neodejdete, můžete to vzít zpět. Otevřenou položku si na
+počítači roztáhnete tažením za její levou hranu.
 
 **Prohlížeč v pravém panelu** je tentýž, ve kterém pracují vaši agenti, i s jeho
 přihlášeními. Vidíte v něm, co agent dělá, a můžete pokračovat ve stejné kartě.
 Když se má někde přihlásit člověk, zvolte **Převzít ovládání**, přihlaste se
-a přes **Uvolnit ovládání** stránku agentovi vraťte.
+a přes **Uvolnit ovládání** stránku agentovi vraťte. Stránka, kterou agent
+vyplnil a ptá se, jestli ji má odeslat, na vás počká do druhého dne. Víc než pět
+takových najednou v Prostředí nezůstane a web vás mezitím může sám odhlásit.
 
 **Agenti mají v Chatu vždy plný přístup**, stejně jako dosud ve výchozím
 nastavení. Volba oprávnění proto u zprávy není. Co smí agent zveřejnit, se tím
