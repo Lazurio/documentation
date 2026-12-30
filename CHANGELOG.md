@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- Review the Environment vault source against current F53 and F54 and stable
+  Lazurio v0.1.42. Data access and security (cs and en) now distinguish an
+  Organization's configured vault from a Personal Environment's separate
+  Bitwarden account, describe the confirmed end of an old personal pilot
+  without moving its items, and follow the specific connection refusal.
+  Renew `lazurio-platform-vault` until 2027-01-30. Record:
+  `docs/source-review-2026-12-30-vault.md`.
 - Re-verify the expired source `lazurio-decision-register-entry-without-tailnet` against LazurioPlatform main at 34fb833 (2026-12-30): both exceptions for entry without a tailnet have ended, as Architecture and Tailscale (cs and en) say, so no page changes. Its title now names where each fact stands, because decision 0213 became a pointer; the source is re-pinned and renewed until 2027-01-30 ([record](docs/source-review-2026-12-30.md)).
 - Serve the browser tests from a small static server (`app/v2/scripts/serve-dist.mjs`) instead of `wrangler pages dev`, which sometimes ended in the middle of a run and failed every later test on a refused connection (#73). It keeps the parts of Cloudflare Pages the tests rely on, including the site's own video worker, and a new test disconnects clients mid-response. `preview`, the deployment and the smoke check after it are unchanged. No content changes.
 - Add "Lazurio's values" (cs and en), the ten principles Lazurio is built on and a dated list of what today's version does not meet yet, with an entry in the sidebar after How Lazurio works and a card on the overview. New sources: `lazurio-decisions-values` (decisions 0266, 0172, 0240 and 0103), `lazurio-app-systems` and `lazurio-app-linux-question`. The overview links to the latest Lazurio Platform release instead of naming v0.1.21.
