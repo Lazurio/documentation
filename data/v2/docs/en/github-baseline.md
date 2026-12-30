@@ -4,7 +4,7 @@ description: "What a GitHub Organization needs before Lazurio works in it: roles
 stableId: lazurio-doc-github-baseline
 locale: en
 summary: "The GitHub settings an Organization Owner prepares and reads back before the first Module Contributor: the app, base permission none, the builders Team, infra only for Organization Owners, protected main and merging."
-updatedAt: "2026-12-27"
+updatedAt: "2026-12-29"
 reviewedAt: "2026-11-05"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
@@ -19,8 +19,8 @@ sourceRefs:
   - lazurio-decision-0234-role-names
   - lazurio-decision-0236-mission-control-readers
   - lazurio-first-organization-rollout
-  - lazurio-organization-install
-  - lazurio-root-agent-rules
+  - lazurio-organization-root-standard
+  - lazurio-collaboration-model
   - lazurio-platform-folder-release
   - lazurio-platform-folder-roles
   - lazurio-platform-decision-f31
@@ -44,7 +44,7 @@ GitHub is the only authority for access to an Organization's source code in
 Lazurio. Membership, Teams, repository grants and branch rules decide who
 reads, writes, reviews and merges; Lazurio keeps no second access list. One
 Lazurio Organization is one GitHub Organization and one access boundary. Before
-the first Module Contributor installs Lazurio for a new Organization, an
+the first Module Contributor starts work in a new Organization, an
 Organization Owner sets up the baseline below and reads it back against the
 Organization's manifest (decision 0150).
 
@@ -75,13 +75,13 @@ Admin can create Modules and grant access without owning the GitHub Organization
 | Item | Required state | What enforces it |
 | --- | --- | --- |
 | GitHub Organization | One per Lazurio Organization. Ownership alone gives no access to Environments. | Lazurio checks the owner role on GitHub. |
-| Root repository | The Organization's root repository on `main`, by convention `<login>/<login>_GEN4` or, before the Organization moves to it, `<login>/<login>_GEN3`, with the manifest `lazurio.organization.json`. Where both exist, the root is the one that declares itself the root; the suffix alone does not decide. | Lazurio reads it; GitHub controls access |
+| Root repository | On `main`, check the Organization and repository declared in `lazurio.organization.json`. A name suffix alone cannot identify the root. | Lazurio reads it. GitHub controls access. |
 | Lazurio for GitHub | An Organization Owner installs the app with access to **All repositories**. "Only select repositories" is a supported exception; it must include the root and every repository Lazurio serves, and it is never presented as the full Organization. | GitHub installation scope |
 | Base repository permission | `none` (API `default_repository_permission`). Membership alone opens no private repository. | GitHub |
 | Team `builders` | Exactly one Team gives the approved people their Write on the Organization's repositories. Its complete roster equals the approved list, and each is an active member of the GitHub Organization, not a pending invitation. | GitHub membership |
 | Grants of `builders` | Explicit Write (API `push`) on the root and on every active repository that is not restricted. A new repository gets this grant in the same step that creates or activates it. | GitHub grants |
-| Restricted repositories | No grant for `builders` on `infra` or on any repository the manifest declares `default_access: restricted` or `private`. The `infra` repository, the Organization's Deployment Repo, belongs to its Organization Owners: only they see and change it, beside the named machines of decision 0245 (decisions 0093 and 0245). An Organization Admin's changes there are to go through the Dashboard; until that is deployed, an Organization Admin who works in the repository keeps the grant they hold today. | GitHub grants |
-| Design Systems | Every person and account in the Organization, including the accounts of Environments with automations, has at least Read on the Organization's Design Systems. | Process: a rule of the Organization template and of the GEN3 Lazurio Root that the Organization Admin checks; no Lazurio decision requires it |
+| Restricted repositories | No grant for `builders` on `infra` or on any repository the manifest declares `default_access: restricted` or `private`. The `infra` repository, the Organization's Deployment Repo, belongs to its Organization Owners: only they see and change it, beside the named machines of decision 0245 (decisions 0093 and 0245). An Organization Admin's changes there are to go through the Organization overview; until that is deployed, an Organization Admin who works in the repository keeps the grant they hold today. | GitHub grants |
+| Design Systems | Every person and account in the Organization, including the accounts of Environments with automations, has at least Read on the Organization's Design Systems. | Process: a rule of the Organization template that the Organization Admin checks; no Lazurio decision requires it |
 
 GitHub cannot express "every current and future repository except `infra`",
 so each new regular repository needs its own grant for `builders`. Whether a
@@ -126,7 +126,7 @@ where it comes from. Compare it with each person's Organization role: a person
 who is not an Organization Owner must not appear there, apart from the
 persona's direct Write on `infra` described above.
 
-When a person's Work Environment or computer installs the Organization,
+When an Organization is installed in a person’s Work Environment,
 `lazurio organization install <login>` first verifies that person's live role
 on GitHub. Module Contributors and Module Maintainers skip the repositories
 only for Organization Admins, and a role that cannot be verified stops the
@@ -162,8 +162,8 @@ names, identifier and the deployed value it maps to are fixed by decision 0234.
 
 The Team slugs `builders` and `steward` are identifiers and keep their names;
 they no longer name roles. The install option takes `--role module-contributor`,
-`--role module-maintainer` and, in GEN4, `--role module-reader`; the former
-values `builder`, `steward` and, in GEN4, `reader` work only as deprecated
+`--role module-maintainer` and `--role module-reader`; the former
+values `builder`, `steward` and `reader` work only as deprecated
 aliases with a warning.
 
 ## Protecting `main` and who merges
@@ -283,11 +283,7 @@ one-time token, so GitHub's audit log names that person; neither Lazurio for
 GitHub nor the broker can change access (decision 0186). A change that a
 Module Maintainer asks for is a request that an Organization Admin approves.
 
-In GEN3, a Module Contributor's computer runs `lazurio organization install <login> --role module-contributor`,
-which refuses to clone when Write is missing on the root or on any repository
-of the `builders` Team and changes nothing on GitHub (decision 0141).
-
 ## Sources
 
-- Lazurio: the [decision register](https://github.com/Lazurio/LazurioPlatform/blob/fe72f68721e3f9968e8e52cee390af106f4e319c/docs/decision-register.md) (decisions 0060, 0062, 0093, 0095, 0103, 0141, 0143, 0147, 0148, 0150, 0165, 0169, 0186, 0188, 0218 and 0222), [decision 0245](https://github.com/Lazurio/LazurioPlatform/blob/25c72bcf6428cdb321d26b8b8d792a526c97c20b/docs/decision-register.md#0245--who-is-who-in-an-organization-its-deployment-repo-holds-the-boundaries-of-trust-and-lazurio-auth-holds-their-use) for the Organization Owner, the Organization Admin and the `infra` repository and, for the names of roles, [decision 0234](https://github.com/Lazurio/LazurioPlatform/blob/7db84856de0181645884f18893aa9579804c20eb/docs/decision-register.md#0234--the-names-of-access-roles-one-vocabulary-for-every-text-screen-and-agent) with 0231 and 0232, the GEN3 [Organization rollout](https://github.com/HumanAndMachines/Lazurio/blob/31028d51893b2f7caa4a723dbe0081b4f17fbada/manual/first-client-organization-rollout.md#L293-L434) and [Organization install](https://github.com/HumanAndMachines/Lazurio/blob/31028d51893b2f7caa4a723dbe0081b4f17fbada/manual/organization-install.md#L131-L275) runbooks (in Czech), the GEN3 Root's [rules for agents](https://github.com/HumanAndMachines/Lazurio/blob/31028d51893b2f7caa4a723dbe0081b4f17fbada/AGENTS.md) (in Czech), the Folder's [access roles](https://github.com/Lazurio/LazurioPlatform/blob/fe72f68721e3f9968e8e52cee390af106f4e319c/src/folder/manual.ts#L1095-L1206) and its [Release rule](https://github.com/Lazurio/LazurioPlatform/blob/8c11468b8f7d90c91ea3a6c618af4b38563c3a56/src/folder/manual.ts#L691-L694), [decision F31](https://github.com/Lazurio/LazurioPlatform/blob/a2927744b5a87113425f93f5e1517ac97b2f6c06/docs/decisions.md#f31--a-team-environment-publishes-under-the-teams-identity), [gh on a Team Environment](https://github.com/Lazurio/LazurioPlatform/blob/a2927744b5a87113425f93f5e1517ac97b2f6c06/docs/environment-tools.md#gh-on-a-team-environment) and the [Lazurio for GitHub broker](https://github.com/Lazurio/github-app/blob/56975c96615887520dddc20db60a4b647d4d344d/README.md).
+- Lazurio: the [decision register](https://github.com/Lazurio/LazurioPlatform/blob/fe72f68721e3f9968e8e52cee390af106f4e319c/docs/decision-register.md) (decisions 0060, 0062, 0093, 0095, 0103, 0141, 0143, 0147, 0148, 0150, 0165, 0169, 0186, 0188, 0218 and 0222), [decision 0245](https://github.com/Lazurio/LazurioPlatform/blob/25c72bcf6428cdb321d26b8b8d792a526c97c20b/docs/decision-register.md#0245--who-is-who-in-an-organization-its-deployment-repo-holds-the-boundaries-of-trust-and-lazurio-auth-holds-their-use) for the Organization Owner, the Organization Admin and the `infra` repository and, for the names of roles, [decision 0234](https://github.com/Lazurio/LazurioPlatform/blob/7db84856de0181645884f18893aa9579804c20eb/docs/decision-register.md#0234--the-names-of-access-roles-one-vocabulary-for-every-text-screen-and-agent) with 0231 and 0232, [the Organization root standard](https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/docs/organization-root-standard.md), the Folder’s [access roles](https://github.com/Lazurio/LazurioPlatform/blob/fe72f68721e3f9968e8e52cee390af106f4e319c/src/folder/manual.ts#L1095-L1206) and its [Release rule](https://github.com/Lazurio/LazurioPlatform/blob/8c11468b8f7d90c91ea3a6c618af4b38563c3a56/src/folder/manual.ts#L691-L694), [decision F31](https://github.com/Lazurio/LazurioPlatform/blob/a2927744b5a87113425f93f5e1517ac97b2f6c06/docs/decisions.md#f31--a-team-environment-publishes-under-the-teams-identity), [gh on a Team Environment](https://github.com/Lazurio/LazurioPlatform/blob/a2927744b5a87113425f93f5e1517ac97b2f6c06/docs/environment-tools.md#gh-on-a-team-environment) and the [Lazurio for GitHub broker](https://github.com/Lazurio/github-app/blob/56975c96615887520dddc20db60a4b647d4d344d/README.md).
 - GitHub, read on 1 November 2026 and again on 17 November 2026: [roles in an organization](https://docs.github.com/en/organizations/managing-peoples-access-to-your-organization-with-roles/roles-in-an-organization), [base permissions](https://docs.github.com/en/organizations/managing-user-access-to-your-organizations-repositories/managing-repository-roles/setting-base-permissions-for-an-organization), [installing a GitHub App](https://docs.github.com/en/apps/using-github-apps/installing-a-github-app-from-a-third-party), [protected branches](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches), [rulesets](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets), [code owners](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners), [repository collaborators](https://docs.github.com/en/rest/collaborators/collaborators) and [draft pull requests by plan](https://docs.github.com/en/rest/pulls/pulls).

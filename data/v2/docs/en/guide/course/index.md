@@ -4,7 +4,7 @@ description: "Nine short lessons from your first sign-in to your first task that
 stableId: lazurio-doc-guide-course
 locale: en
 summary: "Nine short lessons from your first sign-in to your first task that an agent saves and you review."
-updatedAt: "2026-12-20"
+updatedAt: "2026-12-29"
 reviewedAt: "2026-11-01"
 reviewOwner: Anna Blazickova
 secondReviewOwner: Pablo AI
@@ -15,6 +15,7 @@ sourceRefs:
   - lazurio-onboarding-decision-register
   - lazurio-platform-launchpad-texts
   - lazurio-platform-folder-agent-rules
+  - lazurio-desktop-release
 audience:
   - decision-maker
   - builder
@@ -32,7 +33,7 @@ You need:
 
 - **An Environment assigned to you** and its address. Your Organization
   assigns it; if you do not have the address, ask your Organization Admin.
-- **A way to open the Environment.** On a computer, you can use
+- **A way to open the Environment.** On Windows and macOS, you can use
   [Lazurio App](/en/guide/phone-and-computer/) with its own connection.
   For a browser on a phone or computer, [set up Tailscale](/en/guide/tailscale-add-device/).
   Check [device approval](/en/guide/device-approval/) for the connection you use.
@@ -58,10 +59,7 @@ in lesson 8. Use real but non-sensitive work.
 
 ## What this course describes
 
-The course describes Lazurio Platform as it appears in release v0.1.21
-of 13 November 2026. A newer release may show other labels. If your
-Organization still works with the Lazurio Root on your own computer (GEN3),
-some screens and steps differ.
+The course shows Lazurio v0.1.21 from 13 November 2026. A newer release may use different labels.
 
 The prompts are examples: copy them into Chat and adapt them to your work.
 A prompt grants no access. Agents can use only what is signed in to your

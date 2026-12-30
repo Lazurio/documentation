@@ -4,7 +4,7 @@ description: "Terms for everyday work, administration and development in Lazurio
 stableId: lazurio-doc-guide-glossary
 locale: en
 summary: "Terms for everyday work, administration and development in Lazurio."
-updatedAt: "2026-12-24"
+updatedAt: "2026-12-29"
 reviewedAt: "2026-11-05"
 reviewOwner: Anna Blazickova
 secondReviewOwner: Pablo AI
@@ -17,7 +17,7 @@ sourceRefs:
   - lazurio-decision-register-access-0245-0247
   - lazurio-user-roles-current
   - lazurio-product-vocabulary
-  - lazurio-readme
+  - lazurio-platform-readme-release
   - lazurio-architecture
   - lazurio-collaboration-model
   - lazurio-onboarding-decision-register
@@ -33,6 +33,8 @@ sourceRefs:
   - github-about-pull-requests
   - github-protected-branches
   - lazurio-platform-shell-texts
+  - lazurio-environment-0266
+  - lazurio-environment-kinds-0207
 audience:
   - it-admin
   - decision-maker
@@ -50,24 +52,23 @@ administration, development and change approval.
 **Lazurio** A shared work environment for people and AI agents. It helps
 you find applications, work, and the information you need.
 
-**Environment** The place where agents work for you. Hosted Environments
-have three kinds: Personal, Work and Team.
+**Environment** A Linux virtual machine on a server. Lazurio runs here and agents work here.
 
 **Personal Environment** Your Environment with Buddy and a Personal Workspace.
 
 **Work Environment** An Organization Environment assigned to a particular
-user. It may run automations; these do not create a separate fourth kind.
+user. Running automations there does not change its kind.
 
 **Team Environment** An Environment shared by Team members. Every authorized
 member can use its connected accounts, so connect team accounts there.
 
-**Your computer** Your own device running Lazurio locally. It is not a fourth
-kind of hosted Environment.
+**Autonomous Environment** The Organization gives an agent a task and the access it needs to work even when nobody is present. A designated Organization Owner or Admin is accountable. As of 29 December 2026, the interface may still say “Work Environment with automations”.
 
-**Apps (called Launchpad in older sources)** The part of Lazurio where
-you open Organization applications. Within an Environment, switch between
-Chat, Apps and Automate. In English, its home page and the browser tab still
-show "Launchpad" (release v0.1.21).
+**Your computer** A device you use to [connect to an Environment](/en/guide/phone-and-computer/). You do not install Lazurio itself on it.
+
+**Workstation** A physical computer that extends exactly one Environment, for example to work with phones plugged into it. Only AI signs in. The workstation does not run Lazurio App. GitHub, email and Organization applications stay in the Environment. The T3 Code link is planned as of 29 December 2026.
+
+**Apps** The part of Lazurio where you open Organization applications. Within an Environment, switch between Chat, Apps and Automate.
 
 **Chat** The part of an Environment where you work with agents, one thread
 per task. Open Lazurio Chat in your Environment. You do not need a separate T3 Code app.
@@ -159,7 +160,7 @@ unpaid invoices and explain what I should address first.”
 **Open** Go to the selected application. If it is not running yet, Lazurio
 may start it first.
 
-**Stop** Turn off a locally running application. This does not delete its
+**Stop** Stop an application running in the Environment. This does not delete its
 data.
 
 **Sync** Load the current state of projects and applications so you work
@@ -191,8 +192,7 @@ Environments; this does not grant access to another person's Personalspace
 or to anyone's Personal Environment. Only an appointed Admin performs the
 administrative acts, such as approving devices and answering requests; an
 Organization Owner does not stand in for the Admin (since 18 November
-2026). For GEN4 it is decided as a role of Lazurio that an Organization
-Owner appoints (not yet deployed).
+2026). The planned role in Lazurio will be assigned by an Organization Owner.
 
 **Organization Member** Every other person in the Organization. What they may
 do follows from their roles in modules and applications. As the target,
@@ -231,7 +231,7 @@ deployed. What it may do is also the Organization's rule in the module's code.
 **Assigned User** The person a Work Environment is assigned to.
 
 **Service entry** Entry to an Environment for someone other than its
-Assigned User. It is not a role. As decided for GEN4 and not yet deployed
+Assigned User. It is not a role. Under the planned access model
 (decision 0247), the Organization Admin will have service entry to every Work and
 Team Environment of their Organization, never to a Personal Environment:
 the Admin opens it with a reason, it passes a recording entry point, and by
@@ -254,7 +254,7 @@ templates and scripts. You still need to check the result.
 
 **MCP server** A connection through which AI can use a specific tool or work
 with its data, such as GitHub. It does not grant AI extra permission — it uses
-only the access available on that Machine.
+only the access available in the Environment.
 
 **Guardian** In older sources, a designated person who helps with recovery
 or a service intervention for an AI Colleague. This does not grant general access.
@@ -303,16 +303,15 @@ change made in them by hand blocks Lazurio's updates of them.
 **Bun** A technical tool used to install, run, and test applications. If you
 are not a developer, you usually do not need to use it directly.
 
-**Machine** A device or isolated work environment in which Lazurio runs. It
-also forms a boundary for security, access, and recovery.
+**Machine** The technical boundary for security, access and recovery. For an Environment, this is its Linux virtual machine.
 
 **Access** Actual permission to view or change something. GitHub determines
 repository permissions. A role name alone grants no access.
 
 </div>
 
-These names follow the public [Lazurio decisions](https://github.com/Lazurio/LazurioPlatform/blob/fe72f68721e3f9968e8e52cee390af106f4e319c/docs/decision-register.md),
-especially 0170 and 0207 with their addenda, 0169 for Henry and 0089 for
+These names follow the public [Lazurio decisions](https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/docs/decision-register.md),
+especially 0170, 0207 and 0266, 0169 for Henry and 0089 for
 Buddy. [Decision 0234](https://github.com/Lazurio/LazurioPlatform/blob/7db84856de0181645884f18893aa9579804c20eb/docs/decision-register.md#0234--the-names-of-access-roles-one-vocabulary-for-every-text-screen-and-agent)
 sets the names of roles; the earlier names Builder, Steward and User no
 longer name roles. A particular installation may still show older labels; technical

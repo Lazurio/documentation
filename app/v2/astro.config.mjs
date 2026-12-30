@@ -103,7 +103,7 @@ export default defineConfig({
         ThemeSelect: './src/components/IconThemeSelect.astro',
       },
       sidebar,
-      customCss: ['./src/styles/docs.css'],
+      customCss: ['./src/styles/docs.css', './src/styles/look.css'],
     }),
   ],
 })

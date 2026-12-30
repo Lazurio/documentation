@@ -3,8 +3,8 @@ title: "Servery a Conglomerate Host"
 description: "Konvence pro Organizaci, která provozuje vlastní servery: jména, rozsah adres tailnetu, jak Vlastníci Organizace spravují Conglomerate Host a kdy jsou Prostředí na serveru i jeho uživatel připravení."
 stableId: lazurio-doc-servers-conglomerate-host
 locale: cs
-summary: "Jména serverů a Prostředí služeb, jeden IPv4 prefix na Conglomerate Host, správa Vlastníkem Organizace se jmenovitou identitou, přesnými granty a cestou obnovy a dva samostatné výsledky předání Prostředí na serveru."
-updatedAt: "2026-12-13"
+summary: "Jména serverů a jejich služeb, jeden IPv4 prefix na Conglomerate Host, správa Vlastníkem Organizace se jmenovitou identitou, přesnými granty a cestou obnovy a dva samostatné výsledky předání Prostředí na serveru."
+updatedAt: "2026-12-29"
 reviewedAt: "2026-11-02"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
@@ -13,12 +13,13 @@ sourceRefs:
   - lazurio-github-identity
   - lazurio-entry-and-access
   - lazurio-decision-register-access-0245-0247
-  - lazurio-root-operator-machine-access
-  - lazurio-root-conglomerate-owner-administration
-  - lazurio-root-hosted-machine-handover
+  - lazurio-network-boundaries
+  - lazurio-host-administration
+  - lazurio-machine-handover
   - lazurio-decision-register-gen4
   - lazurio-decision-register-network-0246
   - lazurio-decision-0234-role-names
+  - lazurio-environment-kinds-0207
 audience:
   - it-admin
   - agent
@@ -31,12 +32,12 @@ Kde je níže pravidlo jen konvence, nic ho nekontroluje: nic neuděluje a kvůl
 ## Jména
 
 - **Virtualizační host:** `<org>-proxmox-NN`, například `example-proxmox-01`. `<org>` je krátký štítek, který Vlastník Organizace zvolí jednou. Nemění se, když se změní GitHub login nebo DNS jméno Organizace, takže kdo spravuje víc Organizací, rozliší své hosty v konzoli poskytovatele, v SSH i v tailnetu. Číslování začíná `01` a smí přerůst dvě číslice. Je to konvence.
-- **Prostředí služeb:** každý server Organizace má právě jedno `services-NN` s číslem svého serveru (`<org>-proxmox-01` má `services-01`). Zobrazuje se jako Pracovní Prostředí a je jen pro Adminy Organizace (pro GEN4 to určuje rozhodnutí 0245, zatím nenasazené) a každá služba v něm běží ve vlastním kontejneru. Rozhodnutí 0209 ve změně z 16. prosince 2026 (migrace čeká) přesouvá služby serveru na samostatný obecný kontejnerový host `containers-01` vedle aplikačního hostu `apps-01`; do dokončení migrace se existující servery mohou lišit.
+- **Služby serveru** patří k serveru a nezabírají místo pro Prostředí. Vstup mají jen Admini Organizace. K 29. prosinci 2026 může rozhraní ještě uvádět `services-NN` mezi Pracovními Prostředími. Podle rozhodnutí 0209 poběží služby v samostatných kontejnerech na `containers-01` vedle aplikačního hostu `apps-01`. Přesun se připravuje.
 - **Zařízení lidí v tailnetu:** `<login>-<zařízení>`, například `<login>-macbook`. `<login>` je štítek síťového uživatele člověka: u účtu propojeného s GitHubem jeho GitHub login malými písmeny, zmrazený, takže pozdější přejmenování na GitHubu síťového uživatele nepřejmenuje. `<zařízení>` je krátký štítek zvolený jednou a stejný ve všech tailnetech. Druhý, headless klient na tomtéž zařízení je `<login>-<zařízení>-cli` a Osobní Prostředí na serveru `<login>-personal-vm`. Jméno nastavuje majitel na zařízení samém. Jméno nic neuděluje.
 
 ## Rozsah adres tailnetu
 
-- Každý Conglomerate Host dostane vlastní rozsah uvnitř `100.64.0.0/10`, který se nepřekrývá s žádným jiným Conglomerate téhož provozovatele (manuál GEN3 o přístupu mezi Prostředími jednoho člověka, viz Zdroje). Jinak by každý tailnet rozdával stejné adresy `100.64.0.x` a počítač toho, kdo je spravuje, by je nerozlišil.
+- Pro každý Conglomerate Host zvolte rozsah uvnitř `100.64.0.0/10`. Rozsahy v sítích, které spravujete, se nemají překrývat, aby váš počítač dokázal jejich adresy rozlišit.
 - Provozovatel, který Conglomeraty zakládá, si vede seznam rozsahů, které přidělil, jako pomůcku pro sebe. Není to centrální autorita ani registr cizích sítí.
 - Nový Conglomerate Host musí svůj rozsah určit při založení. Existující si rozsah ponechá, dokud ho nepřečísluje řízená migrace.
 
@@ -94,4 +95,4 @@ Instalace Lazuria a příprava obsahu Teamu jsou dva samostatné kroky.
 
 ## Zdroje
 
-- Lazurio: [rejstřík rozhodnutí](https://github.com/Lazurio/LazurioPlatform/blob/fe72f68721e3f9968e8e52cee390af106f4e319c/docs/decision-register.md) (rozhodnutí 0147 a 0209; [rozhodnutí 0245](https://github.com/Lazurio/LazurioPlatform/blob/25c72bcf6428cdb321d26b8b8d792a526c97c20b/docs/decision-register.md#0245--who-is-who-in-an-organization-its-deployment-repo-holds-the-boundaries-of-trust-and-lazurio-auth-holds-their-use) pro Admina Organizace a držitele hostu, [rozhodnutí 0246](https://github.com/Lazurio/LazurioPlatform/blob/7db84856de0181645884f18893aa9579804c20eb/docs/decision-register.md#0246--the-network-every-environment-in-one-tailnet-conglomerates-lazurios-personal-tailnet-and-one-way-edges) pro síťové uživatele lidí a Osobní Prostředí, které není zařízením, [rozhodnutí 0247](https://github.com/Lazurio/LazurioPlatform/blob/25c72bcf6428cdb321d26b8b8d792a526c97c20b/docs/decision-register.md#0247--entry-into-an-environment-and-its-record-normal-service-and-break-glass-entries-and-what-is-not-guaranteed) pro správní stanoviště a [rozhodnutí 0234](https://github.com/Lazurio/LazurioPlatform/blob/7db84856de0181645884f18893aa9579804c20eb/docs/decision-register.md#0234--the-names-of-access-roles-one-vocabulary-for-every-text-screen-and-agent) pro názvy rolí; anglicky) a tři manuály GEN3, které jsou záznamy GEN3; kde se od rozhodnutí 0245 až 0247 liší, platí rozhodnutí: [přístupy mezi Prostředími jednoho uživatele](https://github.com/HumanAndMachines/Lazurio/blob/31028d51893b2f7caa4a723dbe0081b4f17fbada/manual/operator-machine-access.md) se jmény, Prostředím služeb a IPv4 rozsahy, jejichž pravidla přístupu, dříve rozhodnutí 0155, nahradila rozhodnutí 0245 a 0246; [správa Conglomerate Hostu Vlastníky Organizace](https://github.com/HumanAndMachines/Lazurio/blob/31028d51893b2f7caa4a723dbe0081b4f17fbada/manual/conglomerate-owner-administration.md); a [předání Prostředí na serveru a onboarding uživatele](https://github.com/HumanAndMachines/Lazurio/blob/31028d51893b2f7caa4a723dbe0081b4f17fbada/manual/hosted-machine-handover.md) se dvěma samostatnými výsledky.
+- [Rejstřík rozhodnutí Lazuria](https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/docs/decision-register.md) (0147, 0207, 0209, 0234 a 0245–0247), [správa hostu](https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/docs/decision-register.md#L1524-L1554), [hranice sítě](https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/docs/decision-register.md#L1555-L1581) a [předání Prostředí s Linuxem](https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/docs/machine-handover.md).

@@ -4,7 +4,7 @@ description: "You as the user, agents, colleagues and their roles, Henry and Bud
 stableId: lazurio-doc-guide-course-who-works-with-you
 locale: en
 summary: "You as the user, agents, colleagues and their roles, Henry and Buddy: who decides what."
-updatedAt: "2026-12-24"
+updatedAt: "2026-12-29"
 reviewedAt: "2026-11-01"
 reviewOwner: Anna Blazickova
 secondReviewOwner: Pablo AI
@@ -45,9 +45,8 @@ say what they may do. Every role names its level (decision 0234):
   appointed Organization Admin performs the Organization Admin's
   administrative acts, such as approving devices and answering requests; an
   Organization Owner who wants to perform them appoints themselves an Admin
-  (decision 0245). For GEN4 the Organization Admin is decided as a role of
-  Lazurio that an Organization Owner appoints (the role in Lazurio Auth is not
-  yet deployed).
+  (decision 0245). The plan is for an Organization Owner to assign this
+  role in Lazurio Auth. This change has not been deployed yet.
 - **Module:** a **Module Reader** reads it and changes nothing, a **Module
   Contributor** builds it and proposes changes, and a **Module Maintainer**
   may also merge into its protected `main` under the repository's rules;

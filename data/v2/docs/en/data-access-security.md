@@ -4,7 +4,7 @@ description: "Which data an agent can use and how to test access restrictions."
 stableId: lazurio-doc-data-access-security
 locale: en
 summary: "Which data an agent can use and how to test access restrictions."
-updatedAt: "2026-12-24"
+updatedAt: "2026-12-30"
 reviewedAt: "2026-10-24"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
@@ -21,6 +21,8 @@ sourceRefs:
   - lazurio-collaboration-model
   - lazurio-external-apps
   - lazurio-secret-custody
+  - lazurio-environment-0266
+  - lazurio-organization-root-standard
 audience:
   - it-admin
   - decision-maker
@@ -51,14 +53,13 @@ When removing access, check active sessions, tokens and SSH keys. Removing
 someone's access to one Environment does not revoke [separate permissions
 on GitHub](/en/github-baseline/).
 
-### Machine and Organization
+### Environment and Organization
 
-An Organization is one company's GitHub and repository boundary. Company data,
-secrets and strategy must not cross into another Organization. One machine,
-however, is one trust domain. Directory and repository boundaries are not
-kernel or cryptographic isolation from another process with the same OS access.
-Use separate machines or equivalent infrastructure when a compromise must not
-cross company boundaries.
+Each Organization has its own GitHub permissions. Company data, secrets and
+strategy must not cross into another Organization. Within one Environment,
+separate directories and repositories do not isolate processes with the same
+OS access. Use separate Environments or equivalent isolation when a compromise
+must not cross Organization boundaries.
 
 ### Personalspace
 
@@ -88,17 +89,36 @@ the machine.
 A workflow that writes may need read-and-write provider scopes. A draft stored
 at the provider can already transfer data. Check account scope, token custody
 and write restrictions in [Connecting an Environment to apps](/en/environment-app-connections/).
-Real credentials stay outside Git in scoped ignored paths or approved provider
-stores. Endpoint, backup, rotation and incident controls must protect them.
+Keep credentials outside Git in scoped ignored paths or approved provider
+stores. See the [Organization root standard](https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/docs/organization-root-standard.md). Protect them on the
+endpoint and in backups, plan rotation and test incident response.
 
 ### Secrets for agents
 
-If your Environment has a configured vault, open **Apps → Vault**. When an
-agent asks for a secret, enter it on the request page. Give the Environment's
-vault only the credentials its work requires. Keep your personal or
-Organization vault for people separate, and keep secret values out of chat
-and Git. If the Vault page says it is unavailable, follow the setup instructions
-there or ask the person who manages the Environment.
+The vault behavior below is checked against Lazurio 0.1.42, the latest stable
+release on 30 December 2026. Open **Apps → Vault** where it is available.
+An Organization's Environment uses the vault configured for it in Lazurio
+Vaultwarden. In a Personal Environment, connect your own Bitwarden using a
+separate account for agents in the same service and region as your own
+account (EU or US). Never connect your main account for agents to use.
+
+When an agent sends you a secret-request link, enter the value on that
+request page. The Environment saves it into its vault; the agent can then
+read it there. Requests require a connected vault and are unavailable in the
+old pilot vault. Give agents only the credentials their work requires, and
+keep secret values out of chat and Git. Keep your personal vault and the
+Organization’s vault for people separate from the Environment’s vault.
+
+If a Personal Environment still uses the old pilot vault, connecting your
+Bitwarden requires your confirmation on the Vault page. Agents then use only
+the new vault. The items stay in the old one: check that you can still open
+them and copy what you need yourself. Agents do not move them. Disconnecting
+the new Bitwarden connection does not restore the pilot.
+
+If connection fails, follow the specific message on the page. A refusal of
+the client version is a Lazurio bug to report, rather than a reason to
+replace your account. If the vault is unavailable, follow the instructions
+shown or ask the person who manages the Environment.
 
 ## Threats to test
 
@@ -124,9 +144,8 @@ model provider. Lazurio does not handle those model requests itself. The operato
 authentication, telemetry, retention and region where relevant. This site
 makes no universal training or retention claim across providers.
 
-Dashboard, hosted team workspaces and hosted Personal Environments are
-optional or separately deployed. Buddy runs inside the Personal Environment's
-Lazurio rather than as a separate service. If enabled, each needs its own
+Buddy runs inside a Personal Environment. Inventory separately hosted services.
+If enabled, each needs its own
 operator, identity, storage, network path, processor list, logs, retention,
 backup, deletion and incident controls. Source code being present does not
 prove that a service is active.

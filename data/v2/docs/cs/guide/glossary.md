@@ -4,7 +4,7 @@ description: "Pojmy pro každodenní práci, správu a vývoj Lazuria."
 stableId: lazurio-doc-guide-glossary
 locale: cs
 summary: "Pojmy pro každodenní práci, správu a vývoj Lazuria."
-updatedAt: "2026-12-24"
+updatedAt: "2026-12-29"
 reviewedAt: "2026-11-05"
 reviewOwner: Anna Blazickova
 secondReviewOwner: Pablo AI
@@ -17,7 +17,7 @@ sourceRefs:
   - lazurio-decision-register-access-0245-0247
   - lazurio-user-roles-current
   - lazurio-product-vocabulary
-  - lazurio-readme
+  - lazurio-platform-readme-release
   - lazurio-architecture
   - lazurio-collaboration-model
   - lazurio-onboarding-decision-register
@@ -33,6 +33,8 @@ sourceRefs:
   - github-about-pull-requests
   - github-protected-branches
   - lazurio-platform-shell-texts
+  - lazurio-environment-0266
+  - lazurio-environment-kinds-0207
 audience:
   - it-admin
   - decision-maker
@@ -50,23 +52,23 @@ vývoj a schvalování změn.
 **Lazurio** Společné pracovní prostředí pro lidi a AI agenty. Pomáhá vám
 najít aplikace, práci a potřebné informace.
 
-**Prostředí** Místo, kde pro vás pracují agenti. U hostovaných Prostředí
-rozlišujeme tři druhy: Osobní, Pracovní a Týmové.
+**Prostředí** Virtuální počítač s Linuxem na serveru. Běží v něm Lazurio a pracují tam agenti.
 
 **Osobní Prostředí** Vaše Prostředí s Buddym a Osobním Workspace.
 
 **Pracovní Prostředí** Prostředí Organizace přiřazené konkrétnímu uživateli.
-Mohou v něm běžet automatizace; ty netvoří samostatný čtvrtý druh.
+I když v něm běží automatizace, zůstává Pracovním Prostředím.
 
 **Týmové Prostředí** Sdílené Prostředí členů Teamu. Připojené účty v něm
 smějí používat všichni oprávnění členové, proto do něj patří týmová přihlášení.
 
-**Váš počítač** Vlastní zařízení s místním Lazuriem. Není čtvrtým druhem
-hostovaného Prostředí.
+**Autonomní Prostředí** Organizace v něm svěří agentovi práci a dá mu přístupy, aby mohl pracovat i bez přítomnosti člověka. Odpovídá za něj určený Vlastník nebo Admin Organizace. K 29. prosinci 2026 může rozhraní ještě ukazovat „Pracovní Prostředí s automatizacemi“.
 
-**Aplikace (anglicky Apps, ve starších zdrojích Launchpad)** Část Lazuria, kde
-otevíráte aplikace Organizace. Uvnitř Prostředí mezi částmi přepínáte přes
-Chat, Aplikace a Automatizace.
+**Váš počítač** Zařízení, ze kterého se [připojujete k Prostředí](/cs/guide/phone-and-computer/). Samotné Lazurio na něj neinstalujete.
+
+**Pracovní stanice** Fyzický počítač, který rozšiřuje právě jedno Prostředí, třeba o připojené telefony. Přihlašuje se na něj jen AI. Lazurio App se na něj neinstaluje. GitHub, pošta a aplikace Organizace zůstávají v Prostředí. Propojení přes T3 Code se k 29. prosinci 2026 připravuje.
+
+**Aplikace** Část Lazuria, kde otevíráte aplikace Organizace. V Prostředí přepínáte mezi Chatem, Aplikacemi a Automatizací.
 
 **Chat** Část Prostředí pro práci s agenty, na každý úkol jedno vlákno.
 Lazurio Chat otevřete přímo v Prostředí. Samostatnou aplikaci T3 Code nepotřebujete.
@@ -153,7 +155,7 @@ nezaplacených faktur a vysvětlete, co mám řešit jako první.“
 **Otevřít** Přejít do vybrané aplikace. Pokud ještě neběží, Lazurio ji
 může nejprve spustit.
 
-**Zastavit** Vypnout lokálně spuštěnou aplikaci. Její data se tím nemažou.
+**Zastavit** Vypnout aplikaci spuštěnou v Prostředí. Její data se tím nemažou.
 
 **Synchronizovat** Načíst aktuální stav projektů a aplikací, abyste
 pracovali s nejnovějšími změnami.
@@ -183,8 +185,7 @@ do Prostředí přístup nemá.
 tím ale nezískává přístup do cizího Personalspace ani do ničího Osobního
 Prostředí. Správní úkony, třeba schvalování zařízení a odpovědi na
 žádosti, dělá jen jmenovaný Admin Organizace; Vlastník Organizace ho
-nezastupuje (od 18. 11. 2026). Pro GEN4 je rozhodnutý jako role Lazuria,
-kterou jmenuje Vlastník Organizace (zatím nenasazená).
+nezastupuje (od 18. 11. 2026). Podle plánu bude tuto roli v Lazuriu přidělovat Vlastník Organizace.
 
 **Člen Organizace** Každý další člověk v Organizaci. Co smí, plyne z jeho
 rolí v modulech a aplikacích. Cílově ho určuje členství v Lazuriu, které účet
@@ -218,7 +219,7 @@ smí, určuje také pravidlo Organizace v kódu modulu.
 **Přidělený uživatel** Člověk, kterému je přidělené Pracovní Prostředí.
 
 **Servisní vstup** Vstup do Prostředí pro někoho jiného, než je jeho
-Přidělený uživatel. Není to role. Podle rozhodnutí 0247, které platí pro GEN4
+Přidělený uživatel. Není to role. Podle rozhodnutí 0247, které je schválené
 a zatím není nasazené, bude mít Admin Organizace servisní vstup do každého Pracovního
 a Týmového Prostředí své Organizace, nikdy do Osobního Prostředí: otevírá ho
 s důvodem, vstup vede přes nahrávací vstupní bod a ve výchozí úrovni Admin
@@ -241,7 +242,7 @@ Nenahrazuje kontrolu výsledku.
 
 **MCP server** Spojení, přes které může AI používat konkrétní nástroj nebo
 pracovat s jeho daty, například s GitHubem. Sám AI nedává další oprávnění —
-použije jen přístupy dostupné na daném zařízení.
+použije jen přístupy dostupné v Prostředí.
 
 **Opatrovník** Ve starších zdrojích určený člověk, který pomáhá s obnovou
 nebo servisním zásahem u AI Kolegy. Tato role sama neuděluje obecný přístup.
@@ -289,16 +290,15 @@ vlákno v Chatu začíná v ní. Soubory v ní generuje Lazurio, takže ruční
 **Bun** Technický nástroj používaný k instalaci, spouštění a testování
 aplikací. Pokud nejste vývojář, obvykle s ním nemusíte pracovat přímo.
 
-**Zařízení (Machine)** Zařízení nebo izolované prostředí operačního systému,
-ve kterém Lazurio běží. Tvoří hranici pro zabezpečení, přístupy a obnovu.
+**Machine** Technická hranice pro zabezpečení, přístupy a obnovu. U Prostředí je to jeho virtuální počítač s Linuxem.
 
 **Přístup** Skutečné oprávnění něco zobrazit nebo změnit. Oprávnění
 k repozitářům určuje GitHub. Samotný název role přístup neuděluje.
 
 </div>
 
-Pojmenování odpovídá veřejným [rozhodnutím Lazuria](https://github.com/Lazurio/LazurioPlatform/blob/fe72f68721e3f9968e8e52cee390af106f4e319c/docs/decision-register.md),
-zejména 0170 a 0207 s jejich dodatky, 0169 pro Henryho a 0089 pro Buddyho.
+Pojmenování odpovídá veřejným [rozhodnutím Lazuria](https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/docs/decision-register.md),
+zejména 0170, 0207 a 0266, 0169 pro Henryho a 0089 pro Buddyho.
 Názvy rolí určuje [rozhodnutí 0234](https://github.com/Lazurio/LazurioPlatform/blob/7db84856de0181645884f18893aa9579804c20eb/docs/decision-register.md#0234--the-names-of-access-roles-one-vocabulary-for-every-text-screen-and-agent)
 (anglicky); dřívější názvy Builder, Steward a User už role neoznačují.
 Konkrétní instalace může používat starší popisky; technické názvy a příkazy
