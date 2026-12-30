@@ -4,7 +4,7 @@ description: "What only your Organization Admin does, how to ask them today and 
 stableId: lazurio-doc-guide-ask-the-admin
 locale: en
 summary: "What only your Organization Admin does, how to ask them today and what a request must and must never contain."
-updatedAt: "2026-12-29"
+updatedAt: "2026-12-30"
 reviewedAt: "2026-11-05"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
@@ -30,6 +30,7 @@ with a request they can act on without asking back.
 - Arranges a seat in the Organization's AI team plan, an AI account for
   Henry, and schedules any move from a legacy setup to a direct account once it is available in the Organization ([Sign in to your AI account](/en/guide/ai-source/)).
 - Approves or removes a device ([Device approval](/en/guide/device-approval/)).
+- Removes the access of somebody who left ([When somebody leaves the Organization](/en/guide/remove-a-person/)).
 - Arranges a new Environment or more memory or disk.
 - Creates a new module in the Organization from a description you confirmed
   ([Modules](/en/guide/modules/)).

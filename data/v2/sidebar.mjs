@@ -33,6 +33,7 @@ export const sidebar = [
       { label: 'Sign in to your AI account', translations: { cs: 'Jak se přihlásit k AI' }, slug: 'guide/ai-source' },
       { label: 'Phone and computer', translations: { cs: 'Telefon a počítač' }, slug: 'guide/phone-and-computer' },
       { label: 'Device approval', translations: { cs: 'Schválení zařízení' }, slug: 'guide/device-approval' },
+      { label: 'When somebody leaves the Organization', translations: { cs: 'Když z Organizace někdo odejde' }, slug: 'guide/remove-a-person' },
       { label: 'How to ask the Organization Admin', translations: { cs: 'Jak požádat Admina Organizace' }, slug: 'guide/ask-the-admin' },
       { label: 'Reach an Environment through Tailscale', translations: { cs: 'Připojení přes Tailscale' }, slug: 'guide/tailscale' },
       { label: 'Add a new device to the tailnet', translations: { cs: 'Přidání nového zařízení' }, slug: 'guide/tailscale-add-device' },
