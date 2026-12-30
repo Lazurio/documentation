@@ -1,10 +1,10 @@
 ---
 title: "First steps with an agent"
-description: "Draft a meeting agenda, save a procedure and check an agent’s answer against a client email and meeting notes."
+description: "Draft a meeting agenda, save a procedure and check an agent’s answer against a client email, meeting notes and company files."
 stableId: lazurio-doc-guide-first-steps
 locale: en
-summary: "Draft a meeting agenda, save a procedure and check an agent’s answer against a client email and meeting notes."
-updatedAt: "2026-12-24"
+summary: "Draft a meeting agenda, save a procedure and check an agent’s answer against a client email, meeting notes and company files."
+updatedAt: "2026-12-30"
 reviewedAt: "2026-09-15"
 reviewOwner: Anna Blazickova
 secondReviewOwner: Pablo AI
@@ -123,6 +123,28 @@ say what we need to check.
 In email B, the client wrote “I confirm delivery of the first draft on January 16.” The team proposed January 14 at the meeting. The later note sets an internal target of January 13. It leaves the agreed delivery date unchanged.
 
 Start another new thread and repeat the exercise without paragraph B. The remaining notes cannot establish a confirmed delivery date. Find the client’s confirmation or ask the client before giving your teammate a date.
+
+## Check an answer from your company data
+
+The exercise above uses sources you paste into the thread. When an agent searches your connected apps instead, such as a SharePoint folder or a mailbox, ask it to show where each claim comes from and what it searched.
+
+```text
+Answer only from [folder or mailbox].
+[Your question]
+For each claim, give the file or email and the exact sentence that supports it.
+List what you searched. Say what you could not find or open.
+If the deciding document is missing, say so instead of guessing.
+Do not change anything.
+```
+
+**Check the answer**
+
+1. Open each cited file or email and find the sentence. It must say what the answer claims. A file name alone proves nothing.
+2. Compare the dates. A newer document can replace an older one, as a second version of an offer replaces the first.
+3. Treat a claim without a source as unverified.
+4. Read the list of what the agent searched. If the deciding document is not on it, the question is still open. If the agent could not open a source, see [why an agent cannot find a file](/en/environment-app-connections/#why-an-agent-cannot-find-a-file).
+
+**Example.** A client folder holds an offer for 48,000 CZK of November 20, a second offer for 52,000 CZK of December 3 that replaces it, the client’s email “we accept the offer of December 3” and an internal note about 50,000 CZK that was never offered. A correct answer gives 52,000 CZK and cites the email and the second offer. Without the email, a correct answer says that the client’s acceptance is missing and that 52,000 CZK was only offered.
 
 ## When a response is slow or misses the point
 

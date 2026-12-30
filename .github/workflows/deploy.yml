@@ -258,10 +258,16 @@ jobs:
           ref: ${{ needs.deploy-production.outputs.source-sha }}
       - uses: oven-sh/setup-bun@v2
         with:
-          bun-version: 1.3.14
+          bun-version-file: app/v2/package.json
       - run: bun install --frozen-lockfile
       - name: Smoke immutable deployment
-        run: bun run smoke:production
+        # Cloudflare Pages can answer 404 for a file in the first seconds after a deployment.
+        run: |
+          for attempt in 1 2 3 4 5; do
+            bun run smoke:production && exit 0
+            if [ "$attempt" -eq 5 ]; then exit 1; fi
+            sleep 5
+          done
         env:
           LAZURIO_DOCUMENTATION_EXPECTED_SHA: ${{ needs.deploy-production.outputs.source-sha }}
           LAZURIO_DOCUMENTATION_SMOKE_URL: ${{ needs.deploy-production.outputs.deployment-url }}

@@ -4,7 +4,7 @@ description: "Co je Integrace, kdo ji připojuje a co smějí agenti s vaší po
 stableId: lazurio-doc-guide-course-connected-apps
 locale: cs
 summary: "Co je Integrace, kdo ji připojuje a co smějí agenti s vaší poštou nebo kalendářem."
-updatedAt: "2026-11-17"
+updatedAt: "2026-12-29"
 reviewedAt: "2026-11-01"
 reviewOwner: Anna Blazickova
 secondReviewOwner: Pablo AI
@@ -14,6 +14,10 @@ sourceRefs:
   - lazurio-platform-folder-agent-rules
   - lazurio-platform-onboarding-decisions
   - lazurio-platform-launchpad-texts
+  - lazurio-decision-0162
+  - lazurio-platform-microsoft-365-company-app
+  - lazurio-platform-message-approval-f14
+  - lazurio-environment-0266
 audience:
   - decision-maker
   - builder
@@ -32,16 +36,22 @@ povolila.
 
 **Aplikace připojujete vy.** Přihlášení je váš souhlas, takže agent
 aplikaci nikdy nepřipojí sám; místo toho vám pošle odkaz na její kartu.
-Jakmile je aplikace připojená, může v ní každý agent a bot tohoto Prostředí
-číst, zapisovat i mazat, dokud přístup nezúžíte.
+
+**Co agentům zpřístupníte.** Agenti a boti tohoto Prostředí obvykle získají
+přístup k celé aplikaci v mezích oprávnění připojeného účtu. Pokud účet
+smí data měnit a mazat, mohou to obvykle i agenti.
+
+K 29. prosinci 2026 mohou agenti přes napojení firemního Microsoftu 365
+v Teams jen číst. U Outlooku může Organizace nechat odesílání pošty
+vypnuté. Agent pak přes toto napojení připraví koncept, ale neodešle ho.
 
 **Možnost zapisovat není souhlas s Publikací.** Odeslání e-mailu nebo
-zprávy, pozvánka na schůzku nebo odeslání formuláře je Publikace. Agent
-takový krok připraví, například jako koncept ve vaší schránce, a dokončí ho,
-až když mu to dovolíte. „Odpověz na ten e-mail“ je zadání připravit
-koncept, ne pokyn k odeslání. Dnes je to pravidlo, které agenti dodržují;
-zápis přes připojenou aplikaci žádný mechanismus Lazuria neblokuje
-([Napojení Prostředí na aplikace](/cs/environment-app-connections/)).
+zprávy, pozvánka na schůzku nebo odeslání formuláře je Publikace.
+„Odpověz na ten e-mail“ znamená připravit koncept. I když je odesílání
+povolené, agent vám standardně ukáže adresáta a přesné znění a počká
+na schválení. Agenti se tímto pravidlem řídí, ale Lazurio ho technicky
+nevynucuje. Podrobnosti najdete v části
+[Zápisy a Publikace](/cs/environment-app-connections/#zápisy-a-publikace).
 
 Hesla, tokeny ani ověřovací kódy nikdy nevkládejte do chatu. Když má
 Prostředí Správce hesel a agent potřebuje heslo nebo klíč, požádá o něj

@@ -4,12 +4,12 @@ description: "Příklady práce s agentem, od přípravy porady po změnu aplika
 stableId: lazurio-doc-use-cases
 locale: cs
 summary: "Příklady práce s agentem, od přípravy porady po změnu aplikace. Podle čeho vybrat první úkol pro váš tým."
-updatedAt: "2026-11-23"
+updatedAt: "2026-12-29"
 reviewedAt: "2026-09-15"
 reviewOwner: Matej Suchanek
 sourceRefs:
   - lazurio-user-roles-current
-  - lazurio-readme
+  - lazurio-platform-readme-release
   - lazurio-architecture
   - lazurio-collaboration-model
   - lazurio-external-apps-0162
@@ -44,13 +44,13 @@ Kolega se ptá, jak má připravit příští poradu. Pošlete mu odkaz na schv�
 
 Když agent pravidelně připravuje třeba přehled otevřených úkolů, zapište do postupu, odkud má úkoly číst, jak pozná uzavřený úkol a kdo přehled před sdílením kontroluje. Při příštím zadání odkažte na schválený postup. Výsledek můžete zkontrolovat podle stejných pravidel.
 
-### Více firem na zařízení jednoho uživatele
+### Více Organizací v jednom Prostředí
 
-Lazurio může na jednom zařízení zpřístupnit několik povolených Organizací a
-každou zachovat jako samostatnou hranici v GitHubu i v lokálních repozitářích.
-To je užitečné pro zakladatele, konzultanty a provozní role, které pracují pro
-více firem a nesmějí míchat jejich neveřejná data. Nejde ale o tvrdé OS
-oddělení; kde je potřeba silnější izolace, použijte jinou hranici zařízení.
+V jednom Prostředí můžete pracovat pro více Organizací, pokud máte do každé
+přístup. Na GitHubu mají samostatná oprávnění, ale pracovní kopie sdílejí
+operační systém. Přihlášení u poskytovatelů pojmenujte a ověřte, že je lze
+samostatně odvolat. Kdy Prostředí oddělit, vysvětluje stránka
+[Přístup k datům a bezpečnost](/cs/data-access-security/).
 
 ## Kde jsou nutná další opatření
 

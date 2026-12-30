@@ -4,7 +4,7 @@ description: "Která data může agent použít a jak otestovat skutečná omeze
 stableId: lazurio-doc-data-access-security
 locale: cs
 summary: "Která data může agent použít a jak otestovat skutečná omezení přístupu."
-updatedAt: "2026-12-24"
+updatedAt: "2026-12-30"
 reviewedAt: "2026-10-24"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
@@ -21,6 +21,8 @@ sourceRefs:
   - lazurio-collaboration-model
   - lazurio-external-apps
   - lazurio-secret-custody
+  - lazurio-environment-0266
+  - lazurio-organization-root-standard
 audience:
   - it-admin
   - decision-maker
@@ -56,10 +58,9 @@ Organizace představuje hranici dat a přístupů jedné firmy. V dokumentované
 modelu zůstávají jednotlivé Organizace oddělenými repozitáři a organizacemi v
 GitHubu. Mezi nimi lze přenášet veřejné a obecně použitelné postupy, nikoli
 tajné údaje, zákaznická data, obchodní strategii nebo soukromé vrstvy
-konkrétní firmy. Jedno zařízení je však stále jedna doména důvěry: adresáře a
-repozitáře nejsou izolací od jiného procesu se stejným přístupem v operačním
-systému. Kde kompromitace nesmí překročit hranici firmy, použijte samostatná
-zařízení nebo rovnocennou infrastrukturu.
+konkrétní firmy. V jednom Prostředí adresáře ani repozitáře neoddělují procesy
+se stejným přístupem v operačním systému. Kde kompromitace nesmí překročit
+hranici Organizace, použijte samostatná Prostředí nebo rovnocenné oddělení.
 
 ### Personalspace
 
@@ -93,8 +94,8 @@ a omezení zápisu ověřte podle [návodu k propojení aplikací](/cs/environme
 
 ### Tajné a přihlašovací údaje
 
-[Standard správy tajných údajů](https://github.com/HumanAndMachines/Lazurio/blob/3c5bda5d54c5556a0e54f3c339d988aa911fda60/manual/security/local-secret-custody.md)
-udržuje skutečné přihlašovací údaje mimo Git. Lokální úložiště jsou oddělená
+Podle [standardu kořenového repozitáře Organizace](https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/docs/organization-root-standard.md) patří přihlašovací údaje
+mimo Git. Lokální úložiště jsou oddělená
 podle vlastníka nebo Organizace a verzované soubory obsahují pouze standardní
 cesty, odkazy na lokální umístění, názvy proměnných, pokyny bez tajných údajů
 a kontroly, které čtou jen metadata. Konkrétní nasazení musí zajistit zabezpečení zařízení, ochranu záloh,
@@ -104,12 +105,30 @@ lze použít schválené úložiště poskytovatele.
 
 ### Tajné údaje pro agenty
 
-Pokud má vaše Prostředí nastavený trezor, otevřete **Aplikace → Trezor**.
-Když agent požádá o tajný údaj, zadejte ho na stránce žádosti. Do trezoru
-Prostředí dejte jen údaje, které agent potřebuje k práci. Vlastní trezor
-a trezor Organizace pro lidi držte zvlášť. Tajné údaje nevkládejte do chatu
-ani do Gitu. Pokud stránka Trezor hlásí nedostupnost, řiďte se postupem,
-který ukazuje, nebo požádejte správce Prostředí.
+Následující chování trezoru je ověřené proti Lazuriu 0.1.42, poslední stabilní
+verzi k 30. prosinci 2026. Otevřete **Apps → Trezor**, pokud je k dispozici.
+Prostředí Organizace používá trezor, který má nastavený v Lazurio
+Vaultwardenu. V Osobním Prostředí připojte vlastní Bitwarden přes samostatný
+účet pro agenty ve stejné službě a oblasti jako váš vlastní účet (EU nebo
+US). Svůj hlavní účet agentům k použití nepřipojujte.
+
+Když vám agent pošle odkaz na žádost o tajný údaj, zadejte hodnotu na stránce
+této žádosti. Prostředí ji uloží do svého trezoru a agent si ji tam přečte.
+Žádosti vyžadují připojený trezor a ve starém pilotním trezoru nejsou
+k dispozici. Agentům zpřístupněte jen údaje potřebné k jejich práci a tajné
+hodnoty nevkládejte do chatu ani do Gitu. Vlastní trezor a trezor Organizace
+pro lidi držte odděleně od trezoru Prostředí.
+
+Pokud Osobní Prostředí ještě používá starý pilotní trezor, připojení vašeho
+Bitwardenu vyžaduje potvrzení na stránce Trezor. Agenti pak používají jen nový
+trezor. Položky zůstávají ve starém: ověřte, že je stále můžete otevřít,
+a potřebné si přeneste sami. Agenti je nepřesouvají. Odpojení nového
+Bitwardenu pilotní trezor neobnoví.
+
+Když připojení selže, postupujte podle konkrétní zprávy na stránce. Odmítnutí
+verze klienta nahlaste jako chybu Lazuria; kvůli této chybě účet neměňte.
+Pokud je trezor nedostupný, řiďte se zobrazenými pokyny nebo požádejte správce
+Prostředí o pomoc.
 
 ## Hrozby, které je potřeba otestovat
 
@@ -142,9 +161,7 @@ zvoleného poskytovatele, typ účtu, případný region, zapnutou telemetrii,
 podmínky uchovávání dat a případnou dohodu o nulové retenci. Tyto vlastnosti se
 od poskytovatele automaticky nepřenášejí na Lazurio jako celek.
 
-Dashboard, hostovaný týmový workspace a hostovaná Osobní Prostředí jsou
-volitelné nebo se nasazují samostatně. Buddy běží uvnitř Lazuria Osobního
-Prostředí, ne jako samostatná služba. U každé zapnuté služby určete
+Buddy běží v Osobním Prostředí. U každé zapnuté služby určete
 provozovatele, identitu, úložiště, síťovou cestu, zpracovatele dat, logy, dobu
 uchování, zálohy, mazání a postup při incidentu. Přítomnost zdrojového kódu
 nedokazuje, že služba běží.

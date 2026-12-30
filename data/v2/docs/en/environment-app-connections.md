@@ -4,7 +4,7 @@ description: "Choose a connection, approve its permissions and revoke access whe
 stableId: lazurio-doc-environment-app-connections
 locale: en
 summary: "Choose a connection, approve its permissions and revoke access when needed."
-updatedAt: "2026-12-13"
+updatedAt: "2026-12-29"
 reviewedAt: "2026-11-06"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
@@ -22,6 +22,7 @@ sourceRefs:
   - lazurio-platform-release-v0-1-7
   - lazurio-platform-release-v0-1-8-rc-35
   - lazurio-platform-release-v0-1-22
+  - lazurio-platform-integrations-states-v0-1-41
   - lazurio-platform-release-v0-1-9
   - lazurio-platform-tools-screen-review
   - lazurio-platform-composio-write-gate-question
@@ -33,6 +34,9 @@ sourceRefs:
   - composio-zero-data-retention
   - composio-pricing
   - composio-pricing-for-you
+  - lazurio-environment-0266
+  - lazurio-platform-microsoft-365-company-app
+  - lazurio-platform-message-approval-f14
 audience:
   - builder
   - it-admin
@@ -41,30 +45,25 @@ audience:
 ---
 
 You decide which external apps your Environment reaches. Agents in that
-Environment act wherever the sign-ins on its Machine reach. An Organization can
-switch Composio off for its Environments; beyond that, Lazurio enforces nothing
-centrally. Before you connect the first app, read
+Environment act wherever the sign-ins in that Environment reach. An Organization can
+switch Composio off for its Environments and leave mail sending off in its
+Microsoft 365 company connection. Before you connect the first app, read
 [what you accept](#what-you-accept-before-the-first-connection) and check
 [what is available today](#what-is-available-today).
 
-An **Environment** is the place where agents work for you. It can run on your
-own computer or be hosted as a Personal, Work or Team Environment. The
-**Machine** is the computer or virtual machine under an Environment. The
-**user** is the person for whom and with whom agents work, and who controls the
-Environment and the agents that run there. An **Integration** is an app or
-service connected to an Environment. The rules on this page apply to every kind
-of Environment.
+Connect each service in the **Environment** where agents need it. That is
+the Linux virtual machine on the server. Your computer or phone connects to
+it. A service connected to the Environment is an **Integration**. The rules
+below apply to every kind of Environment.
 
 ## The model in one paragraph
 
-The `lazurio` command and Lazurio's Apps and Settings (called Launchpad in the sources) use the same
-core. They manage the Environment's tools and prepare agent instructions. Codex,
-Claude Code, `gh`, Composio and other tools are command-line programs installed
-and signed in on the Machine. If you work across several Organizations, the same
-Environment can serve them. Agents work there with full access: whatever the
-Environment allows, they may do, without a sandbox or approval of single
-commands. If you need narrower rights or separate contexts, create another
-Environment and sign in other accounts there.
+The `lazurio` command, Apps and Settings share a core that manages tools and
+prepares agent instructions. Installations and sign-ins belong to the Environment.
+All its agents can use the tools and accounts available there, even across tasks.
+They work without a sandbox or approval of each command. Publication still needs
+authorization. To restrict access, remove it from the whole Environment or use
+a separate Environment with different accounts.
 
 ## Which path an app takes
 
@@ -81,9 +80,8 @@ tool, that tells you it stays enabled. It does not tell you whose account to use
    allows it.
 
 Agents use them in that order, and every agent and bot of the Environment gets
-all of them. An app that is already connected keeps its path. Where an
-Environment has no Executor, as on your own computer today, an app takes the
-next path.
+all of them. An app that is already connected keeps its path. If the
+Environment has no Executor, the app takes the next path.
 
 Agents never connect an Integration themselves, because signing in is your
 consent. They send you a link to its card in **Apps → Integrations**. A custom
@@ -145,7 +143,7 @@ The catalog lists the tools that agents can be told to use. Each has a
 | Composio | `composio` | Recommended | Settings |
 | Bitwarden CLI | `bw` | Recommended; offered in a Remote Environment on Linux | Its own flow |
 | wacli | `wacli` | Optional | Settings |
-| gogcli | `gog` | Optional; offered on a computer and in a personal Remote Environment, not in a work one | Agent |
+| gogcli | `gog` | Optional in a Personal Environment, unavailable in a Work Environment | Agent |
 | Neon CLI | `neon` | Optional | Agent |
 
 - **Settings setup** has a curated installation and sign-in, both in
@@ -193,7 +191,7 @@ finish the sign-in on any device:
   code on GitHub. All agents here can use this account, even in later tasks
   and unattended runs. They act under its name without asking you to choose
   an account each time. Signing in does not authorize Publication.
-  When you confirm the code shown by `gh`, Lazurio links the device's SSH key
+  When you confirm the code shown by `gh`, Lazurio links the Environment’s SSH key
   to that account.
 - **`composio`** shows a link. Open it and sign in. An Organization's Environment
   then works in the Composio organization named after that Organization: Lazurio
@@ -206,14 +204,11 @@ finish the sign-in on any device:
 - **`wacli`** shows a QR code to scan in WhatsApp, or pairs with your phone
   number instead.
 
-Disconnecting `gh` or `composio` signs you out on this device. Check whether
+Disconnecting `gh` or `composio` signs you out in this Environment. Check whether
 Lazurio also removed the SSH key from GitHub. If the key remains or removal
 could not be verified, check [SSH and GPG keys](https://github.com/settings/keys)
 in your GitHub account. If access must end, revoke the relevant permissions
 at the provider too. Disconnecting `wacli` unlinks the device.
-
-The curated flows run on Linux and macOS. On Windows they are refused and the
-prepared agent prompt is offered instead.
 
 ## What "Used by agents" does
 
@@ -223,7 +218,7 @@ For IT and agents, the switch on the command line is `lazurio tools enable` and
 `lazurio tools disable`.
 
 A tool that is used by agents is written into the agent instructions of the
-Lazurio Folder on that Machine. The **Lazurio Folder** is the directory whose
+Lazurio Folder in the Environment. The **Lazurio Folder** is the directory whose
 generated instructions and manual agents read when they start. Executor manages
 MCP servers and exposes them to agents. Where an Environment does not run
 Executor, agents use the MCP servers available in their client.
@@ -293,6 +288,35 @@ agent there can use them.
   own Environment. Lazurio warns about this before a sign-in, and an agent
   asks which team account to connect before it connects an app.
 
+## Why an agent cannot find a file
+
+When an agent says it cannot find a file, check three things before you ask
+anyone for wider access: whether the source is connected in this Environment,
+which account the agent searched, and whether that account can open the file.
+An agent reaches only what the connected account can reach.
+
+| What you see on the app's card in Apps → Integrations | What it means | What to do |
+| --- | --- | --- |
+| **Connect**, and no account | The source is not connected in this Environment. | Connect it with the account that has the file. |
+| **The sign-in expired**, or **Finish the connection in the browser, or disconnect the account** | The connection stopped working or was never finished. | Choose **Sign in again**, or finish the connection. |
+| **Can't verify right now** | Lazurio could not read the state. The app may still be connected. | Choose **Check connections**, the refresh icon at the top of the page. Do not connect the app again. |
+| Several accounts | The agent may have searched a different account. | Tell the agent which account holds the file. |
+| The right account, connected | The source and the account are fine. | Open the file in the app itself with the same account. If you cannot open it there either, ask the file's owner for access. |
+
+**Example.** An agent cannot find a quote in SharePoint. Ask it: "Which app and
+which account did you search? Do not open or change anything else. If you
+could not verify the connection, say so." If it answers that SharePoint is not
+connected, open its card. If it searched Outlook only, or a different account,
+name the right one. If the account is right and you cannot open the file in
+SharePoint either, the file's owner shares it with you. Agents follow the same
+order: they do not tell you an app is disconnected when its state only could
+not be verified, and when it is not clear which Microsoft account to use, they ask.
+
+With the Microsoft 365 company app, the connection also covers only the parts
+your Organization chose. [How to connect Outlook and
+SharePoint](/en/microsoft-365/#how-to-connect-outlook-and-sharepoint-in-lazurio)
+shows how the user, the Organization Admin and IT check them.
+
 ## Guidance for Organization Admins
 
 Beyond the Organization's settings, Lazurio does not enforce or monitor how a
@@ -315,21 +339,27 @@ user connects an Environment.
 
 ## Writes and Publication
 
-A connected app is available to agents in full, including writing and deleting,
-until you narrow it. A capability to write is not consent to publish. An agent
-makes an externally visible write, such as sending an email or changing a shared
-calendar, only on your instruction. Full access inside the Environment does not
-change this.
+For most apps, agents have full access within the permissions of the
+connected account, often including writes and deletions. As of 29 December
+2026, the Microsoft 365 company connection gives agents read-only access to Teams.
 
-Today this is a working rule that agents follow. Lazurio does not block a write
-through a connected app. Executor can pause a call for approval, but the agent
-itself resumes it, under the same rule. Whether Composio's own filters hold on
-every path is an [open question](https://github.com/Lazurio/LazurioPlatform/issues/39).
+Being able to write is not consent to publish. Agents make changes visible
+to others, such as updating a shared calendar, only on your instruction.
+This rule applies even with full access. Agents follow it, but Lazurio does
+not automatically block a write through a connected app if your approval
+is missing. The Microsoft 365 limits described in this section apply
+regardless of your approval.
+
+Executor can pause a call for approval, but the agent itself resumes it
+under the same rule. Whether Composio's own filters hold on every path is
+an [open question](https://github.com/Lazurio/LazurioPlatform/issues/39).
+
 The Microsoft 365 company app sends mail only where the Organization turns
 sending on (`send_mail` in its Microsoft 365 setting, with the tenant admin's
-consent to `Mail.Send`). Even then the agent prepares the mail as a draft, shows
-it to you and sends exactly that draft only after your consent to send. Where
-sending is off, the agent can prepare a draft but cannot send it.
+consent to `Mail.Send`). Even then, by default the agent shows you the
+recipient and exact wording of the draft and sends only what you approve.
+With sending off, agents can use this connection to draft emails but not
+to send them.
 
 ## What you accept before the first connection
 
@@ -367,7 +397,7 @@ Review these conditions and risks before connecting:
   open](https://github.com/Lazurio/LazurioPlatform/issues/40).
 - **A sign-in reaches wherever its account reaches.** Agents can use everything
   the signed-in account can use, not only what the current task needs.
-- **Several Organizations on one Machine are one Environment.** Agents choose the
+- **Several Organizations can share one Environment.** Agents choose the
   tool of the Organization they work for and do not move data between
   Organizations. That is a working rule, not a technical boundary. Where a
   boundary must hold, use separate Environments.
@@ -386,14 +416,14 @@ This table was checked on 17 November 2026 against
 | Capability | Status | Evidence |
 | --- | --- | --- |
 | Catalog with tiers and setup modes; `lazurio tools list`, `enable`, `disable`, `note` and `prompt`; tools in the Folder instructions | Released since v0.1.7 (2026-09-27) | [Decision F18](https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/decisions.md#f18--enabled-tools-of-the-environment), [release v0.1.7](https://github.com/Lazurio/LazurioPlatform/releases/tag/v0.1.7) |
-| Curated installation and sign-in of `gh`, `composio` and `wacli` on Linux and macOS | Released since v0.1.7 (2026-09-27) | [Decision F19](https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/decisions.md#f19--curated-installation-and-login-of-catalog-tools), [environment tools](https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/environment-tools.md) |
+| Curated installation and sign-in of `gh`, `composio` and `wacli` in a Linux Environment | Released since v0.1.7 (2026-09-27) | [Decision F19](https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/decisions.md#f19--curated-installation-and-login-of-catalog-tools), [environment tools](https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/environment-tools.md) |
 | **Settings → Tools** with Connect and Disconnect, a sign-in that turns **Used by agents** on, `gh` linking the Machine's SSH key, `gh` on a Team Environment through Lazurio for GitHub | First in v0.1.8 release candidates (SSH key and Team `gh` from [v0.1.8-rc.1](https://github.com/Lazurio/LazurioPlatform/releases/tag/v0.1.8-rc.1), 2026-09-28; Connect, Disconnect and the switch turned on by a sign-in from [v0.1.8-rc.27](https://github.com/Lazurio/LazurioPlatform/releases/tag/v0.1.8-rc.27), 2026-10-05); in v0.1.22 | [Tools section](https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/launchpad-development.md#tools-section) |
 | `gh`'s **Allow CI changes** where its sign-in cannot push changes to `.github/workflows`; Composio's sign-in waiting until the Organization is downloaded in the Environment | Since v0.1.21 (2026-11-13) | [Environment tools](https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/environment-tools.md), [Integrations](https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/integrations.md#the-composio-organization-of-an-environment) |
 | **Apps → Integrations**, Executor in a Remote Environment, Lazurio's build of Composio, the Organization's setting for Composio, the two Codex settings against ChatGPT apps in a Remote Environment, with the exceptions above | In v0.1.22 | [Integrations](https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/integrations.md) |
 | The Microsoft 365 company app (Outlook, OneDrive, SharePoint) without `Mail.Send`, set by a reviewed pull request | Supported since [v0.1.9](https://github.com/Lazurio/LazurioPlatform/releases/tag/v0.1.9) (2026-10-19), with [open checks](/en/microsoft-365/) | [Integrations](https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/integrations.md#the-microsoft-365-company-app) |
 | The switch for ChatGPT apps and the Microsoft 365 settings in Organization overview, including sending mail | Decided, not yet deployed | [Decision 0162](https://github.com/Lazurio/LazurioPlatform/blob/7db84856de0181645884f18893aa9579804c20eb/docs/decision-register.md#0162--integrations-applications-connected-to-an-environment-one-path-each) |
 | Google Workspace as a company app | Decided, not implemented | [Integrations](https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/integrations.md), [decision 0162](https://github.com/Lazurio/LazurioPlatform/blob/7db84856de0181645884f18893aa9579804c20eb/docs/decision-register.md#0162--integrations-applications-connected-to-an-environment-one-path-each) |
-| Handing a tool's prepared prompt directly into an agent chat (today it is shown for copying); the curated flows on Windows | Planned, not built | [Decision F19](https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/decisions.md#f19--curated-installation-and-login-of-catalog-tools) |
+| Handing a tool's prepared prompt directly into an agent chat (today it is shown for copying) | Planned, not built | [Decision F19](https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/decisions.md#f19--curated-installation-and-login-of-catalog-tools) |
 
 Check which version your Environment actually runs. An older version can name
 these actions differently or not have them: v0.1.7 names them **Install and sign
@@ -406,6 +436,6 @@ in**, **Sign in** and **Sign out** and does not turn the switch on by itself.
 - [Lazurio Platform agents' manual](https://github.com/Lazurio/LazurioPlatform/blob/8c11468b8f7d90c91ea3a6c618af4b38563c3a56/src/folder/manual.ts) at release v0.1.21, unchanged in v0.1.22: agents never connect an Integration themselves, what they do when an app has no path, and no integration of their own.
 - [LazurioPlatform decisions F17, F18 and F19](https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/decisions.md#f18--enabled-tools-of-the-environment), with their addenda: the user's tools, the catalog, the Folder instructions, the note, the curated sign-in, `gh` on a Team Environment and team accounts on a Team Environment.
 - [Environment tools](https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/environment-tools.md): the catalog, where a tool is offered, what the Organization decides and the `lazurio tools` commands.
-- [Launchpad Tools section](https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/launchpad-development.md#tools-section): what the section shows and its actions.
+- [Tools in Settings](https://github.com/Lazurio/LazurioPlatform/blob/4e9c6b9bc25b4bc22d8555e1a2364a90dce8acbd/docs/launchpad-development.md#tools-section): what the section shows and its actions.
 - LazurioPlatform [release v0.1.22](https://github.com/Lazurio/LazurioPlatform/releases/tag/v0.1.22), [release v0.1.7](https://github.com/Lazurio/LazurioPlatform/releases/tag/v0.1.7) and [release candidate v0.1.8-rc.35](https://github.com/Lazurio/LazurioPlatform/releases/tag/v0.1.8-rc.35).
 - [Composio authentication](https://docs.composio.dev/docs/authentication), [token custody](https://docs.composio.dev/docs/security/token-custody), [data retention](https://docs.composio.dev/docs/security/data-retention), [Zero Data Retention](https://docs.composio.dev/docs/security/zero-data-retention) and pricing ([platform](https://composio.dev/pricing/platform), [“For you”](https://composio.dev/pricing/for-you)): Composio's own description of sign-in, credential custody, logs and terms.

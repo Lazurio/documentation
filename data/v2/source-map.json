@@ -103,64 +103,64 @@
       "reviewDueAt": "2027-01-19"
     },
     {
-      "id": "lazurio-readme",
-      "title": "Lazurio README at the historical revision 3c5bda5 of the older Lazurio root repository",
+      "id": "lazurio-environment-0266",
+      "title": "Decision 0266 on Linux Environments, devices, workstations and agent access",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/HumanAndMachines/Lazurio/blob/3c5bda5d54c5556a0e54f3c339d988aa911fda60/README.md",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/docs/decision-register.md#L2209-L2237",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-12-19",
-      "reviewDueAt": "2027-01-19"
+      "reviewedAt": "2026-12-29",
+      "reviewDueAt": "2027-01-28"
     },
     {
       "id": "lazurio-architecture",
-      "title": "Lazurio architecture at the historical revision 3c5bda5 of the older Lazurio root repository",
+      "title": "Lazurio architecture and the boundary of an Environment",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/HumanAndMachines/Lazurio/blob/3c5bda5d54c5556a0e54f3c339d988aa911fda60/ARCHITECTURE.md",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/ARCHITECTURE.md",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-12-19",
-      "reviewDueAt": "2027-01-19"
+      "reviewedAt": "2026-12-29",
+      "reviewDueAt": "2027-01-28"
     },
     {
       "id": "lazurio-collaboration-model",
-      "title": "Lazurio collaboration and access model at the historical revision 3c5bda5 of the older Lazurio root repository",
+      "title": "Decision 0103 on publication, review and GitHub rights",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/HumanAndMachines/Lazurio/blob/3c5bda5d54c5556a0e54f3c339d988aa911fda60/AGENTS.md",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/docs/decision-register.md#L343-L349",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-12-19",
-      "reviewDueAt": "2027-01-19"
+      "reviewedAt": "2026-12-29",
+      "reviewDueAt": "2027-01-28"
     },
     {
       "id": "lazurio-external-apps",
-      "title": "External application integration standard",
+      "title": "Integration routes, account scope and approvals",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/HumanAndMachines/Lazurio/blob/15d61b991f11f9c8778848244e9c1b9e8d979093/manual/external-app-integrations.md",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/docs/integrations.md",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-12-19",
-      "reviewDueAt": "2027-01-19"
+      "reviewedAt": "2026-12-29",
+      "reviewDueAt": "2027-01-28"
     },
     {
       "id": "lazurio-secret-custody",
-      "title": "Local secret custody standard",
+      "title": "Decision 0193 on credentials and access to the Environment vault",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/HumanAndMachines/Lazurio/blob/15d61b991f11f9c8778848244e9c1b9e8d979093/manual/security/local-secret-custody.md",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/docs/decision-register.md#L903-L909",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-12-19",
-      "reviewDueAt": "2027-01-19"
+      "reviewedAt": "2026-12-29",
+      "reviewDueAt": "2027-01-28"
     },
     {
       "id": "lazurio-license",
-      "title": "Lazurio license",
+      "title": "Lazurio Platform, Elastic License 2.0",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/HumanAndMachines/Lazurio/blob/15d61b991f11f9c8778848244e9c1b9e8d979093/LICENSE.md",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/LICENSE",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-12-19",
-      "reviewDueAt": "2027-01-19"
+      "reviewedAt": "2026-12-29",
+      "reviewDueAt": "2027-01-28"
     },
     {
       "id": "lazurio-platform-license",
@@ -174,13 +174,13 @@
     },
     {
       "id": "lazurio-platform-readme-release",
-      "title": "Lazurio Platform README on main (19 December 2026, latest release v0.1.39 of 9 December): one-command installation of versioned releases, CLI and Launchpad in one program, lazurio update, Folder Factory and the generated Lazurio Folder; status still release candidates",
+      "title": "Lazurio releases, the Linux Environment, the CLI and the generated Folder",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/53648f1c277efb43bac240d128ae64ca4e6e0eac/README.md",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/README.md",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-12-19",
-      "reviewDueAt": "2027-01-19"
+      "reviewedAt": "2026-12-29",
+      "reviewDueAt": "2027-01-28"
     },
     {
       "id": "wispr-flow",
@@ -334,13 +334,13 @@
     },
     {
       "id": "lazurio-platform-environment-tools",
-      "title": "LazurioPlatform environment tools and user sign-ins on main of 2026-12-19: the catalog, where a tool is offered, what the Organization decides and gh's Allow CI changes",
+      "title": "Tools in the Environment, sign-in on Linux and the tool catalog",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/53648f1c277efb43bac240d128ae64ca4e6e0eac/docs/environment-tools.md",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/docs/environment-tools.md",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-12-19",
-      "reviewDueAt": "2027-01-19"
+      "reviewedAt": "2026-12-29",
+      "reviewDueAt": "2027-01-28"
     },
     {
       "id": "lazurio-platform-release-v0-1-7",
@@ -364,7 +364,7 @@
     },
     {
       "id": "lazurio-platform-tools-screen-review",
-      "title": "LazurioPlatform Launchpad Settings, Tools section, on main of 2026-12-19",
+      "title": "Lazurio Settings, Tools section, on main of 2026-12-19",
       "publisher": "Lazurio",
       "kind": "public-source",
       "url": "https://github.com/Lazurio/LazurioPlatform/blob/53648f1c277efb43bac240d128ae64ca4e6e0eac/docs/launchpad-development.md#tools-section",
@@ -434,13 +434,13 @@
     },
     {
       "id": "lazurio-decision-register-entry-without-tailnet",
-      "title": "Lazurio decision register on main at 4c253f9 (29 November 2026): where entry without a tailnet still runs. Decision 0243 retires it; decision 0213's status says the mode runs nowhere, because the reference Organization, the last to run it, has been back in its tailnet since 2026-11-14 (decision 0204, 'What runs today'); decision 0246's 'What runs today' says the public entry of Personal Environments was removed on 2026-11-12",
+      "title": "Lazurio decision register on main at 34fb833 (30 December 2026): where entry without a tailnet still runs. Decision 0243 retires it; decision 0246's 'What runs today' says the retired public-DNS mode runs nowhere since the reference Organization returned to its tailnet on 2026-11-14 (decision 0204, 'What runs today') and that the public entry of Personal Environments was removed on 2026-11-12; decision 0213 is superseded by 0243, 0246 and 0247",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/4c253f94eecd690e313cafa453209fb7fccf8efb/docs/decision-register.md",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/34fb833a1bdadc5dcb5358000172ab03511f6d8c/docs/decision-register.md",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-29",
-      "reviewDueAt": "2026-12-29"
+      "reviewedAt": "2026-12-30",
+      "reviewDueAt": "2027-01-30"
     },
     {
       "id": "lazurio-platform-decision-f41",
@@ -583,34 +583,14 @@
       "reviewDueAt": "2027-01-19"
     },
     {
-      "id": "lazurio-microsoft-365-company-app",
-      "title": "GEN3 record (Czech, status of 2026-12-10) of the Microsoft 365 company app runbook: single-tenant public client with delegated Graph permissions, optional send_mail and write_sites, read-only Teams, the IT procedure, Conditional Access and revocation",
-      "publisher": "Lazurio",
-      "kind": "public-source",
-      "url": "https://github.com/HumanAndMachines/Lazurio/blob/15d61b991f11f9c8778848244e9c1b9e8d979093/manual/integrations/microsoft-365.md",
-      "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-12-19",
-      "reviewDueAt": "2027-01-19"
-    },
-    {
-      "id": "lazurio-microsoft-365-for-it",
-      "title": "Microsoft 365 page for an Organization's IT (Czech): permissions including optional Mail.Send and Sites.ReadWrite.All and read-only Teams, data path, Conditional Access, revocation and audit",
-      "publisher": "Lazurio",
-      "kind": "public-source",
-      "url": "https://github.com/HumanAndMachines/Lazurio/blob/15d61b991f11f9c8778848244e9c1b9e8d979093/manual/integrations/microsoft-365-for-it.md",
-      "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-12-19",
-      "reviewDueAt": "2027-01-19"
-    },
-    {
       "id": "lazurio-platform-microsoft-365-company-app",
-      "title": "LazurioPlatform Integrations on main (19 December 2026): the Microsoft 365 company app, its pinned specs and scopes, the optional send_mail and write_sites, Teams read only (microsoft_teams), where the user signs in, Executor's approvals and the consent of the tenant's admin",
+      "title": "Microsoft 365 company app, delegated permissions, settings and account connections",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/53648f1c277efb43bac240d128ae64ca4e6e0eac/docs/integrations.md#the-microsoft-365-company-app",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/docs/integrations.md#the-microsoft-365-company-app",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-12-19",
-      "reviewDueAt": "2027-01-19"
+      "reviewedAt": "2026-12-29",
+      "reviewDueAt": "2027-01-28"
     },
     {
       "id": "lazurio-platform-decision-f45",
@@ -644,7 +624,7 @@
     },
     {
       "id": "lazurio-platform-m365-test-exchange",
-      "title": "LazurioPlatform issue 596, comment of 2026-10-22: on the test tenant Executor redeemed the company app's code from the Environment without a client secret, through the Launchpad's HTTPS callback",
+      "title": "LazurioPlatform issue 596, comment of 2026-10-22: on the test tenant Executor redeemed the company app's code from the Environment without a client secret, through Lazurio’s HTTPS callback",
       "publisher": "Lazurio",
       "kind": "public-source",
       "url": "https://github.com/Lazurio/LazurioPlatform/issues/596#issuecomment-6344936802",
@@ -674,43 +654,43 @@
     },
     {
       "id": "lazurio-decision-register-gen4",
-      "title": "Lazurio decision register for GEN3 and GEN4 in LazurioPlatform (main of 2026-12-19): the decisions cited by the IT and Admin pages",
+      "title": "Lazurio decisions on GitHub access, roles, devices and server administration",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/53648f1c277efb43bac240d128ae64ca4e6e0eac/docs/decision-register.md",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/docs/decision-register.md",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-12-19",
-      "reviewDueAt": "2027-01-19"
+      "reviewedAt": "2026-12-29",
+      "reviewDueAt": "2027-01-28"
     },
     {
       "id": "lazurio-first-organization-rollout",
-      "title": "First Organization rollout runbook (Czech): the GitHub access baseline and its read-back before the first Builder",
+      "title": "Decision 0150 on checking GitHub access for a new Organization",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/HumanAndMachines/Lazurio/blob/15d61b991f11f9c8778848244e9c1b9e8d979093/manual/first-client-organization-rollout.md#L293-L434",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/docs/decision-register.md#L545-L551",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-12-19",
-      "reviewDueAt": "2027-01-19"
+      "reviewedAt": "2026-12-29",
+      "reviewDueAt": "2027-01-28"
     },
     {
-      "id": "lazurio-organization-install",
-      "title": "Organization install runbook (Czech): Lazurio for GitHub with All repositories, the access baseline, Read on Design Systems, the root `<login>/<login>_GEN4` or `<login>/<login>_GEN3` and the role-scoped installation with --role module-contributor",
+      "id": "lazurio-organization-root-standard",
+      "title": "Organization manifest, repository identity and verification",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/HumanAndMachines/Lazurio/blob/15d61b991f11f9c8778848244e9c1b9e8d979093/manual/organization-install.md#L157-L305",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/docs/organization-root-standard.md",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-12-19",
-      "reviewDueAt": "2027-01-19"
+      "reviewedAt": "2026-12-29",
+      "reviewDueAt": "2027-01-28"
     },
     {
-      "id": "lazurio-root-agent-rules",
-      "title": "GEN3 Lazurio Root rules for agents (Czech): Publication, Release, issues and Design System access",
+      "id": "lazurio-environment-kinds-0207",
+      "title": "Decision 0207 on Environment kinds, their users and Server services",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/HumanAndMachines/Lazurio/blob/3c5bda5d54c5556a0e54f3c339d988aa911fda60/AGENTS.md",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/docs/decision-register.md#L1018-L1040",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-12-19",
-      "reviewDueAt": "2027-01-19"
+      "reviewedAt": "2026-12-29",
+      "reviewDueAt": "2027-01-28"
     },
     {
       "id": "lazurio-platform-folder-release",
@@ -773,24 +753,14 @@
       "reviewDueAt": "2027-01-19"
     },
     {
-      "id": "lazurio-external-apps-org-steps",
-      "title": "External application standard (Czech), revision of 2026-11-01: order of routes, organization-side admin steps and the live standard",
+      "id": "lazurio-provider-catalog",
+      "title": "Integration catalog and the available paths for each provider",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/HumanAndMachines/Lazurio/blob/15d61b991f11f9c8778848244e9c1b9e8d979093/manual/external-app-integrations.md",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/src/integrations/catalog.json",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-12-19",
-      "reviewDueAt": "2027-01-19"
-    },
-    {
-      "id": "lazurio-provider-runbooks",
-      "title": "Lazurio provider runbooks (Czech): Google Workspace (2026-08-07), Slack, Atlassian and Canva (2026-09-02), LinkedIn (2026-07-24) and Composio (2026-10-09 with addenda)",
-      "publisher": "Lazurio",
-      "kind": "public-source",
-      "url": "https://github.com/HumanAndMachines/Lazurio/tree/15d61b991f11f9c8778848244e9c1b9e8d979093/manual/integrations",
-      "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-12-19",
-      "reviewDueAt": "2027-01-19"
+      "reviewedAt": "2026-12-29",
+      "reviewDueAt": "2027-01-28"
     },
     {
       "id": "lazurio-platform-integrations-catalog",
@@ -1293,6 +1263,16 @@
       "reviewDueAt": "2027-01-19"
     },
     {
+      "id": "lazurio-platform-message-approval-f14",
+      "title": "Decision F14 on approving messages to people and the limits of advance consent",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/38771ef69336d4cbb2f28374e9c920e4b82c7fd5/docs/decisions.md#L2606-L2654",
+      "reviewOwner": "Pablo AI",
+      "reviewedAt": "2026-12-29",
+      "reviewDueAt": "2027-01-28"
+    },
+    {
       "id": "lazurio-platform-folder-agent-rules",
       "title": "LazurioPlatform Folder generator on main (19 December 2026): the agent instructions (AGENTS.md) on worktrees, Draft pull requests, Publication only with the user's consent, the question tool, Files links and Integrations",
       "publisher": "Lazurio",
@@ -1383,44 +1363,44 @@
       "reviewDueAt": "2027-02-01"
     },
     {
-      "id": "lazurio-root-operator-machine-access",
-      "title": "Lazurio Root GEN3 record, access between one person's Machines (Czech): conventions for device and server names, one services Machine per server and IPv4 ranges per Conglomerate Host; its rules of access, formerly decision 0155, are superseded by decisions 0245 and 0246",
+      "id": "lazurio-network-boundaries",
+      "title": "Decision 0246 on networks, devices and Environments",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/HumanAndMachines/Lazurio/blob/15d61b991f11f9c8778848244e9c1b9e8d979093/manual/operator-machine-access.md",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/docs/decision-register.md#L1555-L1581",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-12-19",
-      "reviewDueAt": "2027-01-19"
+      "reviewedAt": "2026-12-29",
+      "reviewDueAt": "2027-01-28"
     },
     {
-      "id": "lazurio-root-conglomerate-owner-administration",
-      "title": "Lazurio Root GEN3 record, administration of a Conglomerate Host by the Organization Owners (Czech): the standard for named identities, exact grants, revocation and recovery; decisions 0245 to 0247 apply where it differs",
+      "id": "lazurio-host-administration",
+      "title": "Decision 0245 on the holder of a Conglomerate Host, administrative roles and devices",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/HumanAndMachines/Lazurio/blob/15d61b991f11f9c8778848244e9c1b9e8d979093/manual/conglomerate-owner-administration.md",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/docs/decision-register.md#L1524-L1554",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-12-19",
-      "reviewDueAt": "2027-01-19"
+      "reviewedAt": "2026-12-29",
+      "reviewDueAt": "2027-01-28"
     },
     {
-      "id": "lazurio-root-hosted-machine-handover",
-      "title": "Lazurio Root GEN3 record, handover of a hosted Machine and the user's onboarding (Czech): the two separate outcomes of a target contract",
+      "id": "lazurio-machine-handover",
+      "title": "Provisioning and handover of a Linux Environment",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/HumanAndMachines/Lazurio/blob/15d61b991f11f9c8778848244e9c1b9e8d979093/manual/hosted-machine-handover.md",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/docs/machine-handover.md",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-12-19",
-      "reviewDueAt": "2027-01-19"
+      "reviewedAt": "2026-12-29",
+      "reviewDueAt": "2027-01-28"
     },
     {
       "id": "lazurio-environment-access-model-device-approval",
-      "title": "Lazurio Root GEN3 record (Czech), Environment access model: device approval by the Organization Admin through a service on the Conglomerate Host, the reviewed fallback and no access before approval (addendum of 2026-11-01 to decision 0192, which the public register supersedes by decisions 0245 to 0247)",
+      "title": "Target model for device approval and access to Environments",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/HumanAndMachines/Lazurio/blob/15d61b991f11f9c8778848244e9c1b9e8d979093/manual/environment-access-model.md",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/docs/environment-access.md",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-12-19",
-      "reviewDueAt": "2027-01-19"
+      "reviewedAt": "2026-12-29",
+      "reviewDueAt": "2027-01-28"
     },
     {
       "id": "lazurio-device-node-names",
@@ -1634,7 +1614,7 @@
     },
     {
       "id": "lazurio-platform-launchpad-texts-pairing",
-      "title": "Launchpad message catalog on main of 2026-12-19: Getting started's AI step and Settings → Connections (phone pairing, computer)",
+      "title": "Lazurio message catalog on main of 2026-12-19: Getting started's AI step and Settings → Connections (phone pairing, computer)",
       "publisher": "Lazurio",
       "kind": "public-source",
       "url": "https://github.com/Lazurio/LazurioPlatform/blob/53648f1c277efb43bac240d128ae64ca4e6e0eac/src/launchpad/messages.ts",
@@ -1744,13 +1724,23 @@
     },
     {
       "id": "lazurio-platform-prompt-handoff",
-      "title": "LazurioPlatform Launchpad development on main of 2026-12-19: the New module dialog opens Chat in a new thread with the prepared brief, not sent; an Organization Member's brief asks the agent for a request to the Organization Admin; never on a Team Environment; the Environment browser in the right panel",
+      "title": "LazurioPlatform interface development on main of 2026-12-19: the New module dialog opens Chat in a new thread with the prepared brief, not sent; an Organization Member's brief asks the agent for a request to the Organization Admin; never on a Team Environment; the Environment browser in the right panel",
       "publisher": "Lazurio",
       "kind": "public-source",
       "url": "https://github.com/Lazurio/LazurioPlatform/blob/53648f1c277efb43bac240d128ae64ca4e6e0eac/docs/launchpad-development.md#prompt-hand-off-to-chat",
       "reviewOwner": "Matej Suchanek",
       "reviewedAt": "2026-12-19",
       "reviewDueAt": "2027-01-19"
+    },
+    {
+      "id": "lazurio-platform-integrations-states-v0-1-41",
+      "title": "LazurioPlatform release v0.1.41 (published 2026-12-27, commit 92cba8f4e07baa6c8a945e98e0ed1088d42a0600): Apps → Integrations card states and actions in English and Czech (Connect, The sign-in expired, Finish the connection in the browser, Can't verify right now, Sign in again, Check connections)",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/92cba8f4e07baa6c8a945e98e0ed1088d42a0600/src/launchpad/messages.ts",
+      "reviewOwner": "Anna Blazickova",
+      "reviewedAt": "2026-12-29",
+      "reviewDueAt": "2027-01-28"
     },
     {
       "id": "lazurio-platform-release-v0-1-20",
@@ -1974,23 +1964,23 @@
     },
     {
       "id": "lazurio-platform-update-recovery",
-      "title": "Lazurio Platform v0.1.34: update order, content and builds, and forward recovery",
+      "title": "Updating and recovering Lazurio in a Linux Environment",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/v0.1.34/docs/update.md",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/docs/update.md",
       "reviewOwner": "Anna Blazickova",
-      "reviewedAt": "2026-12-02",
-      "reviewDueAt": "2027-01-02"
+      "reviewedAt": "2026-12-29",
+      "reviewDueAt": "2027-01-28"
     },
     {
       "id": "lazurio-platform-vault",
-      "title": "Lazurio Platform v0.1.34: Environment vault (F53) and secret requests (F54)",
+      "title": "Lazurio Platform main of 30 December 2026: Environment vault (F53, including December addenda) and secret requests (F54), checked against stable v0.1.42",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/v0.1.34/docs/decisions.md#f53--every-environment-owns-its-vault-its-own-organization-in-the-networks-vaultwarden-created-by-its-technical-account",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/34fb833a1bdadc5dcb5358000172ab03511f6d8c/docs/decisions.md#f53--every-environment-owns-its-vault-its-own-organization-in-the-networks-vaultwarden-created-by-its-technical-account",
       "reviewOwner": "Anna Blazickova",
-      "reviewedAt": "2026-12-02",
-      "reviewDueAt": "2027-01-02"
+      "reviewedAt": "2026-12-30",
+      "reviewDueAt": "2027-01-30"
     },
     {
       "id": "swatchfin",
@@ -2031,6 +2021,36 @@
       "reviewOwner": "Matej Suchanek",
       "reviewedAt": "2026-12-20",
       "reviewDueAt": "2027-01-19"
+    },
+    {
+      "id": "lazurio-decisions-values",
+      "title": "Lazurio decision register on main of 2026-12-29: decisions 0266 (where Lazurio runs, a person's computer as a client, access decides what an agent can do, trust inside the Organization), 0172 (full access inside an Environment), 0240 (Devices and Lazurio App) and 0103 (Publication)",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/547407e0aed6099cac71b733231d51a68c851d7f/docs/decision-register.md",
+      "reviewOwner": "Matej Suchanek",
+      "reviewedAt": "2026-12-29",
+      "reviewDueAt": "2027-01-28"
+    },
+    {
+      "id": "lazurio-app-systems",
+      "title": "Lazurio App README on main of 2026-12-29: the desktop client for macOS and Windows, the phone app for iPhone, iPad and Android in preparation",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/lazurio-app/blob/1378e3a5792694c7b49e7a8ff689fd4bfcafdd15/README.md",
+      "reviewOwner": "Matej Suchanek",
+      "reviewedAt": "2026-12-29",
+      "reviewDueAt": "2027-01-28"
+    },
+    {
+      "id": "lazurio-app-linux-question",
+      "title": "Lazurio App issue 369 (open on 2026-12-29): releases carry macOS and Windows only, a release for Linux is missing",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/lazurio-app/issues/369",
+      "reviewOwner": "Matej Suchanek",
+      "reviewedAt": "2026-12-29",
+      "reviewDueAt": "2027-01-28"
     }
   ]
 }

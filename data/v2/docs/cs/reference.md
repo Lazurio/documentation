@@ -4,13 +4,13 @@ description: "Odkazy na zdroje Lazuria a Microsoftu a pravidla jejich ověřová
 stableId: lazurio-doc-reference
 locale: cs
 summary: "Odkazy na zdroje Lazuria a Microsoftu a pravidla jejich ověřování."
-updatedAt: "2026-12-02"
+updatedAt: "2026-12-29"
 reviewedAt: "2026-10-04"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
-  - lazurio-readme
+  - lazurio-platform-readme-release
   - lazurio-license
   - lazurio-architecture
   - lazurio-collaboration-model
@@ -21,6 +21,8 @@ sourceRefs:
   - microsoft-copilot-privacy
   - microsoft-copilot-requirements
   - microsoft-copilot-extensibility
+  - lazurio-environment-0266
+  - lazurio-environment-kinds-0207
 audience:
   - it-admin
   - decision-maker
@@ -32,14 +34,18 @@ Odkazy na Lazurio vedou na konkrétní revizi repozitáře, ze které dokumentac
 vychází. Stránky Microsoftu se průběžně mění; datum jejich posledního
 ověření najdete v mapě zdrojů. Jazyková úprava stránky sama toto datum nemění.
 
+Rozsah a meze těchto zdrojů vysvětluje stránka [Bezpečnost a podklady k ověření](/cs/public-evidence/).
+
 ## Zdrojové materiály Lazuria
 
-- [Přehled projektu](https://github.com/HumanAndMachines/Lazurio/blob/3c5bda5d54c5556a0e54f3c339d988aa911fda60/README.md)
-- [Licence](https://github.com/HumanAndMachines/Lazurio/blob/3c5bda5d54c5556a0e54f3c339d988aa911fda60/LICENSE.md)
-- [Architektura](https://github.com/HumanAndMachines/Lazurio/blob/3c5bda5d54c5556a0e54f3c339d988aa911fda60/ARCHITECTURE.md)
-- [Pravidla spolupráce, oprávnění a schvalování výsledků](https://github.com/HumanAndMachines/Lazurio/blob/3c5bda5d54c5556a0e54f3c339d988aa911fda60/AGENTS.md)
-- [Standard pro integrace externích aplikací](https://github.com/HumanAndMachines/Lazurio/blob/3c5bda5d54c5556a0e54f3c339d988aa911fda60/manual/external-app-integrations.md)
-- [Standard lokální správy tajných údajů](https://github.com/HumanAndMachines/Lazurio/blob/3c5bda5d54c5556a0e54f3c339d988aa911fda60/manual/security/local-secret-custody.md)
+- [Přehled produktu](https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/README.md)
+- [Licence](https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/LICENSE)
+- [Architektura](https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/ARCHITECTURE.md)
+- [Prostředí, zařízení a přístupy agentů](https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/docs/decision-register.md#L2209-L2237)
+- [Druhy Prostředí](https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/docs/decision-register.md#L1018-L1047)
+- [Publikace a posudek](https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/docs/decision-register.md#L343-L349)
+- [Integrace](https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/docs/integrations.md)
+- [Identita Prostředí v trezoru](https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/docs/decision-register.md#L903-L909)
 
 ## Dokumentace Microsoftu
 

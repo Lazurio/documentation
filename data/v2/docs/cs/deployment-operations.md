@@ -4,7 +4,7 @@ description: "Jak připravit nasazení, určit odpovědné osoby a ověřit obno
 stableId: lazurio-doc-deployment-operations
 locale: cs
 summary: "Jak připravit nasazení, určit odpovědné osoby a ověřit obnovu i odebrání přístupu."
-updatedAt: "2026-12-24"
+updatedAt: "2026-12-29"
 reviewedAt: "2026-09-15"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
@@ -13,7 +13,6 @@ sourceRefs:
   - lazurio-platform-update-recovery
   - lazurio-platform-content-sync
   - lazurio-user-roles-current
-  - lazurio-readme
   - lazurio-platform-readme-release
   - lazurio-architecture
   - lazurio-collaboration-model
@@ -21,61 +20,28 @@ sourceRefs:
   - lazurio-external-apps-0162
   - lazurio-secret-custody
   - lazurio-buddy-gen4-folder
+  - lazurio-environment-0266
+  - lazurio-decision-register-gen4
 audience:
   - it-admin
   - builder
   - agent
 ---
 
-Nasazení Lazuria nemá jedinou podobu. V popsané verzi provozovatel spravuje
-lokální pracovní kopie a jednotlivé moduly. Sepište zařízení, repozitáře, AI nástroje, poskytovatele modelů a připojené
-služby. U každé položky určete odpovědnou osobu.
+U každého Prostředí zapište, které vydání Lazuria v něm běží. Sepište repozitáře,
+aplikace, nástroje AI, poskytovatele modelů a připojené služby. U každé položky
+určete odpovědnou osobu a u každé aplikace postup návratu k předchozí verzi.
+Datové toky k ověření najdete v [přehledu pro IT](/cs/it-administrators/).
 
 ## Dostupné součásti a budoucí cíle
 
-Následující stav odpovídá revizi zdrojů Lazuria
-[`3c5bda5`](https://github.com/HumanAndMachines/Lazurio/tree/3c5bda5d54c5556a0e54f3c339d988aa911fda60),
-ne automaticky nejnovější verzi produktu.
+K 29. prosinci 2026 běží Lazurio jen ve virtuálním počítači s Linuxem na serveru.
+[Vydání](https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/README.md) obsahuje CLI a webové rozhraní a vytváří složku Lazuria.
+Lidé se připojují ze [svých zařízení](/cs/guide/phone-and-computer/).
 
-Současný produkt se od této revize liší: Lazurio Platform se instaluje jako
-verzovaná vydání; tato stránka je ověřená proti v0.1.21 z 13. listopadu 2026.
-Instalované vydání obsahuje CLI a Aplikace v jednom programu a generuje Lazurio
-Folder; aktualizace přicházejí jako nová vydání
-([README](https://github.com/Lazurio/LazurioPlatform/blob/8c11468b8f7d90c91ea3a6c618af4b38563c3a56/README.md)).
-Do seznamu dnes nasazovaných součástí zapište instalované vydání, ne tuto
-tabulku. Buddy běží uvnitř Lazuria Osobního Prostředí
-([zdroj v 0.1.24-rc.10](https://github.com/Lazurio/LazurioPlatform/blob/4b42340a72078150340eb9d08e1f8ef325ffee6d/src/folder/buddy-gen4.ts), anglicky),
-proto ho uveďte u tohoto Prostředí, ne jako samostatnou službu.
-
-| Součást | Stav | Co to znamená pro provoz |
-| --- | --- | --- |
-| Zdrojová pracovní kopie s Gitem a Bunem | Dostupná | Provozovatel spravuje přístupy k repozitářům, závislosti a aktualizace. |
-| Launchpad, Guide a Doctor | Dostupné | Lokální nástroje pro hledání a spouštění aplikací, návody a kontrolu instalace. Naslouchání na loopback adrese samo neověřuje identitu volajícího. |
-| CLI v0 | Experimentální | Používejte pevně určené verze a otestujte produkční automatizaci, která na CLI závisí. |
-| Balíčkované CLI a generovaný root bez Gitu | Cíl v této revizi | V této revizi nebyly součástí instalace. Vydaná Lazurio Platform dnes instaluje balíčkované CLI a generuje Lazurio Folder; do seznamu dnes nasazovaných součástí zapište instalované vydání. |
-| Dashboard a hostovaný workspace | Volitelné, samostatně nasazované | U každé zapnuté služby evidujte vlastní identitu, síť, úložiště a provozovatele. |
-
-## Součásti nasazení
-
-1. **Zařízení uživatele:** koncové zařízení, ze kterého uživatel pracuje
-   s Lazuriem a agenty.
-2. **Lokální root Lazuria:** rozhraní a spouštěcí prostředí nad povolenými
-   pracovními kopiemi Organizací.
-3. **Repozitář Organizace:** hranice jedné firmy, její konfigurace a sdílené
-   autoritativní podklady.
-4. **Workspace Moduly:** aplikace s vlastními technickými podmínkami,
-   závislostmi, kontrolami a cílem nasazení.
-5. **GitHub:** systém identit a oprávnění pro repozitáře, Teamy, historii
-   kontrol a vynucování pravidel větví v dokumentovaném výchozím modelu.
-6. **Klient a poskytovatel AI modelu:** jejich výběr závisí na konkrétním
-   nasazení a každý z nich má vlastní obchodní a datové podmínky.
-7. **Externí aplikace:** jednotlivě povolené MCP servery, nástroje příkazové
-   řádky nebo řízené postupy v prohlížeči s oprávněními u daného poskytovatele.
-
-Ne každý modul musí běžet na veřejném serveru. Některé jsou lokální nástroje,
-jiné interní služby a další zpřístupňují veřejný web, například tuto
-dokumentaci. O způsobu provozu a návratu k předchozí verzi se rozhoduje pro
-každý modul samostatně.
+Server s Proxmoxem dnes spravuje poskytovatel. Provoz Prostředí na virtuálních
+počítačích, které dodá IT Organizace, se připravuje
+([rozhodnutí 0263](https://github.com/Lazurio/LazurioPlatform/blob/da7f364c66f619135f04029a1ce7cd98301202c2/docs/decision-register.md#L2109-L2128)).
 
 ## Postup zavedení
 
@@ -85,15 +51,16 @@ Určete organizaci v GitHubu, repozitáře, Teamy, administrátory a vlastníka
 procesu pro odebírání přístupů. Zároveň stanovte, která firemní data do
 Organizace patří a která jsou z ní výslovně vyloučená.
 
-### 2. Stanovte minimální zabezpečení zařízení
+### 2. Ověřte zabezpečení Prostředí i připojených zařízení
 
-Zdokumentujte vlastnictví zařízení, šifrování, aktualizace, dohled nad
-koncovými zařízeními, lokální zálohy, vzdálené smazání a reakci na incident.
-Rozumným výchozím bodem je jedna Organizace na zařízení. Více Organizací na
-jednom zařízení je vědomá výjimka uvnitř jedné domény důvěry, ne tvrdé oddělení
-tenantů. I zařízení vlastněné uživatelem musí při práci s firemními daty
-splňovat pravidla Organizace.
-Přihlášení k poskytovatelům musí být samostatně pojmenovaná a odvolatelná.
+Zdokumentujte vlastnictví, šifrování, aktualizace, dohled nad zařízeními,
+zálohy, vzdálené smazání a reakci na incident. Začněte s jednou Organizací
+v každém Prostředí. Více Organizací v jednom Prostředí sdílí hranici důvěry.
+Přihlášení k poskytovatelům pojmenujte a ověřte, že je lze samostatně odvolat.
+I vlastní zařízení člověka musí splňovat pravidla Organizace.
+
+Naslouchání na loopback adrese samo neověřuje identitu volajícího. Zkontrolujte,
+které další procesy v Prostředí mohou službu používat.
 
 ### 3. Vyberte klienta a poskytovatele modelu
 

@@ -4,13 +4,12 @@ description: "Odpovědi k produktu, přístupům, datům a schvalování výsled
 stableId: lazurio-doc-faq
 locale: cs
 summary: "Odpovědi k produktu, přístupům, datům a schvalování výsledků."
-updatedAt: "2026-11-17"
+updatedAt: "2026-12-29"
 reviewedAt: "2026-09-15"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
 trustCritical: true
 sourceRefs:
-  - lazurio-readme
   - lazurio-platform-readme-release
   - lazurio-license
   - lazurio-platform-license
@@ -20,6 +19,7 @@ sourceRefs:
   - lazurio-secret-custody
   - lazurio-onboarding-decision-register
   - microsoft-copilot-architecture
+  - lazurio-environment-0266
 audience:
   - it-admin
   - decision-maker
@@ -33,21 +33,11 @@ Ne. Lazurio poskytuje prostředí pro práci s firemními podklady a aplikacemi.
 Samotnou AI zajišťuje zvolený nástroj a poskytovatel modelu. Jejich ceny,
 zabezpečení a podmínky zpracování dat posuzujte samostatně.
 
-## Je Lazurio hotový balíčkovaný produkt?
+## Instaluji Lazurio na svůj počítač?
 
-Balíčkovaný ano. Současná Lazurio Platform se distribuuje jako instalovatelná
-vydání: verze v0.1.21 vyšla 13. listopadu 2026 a obsahuje CLI, Aplikace
-i generované instrukce pro agenty. Její
-[README](https://github.com/Lazurio/LazurioPlatform/blob/8c11468b8f7d90c91ea3a6c618af4b38563c3a56/README.md)
-stav dál označuje jako kandidáty na vydání (release candidates) a vydaný
-balíček sám nepřislibuje jednotné SLA ani certifikované nasazení. V revizi
-`3c5bda5` staršího repozitáře Lazurio rootu, na kterou některé stránky dál
-odkazují, se Lazurio spouštělo ze zdrojové pracovní kopie s Gitem a Bunem
-a balíčkovaná instalace byla teprve plánovaná. Vydaná Lazurio Platform je dostupná pod licencí
-[Elastic License 2.0](https://github.com/Lazurio/LazurioPlatform/blob/fe72f68721e3f9968e8e52cee390af106f4e319c/LICENSE) a starší repozitář Lazurio rootu pod
-[FSL-1.1-Apache-2.0](https://github.com/HumanAndMachines/Lazurio/blob/3c5bda5d54c5556a0e54f3c339d988aa911fda60/LICENSE.md);
-podrobnosti o licenci a zralosti produktu najdete v části [Bezpečnost a
-podklady k ověření](/cs/public-evidence/#podoba-produktu-a-jeho-zralost).
+Ne. Lazurio běží v Prostředí na serveru s Linuxem. Připojíte se prohlížečem
+nebo přes [Lazurio App](/cs/guide/phone-and-computer/). Stav vydání a licenci
+najdete v části [Bezpečnost a podklady k ověření](/cs/public-evidence/#podoba-produktu-a-jeho-zralost).
 
 ## Nahrazuje Lazurio Microsoft Copilot?
 
@@ -66,22 +56,16 @@ Lazuria pracují agenti s plným přístupem a bez sandboxu: hranicí je Prostř
 a menší práva vyžadují samostatné Prostředí. Prompt nová práva neudělí
 a sám ani neodebere ta existující. Otestujte, co agent smí i co má být zamítnuto.
 
-## Jsou všechna data Lazuria uložená lokálně?
+## Zůstávají všechna data v Prostředí?
 
-Ne vždy. Kořen Lazuria a pracovní kopie repozitářů jsou v popsaném modelu
-lokální. Git repozitáře, požadavky odesílané poskytovateli modelu, externí
-aplikace a nasazené Moduly však mohou využívat infrastrukturu dalších
-poskytovatelů. Mapa datových toků proto musí být součástí schválení konkrétního
-nasazení.
+Ne. Pracovní kopie jsou v Prostředí, ale Git repozitáře, požadavky na model,
+připojené aplikace i nasazené služby mohou využívat infrastrukturu poskytovatelů.
+Pro své nasazení zmapujte datové toky.
 
 ## Kde Lazurio ukládá tajné a přihlašovací údaje?
 
-Skutečné tajné údaje se nemají ukládat do Gitu. Patří do vyhrazených lokálních
-úložišť mimo verzované soubory nebo do schváleného úložiště poskytovatele.
-Repozitář obsahuje pouze standardní cesty, odkazy na lokální umístění, názvy
-požadovaných proměnných, pokyny bez tajných údajů a kontroly, které čtou jen
-metadata. Více
-uvádí veřejný [standard správy tajných údajů](https://github.com/HumanAndMachines/Lazurio/blob/3c5bda5d54c5556a0e54f3c339d988aa911fda60/manual/security/local-secret-custody.md).
+Přihlašovací údaje nepatří do Gitu ani do chatu. Uložení, zálohy, obměnu údajů
+a reakci na incident popisuje [Přístup k datům a bezpečnost](/cs/data-access-security/).
 
 ## Co brání agentovi zveřejnit škodlivou změnu?
 

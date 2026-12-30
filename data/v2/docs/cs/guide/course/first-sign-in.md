@@ -4,7 +4,7 @@ description: "Co je Prostředí, v jakém druhu pracujete a jak se do něj dosta
 stableId: lazurio-doc-guide-course-first-sign-in
 locale: cs
 summary: "Co je Prostředí, v jakém druhu pracujete a jak se do něj dostanete."
-updatedAt: "2026-12-20"
+updatedAt: "2026-12-29"
 reviewedAt: "2026-11-01"
 reviewOwner: Anna Blazickova
 secondReviewOwner: Pablo AI
@@ -21,6 +21,8 @@ sourceRefs:
   - lazurio-platform-shell-column-head
   - lazurio-platform-launchpad-texts
   - lazurio-platform-shell-texts
+  - lazurio-environment-0266
+  - lazurio-environment-kinds-0207
 audience:
   - decision-maker
   - builder
@@ -30,10 +32,9 @@ audience:
 **Co se naučíte:** co je Prostředí, v jakém druhu pracujete a jak se do něj
 dostanete.
 
-**Prostředí** je počítač, na kterém pro vás pracují agenti. Lazurio je vaše
-okno do něj: v prohlížeči vidíte jeho Chat, Aplikace a Automatizaci, zatímco agenti,
-jejich soubory i přihlášení zůstávají v Prostředí. Hostovaná Prostředí mají
-tři druhy:
+Z počítače nebo telefonu se připojujete do **Prostředí** na serveru s Linuxem.
+V něm běží Lazurio a pracují agenti. Zůstávají tam jejich soubory i přihlášení.
+V prohlížeči vidíte Chat, Aplikace a Automatizaci. Pracovat můžete v těchto Prostředích:
 
 - **Pracovní Prostředí.** Vlastní ho vaše Organizace a přiřadí ho vám.
   Agenti v něm jednají za vás, ve vašich právech. Slouží jen práci: ukládají
@@ -45,9 +46,8 @@ tři druhy:
 - **Osobní Prostředí.** Patří jen vám. Každé nové má Buddyho, vašeho
   osobního zástupce.
 
-Lazurio na vašem vlastním počítači žádný druh nemá; je to prostě **váš
-počítač**. Prostředí s automatizacemi je obyčejné Pracovní Prostředí, a když
-potřebuje jméno, jmenuje se Henry. Tento kurz počítá s Pracovním Prostředím.
+Tento kurz počítá s Pracovním Prostředím. Ve [slovníčku](/cs/guide/glossary/)
+najdete i Autonomní Prostředí, které Organizace svěřuje agentovi.
 
 ## Jak se dovnitř dostanete
 
