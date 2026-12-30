@@ -1,10 +1,10 @@
 ---
 title: "První kroky s agentem"
-description: "Vyzkoušejte si přípravu porady, uložení postupu a kontrolu odpovědi agenta podle e-mailu a zápisu."
+description: "Vyzkoušejte si přípravu porady, uložení postupu a kontrolu odpovědi agenta podle e-mailu, zápisu a firemních souborů."
 stableId: lazurio-doc-guide-first-steps
 locale: cs
-summary: "Vyzkoušejte si přípravu porady, uložení postupu a kontrolu odpovědi agenta podle e-mailu a zápisu."
-updatedAt: "2026-12-24"
+summary: "Vyzkoušejte si přípravu porady, uložení postupu a kontrolu odpovědi agenta podle e-mailu, zápisu a firemních souborů."
+updatedAt: "2026-12-30"
 reviewedAt: "2026-09-15"
 reviewOwner: Anna Blazickova
 secondReviewOwner: Pablo AI
@@ -119,6 +119,28 @@ co znamenají ostatní data. Pokud potvrzení chybí, řekněte, co ověřit.
 V e-mailu B klient píše „Potvrzuji předání prvního návrhu 16. ledna.“ Na poradě tým navrhl 14. ledna. Pozdější poznámka mluví o dokončení práce už 13. ledna. Dohodnuté předání tím tým nezměnil.
 
 Zkuste totéž v dalším novém vlákně. Vynechte celý odstavec B. Ze zápisu a interní poznámky už nelze potvrzený termín určit. Než kolegovi odpovíte, dohledejte klientovo potvrzení nebo si od něj datum vyžádejte.
+
+## Jak ověřit odpověď z firemních dat
+
+Cvičení výše pracuje s podklady, které do vlákna vložíte. Když agent hledá v připojených aplikacích, třeba ve složce SharePointu nebo ve schránce, chtějte po něm, aby u každého tvrzení ukázal zdroj a řekl, kde hledal.
+
+```text
+Odpovídej jen z [složka nebo schránka].
+[Vaše otázka]
+U každého tvrzení uveď soubor nebo e-mail a přesnou větu, která ho dokládá.
+Vypiš, kde jsi hledal. Řekni, co jsi nenašel nebo neotevřel.
+Když rozhodující dokument chybí, řekni to a nehádej.
+Nic neměň.
+```
+
+**Jak odpověď zkontrolovat**
+
+1. Otevřete každý citovaný soubor nebo e-mail a najděte v něm větu. Musí říkat to, co tvrdí odpověď. Samotný název souboru nic nedokládá.
+2. Porovnejte data. Novější dokument může starší nahradit, jako druhá verze nabídky nahrazuje první.
+3. Tvrzení bez zdroje berte jako neověřené.
+4. Projděte seznam, kde agent hledal. Když v něm rozhodující dokument není, otázka zůstává otevřená. Když agent zdroj neotevřel, pomůže oddíl [Proč agent nenajde soubor](/cs/environment-app-connections/#proč-agent-nenajde-soubor).
+
+**Příklad.** Ve složce klientky je nabídka na 48 000 Kč z 20. listopadu, druhá nabídka na 52 000 Kč z 3. prosince, která ji nahrazuje, e-mail klientky „nabídku z 3. prosince přijímáme“ a interní poznámka o 50 000 Kč, které klientka nikdy nedostala. Správná odpověď uvede 52 000 Kč a cituje e-mail a druhou nabídku. Bez e-mailu správná odpověď řekne, že přijetí od klientky chybí a 52 000 Kč bylo jen nabídnuto.
 
 ## Když odpověď trvá dlouho nebo nesedí
 
