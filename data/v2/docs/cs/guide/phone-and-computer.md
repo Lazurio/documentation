@@ -1,10 +1,10 @@
 ---
 title: "Jak otevřít Lazurio na telefonu a počítači"
-description: "Otevřete Prostředí v prohlížeči telefonu, nainstalujte Lazurio App na počítači nebo zjistěte, kdy můžete spárovat Codex s ChatGPT."
+description: "Otevřete Prostředí v prohlížeči telefonu, nainstalujte Lazurio App na počítači zjistěte, kde běží vaše úloha, nebo kdy můžete spárovat Codex s ChatGPT."
 stableId: lazurio-doc-guide-phone-and-computer
 locale: cs
-summary: "Otevřete Prostředí v prohlížeči telefonu, nainstalujte Lazurio App na počítači nebo zjistěte, kdy můžete spárovat Codex s ChatGPT."
-updatedAt: "2026-12-29"
+summary: "Otevřete Prostředí v prohlížeči telefonu, nainstalujte Lazurio App na počítači zjistěte, kde běží vaše úloha, nebo kdy můžete spárovat Codex s ChatGPT."
+updatedAt: "2026-12-30"
 reviewedAt: "2026-11-05"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
@@ -27,6 +27,18 @@ audience:
 Na telefonu nebo počítači otevřete v prohlížeči adresu Prostředí. Přihlaste se účtem, který do něj má přístup. Lazurio běží v Prostředí na serveru s Linuxem.
 
 K 29. prosinci 2026 má [Lazurio App 0.1.15](https://github.com/Lazurio/lazurio-app/releases/tag/v0.1.15) stabilní instalátory pro Windows a macOS. Na Androidu, iOS a Linuxu použijte prohlížeč. Podpora těchto systémů v aplikaci a připojení ze všech druhů Prostředí se připravují.
+
+## Kde úloha běží a jestli můžete zavřít notebook
+
+Úloha, kterou zadáte v Chatu, běží v Prostředí na serveru, ne na vašem počítači ani telefonu. Můžete zavřít prohlížeč, sklapnout notebook nebo zamknout telefon a agent pracuje dál. Výsledek uvidíte, až stejné Prostředí znovu otevřete. Když se vás agent na něco zeptá, otázka počká ve vlákně na vaši odpověď.
+
+| Jak pracujete | Kde agent běží | Když zavřete notebook |
+| --- | --- | --- |
+| Chat v prohlížeči nebo v Lazurio App | V Prostředí | Úloha běží dál. |
+| ChatGPT Desktop s Prostředím jako vzdáleným projektem | V Prostředí | Lazurio to neověřilo. Nenechte počítač usnout, dokud úloha neskončí, nebo ji zadejte v Chatu. |
+| Agent na vašem počítači, který v Prostředí pracuje přes SSH | Na vašem počítači | Úloha závisí na vašem počítači. Nenechte ho usnout, nebo úlohu zadejte v Chatu. |
+
+Poslední způsob Lazurio ukončuje. Aby Mac neusnul, můžete použít Amphetamine z [doporučených aplikací](/cs/guide/recommended-apps/).
 
 ## Lazurio App na počítači
 
