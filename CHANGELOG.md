@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Add "Prepare a meeting from your last notes" to the first exercise of First steps with an agent (cs and en): two sets of meeting notes that disagree on the provider's offer and on who prepares the materials, a prompt that follows the newer notes and lists conflicts to check before the meeting, what a good draft contains (including whether to wait for the person on holiday or hand over the work, since the notes give no deadline), and the same exercise without the newer notes. The page description mentions it. No product claims and no source changes.
 - Add "Where your task runs and whether you can close your laptop" to Open Lazurio on your phone or computer (cs and en): a task started in Chat runs in the Environment and keeps running when the browser or laptop closes, and a table separates Chat, ChatGPT Desktop with a remote project (not verified by Lazurio) and an agent on the person's computer working over SSH (depends on that computer, being phased out under decision 0266). The page description mentions it. No source changes.
 - Review the Environment vault source against current F53 and F54 and stable
   Lazurio v0.1.42. Data access and security (cs and en) now distinguish an
