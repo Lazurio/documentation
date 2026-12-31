@@ -2051,6 +2051,96 @@
       "reviewOwner": "Matej Suchanek",
       "reviewedAt": "2026-12-29",
       "reviewDueAt": "2027-01-28"
+    },
+    {
+      "id": "lazurio-chat-environment",
+      "title": "Lazurio Chat (Beta) in a Lazurio Environment: an ordinary update of its own data, its chats stay, one way, and the previous version returns when the new one does not start",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/lazurio-chat/blob/b95da300a2ad6e51fbb8748e3b86b22f35bb8d9c/docs/README.md#in-a-lazurio-environment",
+      "reviewOwner": "Matej Suchanek",
+      "reviewedAt": "2026-12-30",
+      "reviewDueAt": "2027-01-29"
+    },
+    {
+      "id": "lazurio-chat-texts-cs",
+      "title": "The Czech texts of Lazurio Chat (Beta) 0.1.18, each beside its English source text's key",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/lazurio-chat/blob/34c3d9ef379fbb461c89f9c95e17b026cf1559cf/apps/web/src/i18n/translations/cs.json",
+      "reviewOwner": "Matej Suchanek",
+      "reviewedAt": "2026-12-30",
+      "reviewDueAt": "2027-01-29"
+    },
+    {
+      "id": "lazurio-chat-environment-browser",
+      "title": "The Browser in the right panel of Lazurio Chat (Beta) is the Environment's one browser, with its sign-ins, and a page that an agent filled in waits until the next day",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/lazurio-chat/blob/34c3d9ef379fbb461c89f9c95e17b026cf1559cf/docs/internals/lazurio-environment-browser.md",
+      "reviewOwner": "Matej Suchanek",
+      "reviewedAt": "2026-12-30",
+      "reviewDueAt": "2027-01-29"
+    },
+    {
+      "id": "lazurio-chat-approvals",
+      "title": "Approvals in Lazurio Chat (Beta): what approving does, the notice when automatic merging is on, and closing a request that is done",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/lazurio-chat/blob/34c3d9ef379fbb461c89f9c95e17b026cf1559cf/apps/web/src/lazurio/ApprovalDetail.tsx",
+      "reviewOwner": "Matej Suchanek",
+      "reviewedAt": "2026-12-30",
+      "reviewDueAt": "2027-01-29"
+    },
+    {
+      "id": "lazurio-chat-full-access",
+      "title": "Lazurio Chat (Beta) runs with full access and shows the permission choice only where something runs with less",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/lazurio-chat/blob/b95da300a2ad6e51fbb8748e3b86b22f35bb8d9c/apps/web/src/lazurio/fullAccess.ts",
+      "reviewOwner": "Matej Suchanek",
+      "reviewedAt": "2026-12-30",
+      "reviewDueAt": "2027-01-29"
+    },
+    {
+      "id": "lazurio-chat-source-control",
+      "title": "Lazurio Chat (Beta) hides the Git actions of a thread until a person turns them on",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/lazurio-chat/blob/b95da300a2ad6e51fbb8748e3b86b22f35bb8d9c/docs/user/source-control.md#show-git-actions",
+      "reviewOwner": "Matej Suchanek",
+      "reviewedAt": "2026-12-30",
+      "reviewDueAt": "2027-01-29"
+    },
+    {
+      "id": "lazurio-chat-phone-composer",
+      "title": "The message field of Lazurio Chat (Beta) on a phone: one row at rest, opened with a tap",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/lazurio-chat/blob/b95da300a2ad6e51fbb8748e3b86b22f35bb8d9c/docs/internals/lazurio-phone-composer.md",
+      "reviewOwner": "Matej Suchanek",
+      "reviewedAt": "2026-12-30",
+      "reviewDueAt": "2027-01-29"
+    },
+    {
+      "id": "lazurio-platform-chat-pages",
+      "title": "Where the Launchpad's own pages are in Lazurio Chat (Beta): a saved address of Apps, Files, Integrations or Settings opens there",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/8b134238aedc2c4268ad5d96d9091209f411477e/src/launchpad/chat-pages.ts",
+      "reviewOwner": "Matej Suchanek",
+      "reviewedAt": "2026-12-30",
+      "reviewDueAt": "2027-01-29"
+    },
+    {
+      "id": "lazurio-platform-bots-switch",
+      "title": "The switch between Lazurio Chat and Lazurio Bots, and the tile that a phone keeps",
+      "publisher": "Lazurio",
+      "kind": "public-source",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/8b134238aedc2c4268ad5d96d9091209f411477e/src/shell/view.ts",
+      "reviewOwner": "Matej Suchanek",
+      "reviewedAt": "2026-12-30",
+      "reviewDueAt": "2027-01-29"
     }
   ]
 }
