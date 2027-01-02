@@ -67,10 +67,10 @@
       "title": "Lazurio decision 0191 on the Environment browser, shared sign-ins and working in the same tab",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/34c9e96e6fede0f7330fd1ef58bf9a93db6999b1/docs/decision-register.md#0191--the-environment-browser-one-chromium-per-environment-with-shared-sign-ins-seen-in-the-right-panel",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/d3771a4dd2cdd699fc658950051d87c699bd450c/docs/decision-register.md#0191--the-environment-browser-one-chromium-per-environment-with-shared-sign-ins-seen-in-the-right-panel",
       "reviewOwner": "Anna Blazickova",
-      "reviewedAt": "2026-12-13",
-      "reviewDueAt": "2027-01-12"
+      "reviewedAt": "2027-01-02",
+      "reviewDueAt": "2027-02-01"
     },
     {
       "id": "composio-authentication",
