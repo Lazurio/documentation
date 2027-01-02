@@ -67,10 +67,10 @@
       "title": "Lazurio decision 0191 on the Environment browser, shared sign-ins and working in the same tab",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/34c9e96e6fede0f7330fd1ef58bf9a93db6999b1/docs/decision-register.md#0191--the-environment-browser-one-chromium-per-environment-with-shared-sign-ins-seen-in-the-right-panel",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/d3771a4dd2cdd699fc658950051d87c699bd450c/docs/decision-register.md#0191--the-environment-browser-one-chromium-per-environment-with-shared-sign-ins-seen-in-the-right-panel",
       "reviewOwner": "Anna Blazickova",
-      "reviewedAt": "2026-12-13",
-      "reviewDueAt": "2027-01-12"
+      "reviewedAt": "2027-01-02",
+      "reviewDueAt": "2027-02-01"
     },
     {
       "id": "composio-authentication",
@@ -434,13 +434,13 @@
     },
     {
       "id": "lazurio-decision-register-entry-without-tailnet",
-      "title": "Lazurio decision register on main at 4c253f9 (29 November 2026): where entry without a tailnet still runs. Decision 0243 retires it; decision 0213's status says the mode runs nowhere, because the reference Organization, the last to run it, has been back in its tailnet since 2026-11-14 (decision 0204, 'What runs today'); decision 0246's 'What runs today' says the public entry of Personal Environments was removed on 2026-11-12",
+      "title": "Lazurio decision register on main at 34fb833 (30 December 2026): where entry without a tailnet still runs. Decision 0243 retires it; decision 0246's 'What runs today' says the retired public-DNS mode runs nowhere since the reference Organization returned to its tailnet on 2026-11-14 (decision 0204, 'What runs today') and that the public entry of Personal Environments was removed on 2026-11-12; decision 0213 is superseded by 0243, 0246 and 0247",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/4c253f94eecd690e313cafa453209fb7fccf8efb/docs/decision-register.md",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/34fb833a1bdadc5dcb5358000172ab03511f6d8c/docs/decision-register.md",
       "reviewOwner": "Matej Suchanek",
-      "reviewedAt": "2026-11-29",
-      "reviewDueAt": "2026-12-29"
+      "reviewedAt": "2026-12-30",
+      "reviewDueAt": "2027-01-30"
     },
     {
       "id": "lazurio-platform-decision-f41",
@@ -1974,13 +1974,13 @@
     },
     {
       "id": "lazurio-platform-vault",
-      "title": "Lazurio Platform v0.1.34: Environment vault (F53) and secret requests (F54)",
+      "title": "Lazurio Platform main of 30 December 2026: Environment vault (F53, including December addenda) and secret requests (F54), checked against stable v0.1.42",
       "publisher": "Lazurio",
       "kind": "public-source",
-      "url": "https://github.com/Lazurio/LazurioPlatform/blob/v0.1.34/docs/decisions.md#f53--every-environment-owns-its-vault-its-own-organization-in-the-networks-vaultwarden-created-by-its-technical-account",
+      "url": "https://github.com/Lazurio/LazurioPlatform/blob/34fb833a1bdadc5dcb5358000172ab03511f6d8c/docs/decisions.md#f53--every-environment-owns-its-vault-its-own-organization-in-the-networks-vaultwarden-created-by-its-technical-account",
       "reviewOwner": "Anna Blazickova",
-      "reviewedAt": "2026-12-02",
-      "reviewDueAt": "2027-01-02"
+      "reviewedAt": "2026-12-30",
+      "reviewDueAt": "2027-01-30"
     },
     {
       "id": "swatchfin",

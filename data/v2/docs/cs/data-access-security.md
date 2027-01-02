@@ -4,7 +4,7 @@ description: "Která data může agent použít a jak otestovat skutečná omeze
 stableId: lazurio-doc-data-access-security
 locale: cs
 summary: "Která data může agent použít a jak otestovat skutečná omezení přístupu."
-updatedAt: "2026-12-29"
+updatedAt: "2026-12-30"
 reviewedAt: "2026-10-24"
 reviewOwner: Matej Suchanek
 secondReviewOwner: Pablo AI
@@ -105,12 +105,30 @@ lze použít schválené úložiště poskytovatele.
 
 ### Tajné údaje pro agenty
 
-Pokud má vaše Prostředí nastavený trezor, otevřete **Aplikace → Trezor**.
-Když agent požádá o tajný údaj, zadejte ho na stránce žádosti. Do trezoru
-Prostředí dejte jen údaje, které agent potřebuje k práci. Vlastní trezor
-a trezor Organizace pro lidi držte zvlášť. Tajné údaje nevkládejte do chatu
-ani do Gitu. Pokud stránka Trezor hlásí nedostupnost, řiďte se postupem,
-který ukazuje, nebo požádejte správce Prostředí.
+Následující chování trezoru je ověřené proti Lazuriu 0.1.42, poslední stabilní
+verzi k 30. prosinci 2026. Otevřete **Apps → Trezor**, pokud je k dispozici.
+Prostředí Organizace používá trezor, který má nastavený v Lazurio
+Vaultwardenu. V Osobním Prostředí připojte vlastní Bitwarden přes samostatný
+účet pro agenty ve stejné službě a oblasti jako váš vlastní účet (EU nebo
+US). Svůj hlavní účet agentům k použití nepřipojujte.
+
+Když vám agent pošle odkaz na žádost o tajný údaj, zadejte hodnotu na stránce
+této žádosti. Prostředí ji uloží do svého trezoru a agent si ji tam přečte.
+Žádosti vyžadují připojený trezor a ve starém pilotním trezoru nejsou
+k dispozici. Agentům zpřístupněte jen údaje potřebné k jejich práci a tajné
+hodnoty nevkládejte do chatu ani do Gitu. Vlastní trezor a trezor Organizace
+pro lidi držte odděleně od trezoru Prostředí.
+
+Pokud Osobní Prostředí ještě používá starý pilotní trezor, připojení vašeho
+Bitwardenu vyžaduje potvrzení na stránce Trezor. Agenti pak používají jen nový
+trezor. Položky zůstávají ve starém: ověřte, že je stále můžete otevřít,
+a potřebné si přeneste sami. Agenti je nepřesouvají. Odpojení nového
+Bitwardenu pilotní trezor neobnoví.
+
+Když připojení selže, postupujte podle konkrétní zprávy na stránce. Odmítnutí
+verze klienta nahlaste jako chybu Lazuria; kvůli této chybě účet neměňte.
+Pokud je trezor nedostupný, řiďte se zobrazenými pokyny nebo požádejte správce
+Prostředí o pomoc.
 
 ## Hrozby, které je potřeba otestovat
 

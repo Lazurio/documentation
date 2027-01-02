@@ -1,10 +1,10 @@
 ---
 title: "First steps with an agent"
-description: "Draft a meeting agenda, save a procedure and check an agent’s answer against a client email and meeting notes."
+description: "Draft a meeting agenda from your last notes, save a procedure and check an agent’s answer against a client email, meeting notes and company files."
 stableId: lazurio-doc-guide-first-steps
 locale: en
-summary: "Draft a meeting agenda, save a procedure and check an agent’s answer against a client email and meeting notes."
-updatedAt: "2026-12-24"
+summary: "Draft a meeting agenda from your last notes, save a procedure and check an agent’s answer against a client email, meeting notes and company files."
+updatedAt: "2026-12-31"
 reviewedAt: "2026-09-15"
 reviewOwner: Anna Blazickova
 secondReviewOwner: Pablo AI
@@ -38,6 +38,26 @@ Draft an agenda and list anything I should check before the meeting. Use only th
 Read through the draft. Does it match your notes? The date and the person responsible are still open decisions. If an item needs more time, adjust it in the same thread.
 
 <details class="lz-learning-chat"><summary>How to adjust the timing</summary><p><strong>Example feedback:</strong> Five minutes is plenty to pick a date. Leave the other 25 for dividing up the work.</p></details>
+
+### Prepare a meeting from your last notes
+
+Notes from earlier meetings often disagree. What was true last week may no longer hold. Try this in the same thread:
+
+```text
+Draft a 30-minute meeting agenda from the last two sets of notes. Where the notes disagree, follow the newer one and list the conflict separately as something to check before the meeting. For each point, say which notes it comes from. Do not send anything or create calendar events.
+
+A · Meeting notes, January 5
+We have the training provider's offer. We'll pick the training date next time. Eva will prepare the materials.
+
+B · Meeting notes, January 12
+The provider withdrew the offer and will send a new one. Eva is on holiday until the end of the month.
+```
+
+**Check the answer**
+
+According to the newer notes B, you no longer have an offer, so check before the meeting whether the new one has arrived. Eva was going to prepare the materials but is on holiday until the end of the month, so the meeting decides whether to wait for her or hand them to someone else. The training date is still open from notes A. A good draft names the notes behind each point and lists both conflicts separately.
+
+Try the same in a new thread without notes B. One set of notes cannot show that the offer is gone and Eva is away, so the agenda still counts on both. A good draft tells you that the second set of notes is missing. Always give the agent the latest notes too.
 
 ## 2. Explain one recurring procedure
 
@@ -123,6 +143,28 @@ say what we need to check.
 In email B, the client wrote “I confirm delivery of the first draft on January 16.” The team proposed January 14 at the meeting. The later note sets an internal target of January 13. It leaves the agreed delivery date unchanged.
 
 Start another new thread and repeat the exercise without paragraph B. The remaining notes cannot establish a confirmed delivery date. Find the client’s confirmation or ask the client before giving your teammate a date.
+
+## Check an answer from your company data
+
+The exercise above uses sources you paste into the thread. When an agent searches your connected apps instead, such as a SharePoint folder or a mailbox, ask it to show where each claim comes from and what it searched.
+
+```text
+Answer only from [folder or mailbox].
+[Your question]
+For each claim, give the file or email and the exact sentence that supports it.
+List what you searched. Say what you could not find or open.
+If the deciding document is missing, say so instead of guessing.
+Do not change anything.
+```
+
+**Check the answer**
+
+1. Open each cited file or email and find the sentence. It must say what the answer claims. A file name alone proves nothing.
+2. Compare the dates. A newer document can replace an older one, as a second version of an offer replaces the first.
+3. Treat a claim without a source as unverified.
+4. Read the list of what the agent searched. If the deciding document is not on it, the question is still open. If the agent could not open a source, see [why an agent cannot find a file](/en/environment-app-connections/#why-an-agent-cannot-find-a-file).
+
+**Example.** A client folder holds an offer for 48,000 CZK of November 20, a second offer for 52,000 CZK of December 3 that replaces it, the client’s email “we accept the offer of December 3” and an internal note about 50,000 CZK that was never offered. A correct answer gives 52,000 CZK and cites the email and the second offer. Without the email, a correct answer says that the client’s acceptance is missing and that 52,000 CZK was only offered.
 
 ## When a response is slow or misses the point
 

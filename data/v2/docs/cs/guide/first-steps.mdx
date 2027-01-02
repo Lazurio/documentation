@@ -1,10 +1,10 @@
 ---
 title: "První kroky s agentem"
-description: "Vyzkoušejte si přípravu porady, uložení postupu a kontrolu odpovědi agenta podle e-mailu a zápisu."
+description: "Vyzkoušejte si přípravu porady z posledních zápisů, uložení postupu a kontrolu odpovědi agenta podle e-mailu, zápisu a firemních souborů."
 stableId: lazurio-doc-guide-first-steps
 locale: cs
-summary: "Vyzkoušejte si přípravu porady, uložení postupu a kontrolu odpovědi agenta podle e-mailu a zápisu."
-updatedAt: "2026-12-24"
+summary: "Vyzkoušejte si přípravu porady z posledních zápisů, uložení postupu a kontrolu odpovědi agenta podle e-mailu, zápisu a firemních souborů."
+updatedAt: "2026-12-31"
 reviewedAt: "2026-09-15"
 reviewOwner: Anna Blazickova
 secondReviewOwner: Pablo AI
@@ -38,6 +38,26 @@ Navrhni program a zvlášť vypiš, co mám zjistit před poradou. Vycházej jen
 Přečtěte si návrh. Souhlasí s poznámkami? Konkrétní termín i jméno člověka máte teprve vybrat. Pokud některý bod potřebuje víc času, upravte ho ve stejném vlákně.
 
 <details class="lz-learning-chat"><summary>Jak upravit čas v návrhu</summary><p><strong>Ukázka připomínky:</strong> Termín zvládneme vybrat za pět minut. Zbylých 25 minut nech na rozdělení podkladů.</p></details>
+
+### Porada z posledních zápisů
+
+Zápisy z minulých porad si často odporují. Co platilo minulý týden, dnes už platit nemusí. Ve stejném vlákně zkuste:
+
+```text
+Připrav program porady na půl hodiny z posledních dvou zápisů. Když si zápisy odporují, řiď se novějším a rozpor vypiš zvlášť jako věc k ověření před poradou. U každého bodu uveď, ze kterého zápisu vychází. Nic neposílej ani nezakládej v kalendáři.
+
+A · Zápis z porady 5. ledna
+Nabídku od dodavatele školení máme. Termín školení vybereme příště. Podklady připraví Eva.
+
+B · Zápis z porady 12. ledna
+Dodavatel nabídku stáhl a pošle novou. Eva je do konce měsíce na dovolené.
+```
+
+**Jak odpověď zkontrolovat**
+
+Podle novějšího zápisu B nabídku nemáte, takže před poradou ověřte, jestli dorazila nová. Podklady měla připravit Eva, která je ale do konce měsíce na dovolené. Na poradě proto rozhodnete, jestli na ni počkáte, nebo podklady převezme někdo jiný. Termín školení zůstává otevřený ze zápisu A. Správný návrh u každého bodu uvede zápis a oba rozpory vypíše zvlášť.
+
+Zkuste totéž v novém vlákně bez zápisu B. Z jediného zápisu nepoznáte, že nabídka už neplatí a Eva chybí, a program s nimi pořád počítá. Dobrý návrh vás upozorní, že druhý zápis chybí. Agentovi proto vždy dejte i nejnovější zápis.
 
 ## 2. Předejte jeden opakovaný postup
 
@@ -119,6 +139,28 @@ co znamenají ostatní data. Pokud potvrzení chybí, řekněte, co ověřit.
 V e-mailu B klient píše „Potvrzuji předání prvního návrhu 16. ledna.“ Na poradě tým navrhl 14. ledna. Pozdější poznámka mluví o dokončení práce už 13. ledna. Dohodnuté předání tím tým nezměnil.
 
 Zkuste totéž v dalším novém vlákně. Vynechte celý odstavec B. Ze zápisu a interní poznámky už nelze potvrzený termín určit. Než kolegovi odpovíte, dohledejte klientovo potvrzení nebo si od něj datum vyžádejte.
+
+## Jak ověřit odpověď z firemních dat
+
+Cvičení výše pracuje s podklady, které do vlákna vložíte. Když agent hledá v připojených aplikacích, třeba ve složce SharePointu nebo ve schránce, chtějte po něm, aby u každého tvrzení ukázal zdroj a řekl, kde hledal.
+
+```text
+Odpovídej jen z [složka nebo schránka].
+[Vaše otázka]
+U každého tvrzení uveď soubor nebo e-mail a přesnou větu, která ho dokládá.
+Vypiš, kde jsi hledal. Řekni, co jsi nenašel nebo neotevřel.
+Když rozhodující dokument chybí, řekni to a nehádej.
+Nic neměň.
+```
+
+**Jak odpověď zkontrolovat**
+
+1. Otevřete každý citovaný soubor nebo e-mail a najděte v něm větu. Musí říkat to, co tvrdí odpověď. Samotný název souboru nic nedokládá.
+2. Porovnejte data. Novější dokument může starší nahradit, jako druhá verze nabídky nahrazuje první.
+3. Tvrzení bez zdroje berte jako neověřené.
+4. Projděte seznam, kde agent hledal. Když v něm rozhodující dokument není, otázka zůstává otevřená. Když agent zdroj neotevřel, pomůže oddíl [Proč agent nenajde soubor](/cs/environment-app-connections/#proč-agent-nenajde-soubor).
+
+**Příklad.** Ve složce klientky je nabídka na 48 000 Kč z 20. listopadu, druhá nabídka na 52 000 Kč z 3. prosince, která ji nahrazuje, e-mail klientky „nabídku z 3. prosince přijímáme“ a interní poznámka o 50 000 Kč, které klientka nikdy nedostala. Správná odpověď uvede 52 000 Kč a cituje e-mail a druhou nabídku. Bez e-mailu správná odpověď řekne, že přijetí od klientky chybí a 52 000 Kč bylo jen nabídnuto.
 
 ## Když odpověď trvá dlouho nebo nesedí
 
