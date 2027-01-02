@@ -21,7 +21,6 @@
   <text class="copy" x="312" y="184">Tailscale in the right</text>
   <text class="copy" x="312" y="208">tailnet, approved by</text>
   <text class="copy" x="312" y="232">the Organization Admin</text>
-  <text class="note" x="312" y="296">Public DNS mode: no tailnet</text>
   </g>
   <g data-node="environment">
   <rect class="focus" x="576" y="112" width="576" height="210" rx="16"/>
